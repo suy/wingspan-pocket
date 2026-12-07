@@ -20,7 +20,7 @@ function flash(msg) { G.flash = msg; glog(msg, 'flash'); }
 function newGame(opts) {
   const deck = shuffleArr(CARDS.map(c => ({ ...c })));
   G = {
-    opts, players: [], decks: [[], [], [], []], slots: [null, null, null, null], discard: [],
+    opts, players: [], foodTaken: [false, false, false, false], decks: [[], [], [], []], slots: [null, null, null, null], discard: [],
     goals: [], cur: 0, first: 0, round: 1, endTriggered: false, over: false,
     log: [], flash: '', token: { p: -1, i: -1 }, copiedGreen: {}, automaCard: null, automaLog: [],
   };
@@ -90,10 +90,14 @@ function ensureDeck(i) {
   G.decks[i] = shuffleArr(G.decks[big].splice(0, n));
   glog(`Food deck ${i + 1} ran out and was rebuilt from the bottom half of deck ${big + 1}.`);
 }
-function deckTop(i) { const d = G.decks[i]; return d.length ? d[d.length - 1] : null; }
-function drawFromDeck(i) { const c = G.decks[i].pop(); ensureDeck(i); return c; }
+function deckTop(i) { const d = G.decks[i]; return !G.foodTaken[i] && d.length ? d[d.length - 1] : null; }
+function drawFromDeck(i) { G.foodTaken[i] = true; return G.decks[i].pop(); }
 function refillSlots() {
-  for (let i = 0; i < 4; i++) if (!G.slots[i]) { ensureDeck(i); if (G.decks[i].length) G.slots[i] = G.decks[i].pop(); ensureDeck(i); }
+  for (let i = 0; i < 4; i++) {
+    ensureDeck(i);
+    if (!G.slots[i] && G.decks[i].length) { G.slots[i] = G.decks[i].pop(); ensureDeck(i); }
+  }
+  G.foodTaken.fill(false);
 }
 function topSig(i) { const c = deckTop(i); return c ? c.food.slice().sort().join('/') : null; }
 function tripleSig() {
@@ -103,7 +107,7 @@ function tripleSig() {
 }
 function discardTriple() {
   const sig = tripleSig(); if (!sig) return;
-  for (let i = 0; i < 4; i++) if (topSig(i) === sig) { G.discard.push(G.decks[i].pop()); ensureDeck(i); }
+  for (let i = 0; i < 4; i++) if (topSig(i) === sig) { G.discard.push(drawFromDeck(i)); }
   glog(`Discarded the matching ${sig.split('/').map(foodName).join(' or ')} cards from the top of the food decks.`);
 }
 function gainFromKey(p, key) {
@@ -114,7 +118,7 @@ function gainFromKey(p, key) {
 function supplyKeys() {
   const ks = [];
   G.slots.forEach((c, i) => { if (c) ks.push('slot:' + i); });
-  G.decks.forEach((d, i) => { if (d.length) ks.push('deck:' + i); });
+  G.decks.forEach((d, i) => { if (deckTop(i)) ks.push('deck:' + i); });
   return ks;
 }
 
@@ -205,8 +209,8 @@ async function humanTurn(p) {
         { id: 'draw', label: 'Draw 2 cards' },
         { id: 'lay', label: 'Lay up to 3 eggs' }] });
     if (r.id === 'play') done = await actPlay(p);
-    else if (r.id === 'draw') { await actDraw(p); done = true; }
-    else { await actLay(p); done = true; }
+    else if (r.id === 'draw') done = await actDraw(p);
+    else done = await actLay(p);
   }
   await activateFlock(p);
   G.token = { p: -1, i: -1 };
@@ -255,7 +259,8 @@ async function actPlay(p) {
   const eggKeys = [];
   for (let e = 0; e < bird.eggCost; e++) {
     const holders = eggHolderKeys(p).filter(k => eggKeys.filter(x => x === k).length < eggCountAt(p, k));
-    const er = await UI.ask({ player: p.id, title: `Pay an egg for ${bird.name}`, prompt: 'Choose a card to remove 1 egg from.', targets: holders });
+    const er = await UI.ask({ player: p.id, title: `Pay an egg for ${bird.name}`, prompt: 'Choose a card to remove 1 egg from.', targets: holders, buttons: [{ id: 'back', label: 'Cancel play' }] });
+    if (er.id === 'back') return false;
     eggKeys.push(er.key);
   }
   // commit
@@ -272,31 +277,37 @@ async function actPlay(p) {
 function eggCountAt(p, k) { return k.startsWith('nest') ? p.nestEggs : p.flock[+k.split(':')[2]].eggs; }
 
 async function actDraw(p) {
-  for (let n = 0; n < 2; n++) {
-    const keys = supplyKeys();
-    if (!keys.length) { glog('The supply is empty.'); return; }
-    const trip = tripleSig();
-    const btns = [];
-    if (trip) btns.push({ id: 'triple', label: 'Discard the 3+ matching food cards' });
-    const r = await UI.ask({ player: p.id, title: `Draw 2 cards (${n + 1} of 2)`,
-      prompt: 'Take a face-up bird from the supply, or the top card of a food deck. Food decks refill right away; bird slots refill at the end of your turn.',
-      targets: keys, buttons: btns });
-    if (r.id === 'triple') { discardTriple(); n--; continue; }
-    gainFromKey(p, r.key);
+  // Draft even the optional discard: browsing or cancelling never changes G.
+  const sig = tripleSig();
+  const matching = sig ? G.decks.flatMap((_, i) => topSig(i) === sig ? [`deck:${i}`] : []) : [];
+  let discard = false;
+  while (true) {
+    const keys = supplyKeys().filter(k => !discard || !matching.includes(k));
+    const count = Math.min(2, keys.length);
+    const buttons = [{ id: 'ok', label: count ? `Draw ${count} card${count === 1 ? '' : 's'}` : 'Finish draw', primary: true, needsValid: true }, { id: 'back', label: 'Cancel draw' }];
+    if (matching.length) buttons.push({ id: 'triple', label: discard ? 'Keep matching food' : 'Set matching food aside' });
+    const r = await UI.ask({ player: p.id, title: 'Draw cards',
+      prompt: (discard ? 'Matching food will be discarded on confirmation. ' : '') + (count ? `Select ${count} different supply space${count === 1 ? '' : 's'}. Empty spaces refill at turn end.` : 'No cards are available.'),
+      multi: { keys, min: count, max: count }, buttons });
+    if (r.id === 'back') return false;
+    if (r.id === 'triple') { discard = !discard; continue; }
+    if (discard) discardTriple();
+    r.selected.forEach(key => gainFromKey(p, key));
+    return true;
   }
 }
 
 async function actLay(p) {
-  const used = [];
-  for (let n = 0; n < 3; n++) {
-    const keys = eggSpaceKeys(p, used);
-    if (!keys.length) { if (n === 0) glog(`${p.name} has no room for eggs.`); break; }
-    const r = await UI.ask({ player: p.id, title: `Lay eggs (${n + 1} of 3)`, prompt: 'Choose a card with room for an egg. Each egg must go on a different card.',
-      targets: keys, buttons: [{ id: 'done', label: n ? 'Done laying' : 'Lay no eggs' }] });
-    if (r.id === 'done') break;
-    addEgg(p, r.key); used.push(r.key);
-    glog(`${p.name} laid an egg on ${cardLabel(p, r.key)}.`);
+  const keys = eggSpaceKeys(p);
+  const r = await UI.ask({ player: p.id, title: 'Lay eggs', prompt: 'Select up to three different cards. Each selected card gets one egg.',
+    multi: { keys, min: 0, max: Math.min(3, keys.length), eggPlacement: true },
+    buttons: [{ id: 'ok', label: 'Lay eggs', primary: true, needsValid: true }, { id: 'back', label: 'Cancel laying' }] });
+  if (r.id === 'back') return false;
+  for (const key of r.selected) {
+    addEgg(p, key);
+    glog(`${p.name} laid an egg on ${cardLabel(p, key)}.`);
   }
+  return true;
 }
 
 /* ---------- brown powers ---------- */
@@ -345,6 +356,8 @@ async function runPower(p, host, pw) {
   for (const st of pw.gain) await doStep(p, host, st, false);
 }
 
+function availableDeckKeys() { return G.decks.flatMap((_, i) => deckTop(i) ? ['deck:' + i] : []); }
+
 async function doStep(p, host, st, mandatory) {
   const hostName = host.card.bird.name;
   const skip = mandatory ? [] : [{ id: 'skip', label: 'Skip' }];
@@ -354,7 +367,7 @@ async function doStep(p, host, st, mandatory) {
       let keys;
       if (st.what === 'any') keys = supplyKeys();
       else if (st.what === 'bird') keys = G.slots.map((c, i) => c && (!st.food || powAny(p, st.food) || c.bird.food.includes(st.food)) ? 'slot:' + i : null).filter(Boolean);
-      else keys = G.decks.map((d, i) => d.length && (st.food === 'W' || powAny(p, st.food) || deckTop(i).food.includes(st.food)) ? 'deck:' + i : null).filter(Boolean);
+      else keys = G.decks.map((d, i) => deckTop(i) && (st.food === 'W' || powAny(p, st.food) || deckTop(i).food.includes(st.food)) ? 'deck:' + i : null).filter(Boolean);
       if (!keys.length) { flash(`${hostName}: nothing in the supply matches.`); return; }
       const r = await UI.ask({ player: p.id, title, prompt: 'Choose a matching card from the supply.', targets: keys, buttons: skip });
       if (r.key) gainFromKey(p, r.key);
@@ -368,7 +381,7 @@ async function doStep(p, host, st, mandatory) {
       return;
     }
     case 'hunt': {
-      const keys = G.decks.map((d, i) => d.length ? 'deck:' + i : null).filter(Boolean);
+      const keys = availableDeckKeys();
       if (!keys.length) return;
       const r = await UI.ask({ player: p.id, title, prompt: `Choose a food deck. Its top card's bird side is revealed: if the wingspan is under ${st.max} cm it is tucked behind ${hostName}; otherwise it is discarded.`, targets: keys, buttons: skip });
       if (!r.key) return;
@@ -396,7 +409,7 @@ async function doStep(p, host, st, mandatory) {
       return;
     }
     case 'alldraw': {
-      const keys = G.decks.map((d, i) => d.length ? 'deck:' + i : null).filter(Boolean);
+      const keys = availableDeckKeys();
       if (!keys.length) return;
       const r = await UI.ask({ player: p.id, title, prompt: 'Choose 1 food deck. Every player draws its top card, starting with you.', targets: keys, buttons: skip });
       if (!r.key) return;
@@ -477,7 +490,7 @@ async function automaTurn(a) {
   const ac = G.automaDeck.pop();
   G.automaCard = ac;
   const steps = [];
-  ac.food.forEach(i => { if (G.decks[i].length) { const c = drawFromDeck(i); a.reserve.push({ card: c, side: 'food' }); steps.push(`Took a food card from deck ${i + 1}.`); } });
+  ac.food.forEach(i => { if (deckTop(i)) { const c = drawFromDeck(i); a.reserve.push({ card: c, side: 'food' }); steps.push(`Took a food card from deck ${i + 1}.`); } });
   ac.tuck.forEach(i => { const c = G.slots[i]; if (c) { G.slots[i] = null; a.tucked.push(c); steps.push(`Tucked ${c.bird.name} from supply slot ${i + 1} under her Nest.`); } });
   if (a.reserve.length >= ac.cost) {
     G.discard.push(...a.reserve.splice(0, ac.cost).map(r => r.card));

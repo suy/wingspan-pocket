@@ -1,6 +1,6 @@
 # Wingspan Pocket (fan-made p5.js edition)
 
-[Production url](https://chaoaj.github.io/wingspan-pocket/)
+The Pages site serves the desktop game at its root and the phone playtest at `m.html`.
 
 A browser version of *Wingspan Pocket*, built from the published rulebook, player aid and Automa solo rules. Play solo against Automa or pass-and-play with 2 to 4 people on one screen.
 
@@ -9,7 +9,9 @@ All artwork is original. Bird portraits and food icons are drawn procedurally wi
 ## Run it
 
 - **Locally:** open `index.html` in a browser. Everything is static.
-- **GitHub Pages:** push this folder and enable Pages on the branch. No build step is needed.
+- **Mobile UI prototype:** serve the folder (`python3 -m http.server 8080`) and open `m.html`. **Turn** contains the current decision and its bottom action controls. **Supply**, **Flocks**, and **Log** are separate read-only views. Switching views does not submit or clear a pick. For draws and Nest egg placement, tap all desired targets, then confirm once. Tap again to deselect; **Clear selection** empties the draft, while **Cancel** returns to Nest actions. Neither changes the board. Supply spaces refill only after the turn ends.
+- **Phone preview from WSL:** To bypass WSL networking, open the repository folder in Windows Explorer (`explorer.exe .` in WSL), open PowerShell in that folder, and run `py -m http.server 8080 --bind 0.0.0.0` with Windows Python. Stop the WSL server first. On a trusted private Wi-Fi network allow Python through the Windows firewall for Private networks only. Visit `http://<Windows Wi-Fi IPv4 address>:8080/m.html` on the phone (use `ipconfig` in Windows). Stop the server with Ctrl+C.
+- **GitHub Pages (phone playtesting):** In repository **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**. Push to `main` or run **Actions → Test and publish to GitHub Pages → Run workflow** on `main`. Once the deploy job succeeds, open its environment URL and append `m.html` after the trailing slash. On a fork, use the fork’s deployment URL, not the upstream site. Pull requests run checks but do not publish.
 - **Single file:** `python3 tools/build_single.py` writes `dist/wingspan-pocket.html` with the CSS and JS inlined. p5.js and the fonts still load from their CDNs.
 
 ## Files
@@ -40,7 +42,7 @@ The engine is written with `async`/`await`. Whenever a player must decide someth
 
 ## Rules notes and assumptions
 
-- Implemented as written: Nest actions, the 2-for-1 food conversion, egg costs, left-to-right brown powers, green ongoing powers, bird slots refilling at end of turn, food decks rebuilt from the bottom half of the discard pile, the optional discard of 3 or more matching food cards, the game end at 6 birds with equal turns, and the Reserve-size tiebreaker.
+- Implemented as written: Nest actions, the 2-for-1 food conversion, egg costs, left-to-right brown powers, green ongoing powers, bird and food spaces refilling at end of turn, food decks rebuilt from the bottom half of the discard pile, the optional discard of 3 or more matching food cards, the game end at 6 birds with equal turns, and the Reserve-size tiebreaker.
 - Advanced setup: goal cards (required with Automa; the 2 incompatible goal cards are removed) and choosing which 2 of 6 starting cards are birds.
 - Automa: the setup and reshuffle with one card set aside face down, all 3 phases, goal-based selection with egg-limit and arrow tiebreakers, position-based selection, her scoring, and "all players" powers tucking from the discard pile for her.
 - Difficulty: Easier uses Automa cards 1 to 6 with nothing set aside. Harder swaps in hard cards 1 to 3.

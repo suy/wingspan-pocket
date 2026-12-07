@@ -105,6 +105,7 @@ const UI = (() => {
     return m.validate ? m.validate(arr) : true;
   }
   function onClick(e) {
+    if (pending?.multi && e.target.closest('[data-clear]')) { selected.clear(); render(); return; }
     const btn = e.target.closest('button[data-act]');
     if (btn && pending) {
       if (btn.disabled) return;
@@ -115,7 +116,10 @@ const UI = (() => {
     if (!el || !pending || !el.classList.contains('selectable')) return;
     const key = el.dataset.key;
     if (pending.multi) {
-      if (selected.has(key)) selected.delete(key); else selected.add(key);
+      if (selected.has(key)) selected.delete(key);
+      else if (selected.size >= pending.multi.max) { announce('Selection full. Deselect a card or clear the selection.'); return; }
+      else selected.add(key);
+      el.querySelector('.pick-badge').textContent = selected.has(key) ? '✓ Selected' : 'Select';
       el.classList.toggle('chosen', selected.has(key));
       el.setAttribute('aria-pressed', selected.has(key));
       updateMultiStatus();
@@ -127,7 +131,10 @@ const UI = (() => {
     const ok = multiValid();
     document.querySelectorAll('#prompt button[data-needs-valid]').forEach(b => { b.disabled = !ok; });
     const st = $('multi-status');
-    if (st) st.textContent = `${selected.size} selected. ` + (ok ? 'This selection works.' : 'This selection does not pay the cost yet.');
+    const m = pending.multi;
+    if (st) st.textContent = m.max == null ? `${selected.size} selected · ${ok ? 'Cost covered' : 'Adjust payment'}` : `${selected.size} of ${m.max} selected`;
+    $('prompt').querySelector('[data-clear]').disabled = !selected.size;
+    if (m.eggPlacement) $('prompt').querySelector('[data-act="ok"]').textContent = selected.size ? `Lay ${selected.size} egg${selected.size === 1 ? '' : 's'}` : 'Lay no eggs';
   }
   function autoAnswer() {
     const p = pending; if (!p) return;
@@ -253,7 +260,7 @@ const UI = (() => {
     if (pending.multi) h += `<p id="multi-status" class="multi-status" aria-live="polite"></p>`;
     if (pending.targets && pending.targets.length) h += `<p class="hint">Selectable cards are outlined and marked “Choose”.</p>`;
     const btns = (pending.buttons || []).map(b => `<button type="button" data-act="${b.id}" class="${b.primary ? 'primary' : ''}"${b.disabled ? ' disabled' : ''}${b.needsValid ? ' data-needs-valid' : ''}>${esc(b.label)}</button>`).join('');
-    if (btns) h += `<div class="prompt-btns">${btns}</div>`;
+    if (btns) h += `<div class="prompt-btns">${btns}${pending.multi ? '<button type="button" data-clear>Clear selection</button>' : ''}</div>`;
     if (pending.startHand !== undefined) {
       const q = G.players[pending.startHand];
       h += `<div class="row start-hand">${q.hand.map((c, i) => birdCard(c, `hand:${q.id}:${i}`, { foodSide: true, mini: true })).join('')}</div>`;
