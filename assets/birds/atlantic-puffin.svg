@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Atlantic Puffin (Fratercula arctica) in breeding plumage, facing left on a coastal ledge</title>
+<defs>
+<linearGradient id="air" x2=".32" y2="1"><stop stop-color="#91afb4"/><stop offset="1" stop-color="#e1d9bd"/></linearGradient>
+<linearGradient id="ink" x2=".85" y2=".8"><stop stop-color="#38464c"/><stop offset=".53" stop-color="#202c34"/><stop offset="1" stop-color="#18242c"/></linearGradient>
+<linearGradient id="down" x2=".88" y2=".6"><stop stop-color="#fff8df"/><stop offset=".55" stop-color="#eee8d6"/><stop offset="1" stop-color="#adb9b4"/></linearGradient>
+<linearGradient id="cheek" x2=".9" y2=".6"><stop stop-color="#f9f2da"/><stop offset=".58" stop-color="#e7e5d7"/><stop offset="1" stop-color="#aebbb8"/></linearGradient>
+</defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/>
+<path fill="#889fa0" d="M0 126q29-4 49-13l18-1 14 6 25 4 22 7H0z"/>
+<path fill="#78999c" d="M0 128q86-2 171 0t189-2v114H0z"/>
+<path fill="#afc1ba" d="M0 148l45-1 22 1-49 2zm272-8 48-2 35 1-57 2zM14 171l56-3 21 1-52 3z"/>
+<path fill="#747d6b" d="M19 240l36-24 34-7 19-9 57-3 23-5 67 5 38-4 67 7v40z"/>
+<path fill="#b4ad91" d="M55 216l34-7 19-9 57-3 23-5 67 5 38-4 67 7-70 3-44 7-70-2-45 8-46-2z"/>
+<path fill="#535f5d" d="M63 240l26-18 40-3-31 6-14 15zm150 0 28-23 23-6-20 12-14 17z"/>
+<path fill="#b45b32" d="M190 180l11 1-1 14 9 6q-8 1-15-2l-21 2 12-9z"/>
+<path fill="#e57e38" d="M164 178l13 4-6 15 13 6-17-1-18 4 4-4-20 2q6-5 21-10l8-5z"/>
+<path fill="#f4ab55" d="M159 197l-17 5 19-3 6-7z"/>
+<path fill="#202c31" d="M215 147q18 17 51 35l-7 1 11 7q-25-2-48-13z"/>
+<path fill="url(#ink)" d="M119 62q0-26 20-37 23-13 48 0 17 9 20 34l2 20q4 12 20 29 18 21 22 52-5 20-31 25-35 15-65 0-28-15-28-49 0-17 6-36-14-17-14-38z"/>
+<path fill="url(#down)" d="M130 111q17 7 31 1 13-6 26-18l29 22 15 51q-6 17-28 22-27 8-49-5-23-14-26-41-2-16 2-32z"/>
+<path fill="#c6ccc1" d="M137 153q6 18 21 25-16-3-21-25zm17 3q7 13 18 17-13-1-18-17z"/>
+<path fill="url(#ink)" d="M188 87q16-10 33 8 14 14 24 40 8 20 20 40-20-4-37-15l8 9q-27-9-44-31-19-27-4-51z"/>
+<path fill="#49575b" d="M188 95q10-12 23-3 14 9 23 32-16-22-29-26-9-3-17-3z"/>
+<path fill="none" stroke="#4a575b" stroke-width="1.7" stroke-linecap="round" d="M193 117q8 20 27 33m-16-32q14 24 38 41m-24-36q14 23 36 42"/>
+<path fill="url(#cheek)" d="M118 59q4-18 20-23 17-6 36 1 15 6 19 18-11 0-19 10-11 16-22 22-14 7-25-2-11-8-9-26z"/>
+<path fill="#c2c9c4" d="M143 79q11-3 22-17 9-12 20-12-10 4-18 16-12 15-24 13z"/>
+<path fill="#4a5057" d="M134 53q3-9 10-12l2 12-6 7-3 7-3-9z"/>
+<path fill="#b25b42" d="M132 54q6-9 14-2-1 8-8 8-5 0-6-6z"/>
+<circle cx="139" cy="54" r="4.3" fill="#17252b"/><circle cx="137.8" cy="52.7" r="1.3" fill="#fff7de"/>
+<path fill="#ca5034" d="M117 49q-29 3-46 39-2 6 0 9 27-4 55-20-1-18-9-28z"/>
+<path fill="#f2a74e" d="M116 49q-16 3-26 13 8 4 11 23l25-9q-1-16-10-27z"/>
+<path fill="#576972" d="M115 52q-9 1-19 8 8 7 10 23l18-7q-1-15-9-24z"/>
+<path fill="none" stroke="#f4a458" stroke-width="2.6" d="M86 68q6 4 8 17m-14-9q4 3 6 12"/>
+<path fill="#743f37" d="M71 94q25-12 51-19l1 3q-25 7-52 17z"/>
+<path fill="#efb449" d="M119 68q5-4 9 1 4 5-1 10-6 4-9-2-2-5 1-9z"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Barn Owl looking left from a weathered fence post</title>
+<defs>
+  <linearGradient id="dusk" x2=".84" y2="1"><stop stop-color="#455d67"/><stop offset=".62" stop-color="#81918b"/><stop offset="1" stop-color="#c6bda1"/></linearGradient>
+  <linearGradient id="mantle" x2=".8" y2=".9"><stop stop-color="#a56f48"/><stop offset=".42" stop-color="#d4a976"/><stop offset="1" stop-color="#837769"/></linearGradient>
+  <linearGradient id="breast" x2="1" y2=".35"><stop stop-color="#fff5da"/><stop offset="1" stop-color="#ccb996"/></linearGradient>
+  <pattern id="freckles" width="13" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)"><path d="M4 5l1 2" stroke="#715c50" stroke-width="2.3" stroke-linecap="round"/><circle cx="5" cy="5" r="1.25" fill="#fcf0d7"/></pattern>
+</defs>
+<path fill="url(#dusk)" d="M0 0h360v240H0z"/><circle cx="86" cy="65" r="31" fill="#f9ebc8" opacity=".77"/>
+<path d="M0 170Q43 149 93 164T196 163T304 153T362 151V240H0Z" fill="#5a736d" opacity=".64"/>
+<path d="M0 197Q57 170 132 185T268 176T360 182V240H0Z" fill="#506760"/>
+<g stroke="#adc0a8" fill="none" opacity=".5"><path d="M12 240Q19 201 36 173M27 240Q38 221 52 201M286 239Q307 199 315 168M310 238Q320 207 341 186M8 239Q5 213 1 199" stroke-width="2"/></g>
+<path d="M136 187L150 181L204 184L210 190L205 240H136Z" fill="#6c5948"/><path d="M136 187L150 181L204 184L210 190L154 194Z" fill="#b2a28a"/><path d="M154 194L210 190L205 240H151Z" fill="#806d54"/>
+<g fill="none" stroke="#b09876" stroke-width="2"><path d="M163 199l-3 27M175 240l2-30 4-11M197 197l-3 32"/></g>
+<!-- Slender folded wings extend beyond the pale belly. -->
+<path d="M184 126Q223 145 252 203L237 198L241 205Q218 199 189 169Z" fill="#8e785f"/>
+<path d="M140 70Q121 91 130 125Q136 148 147 165L151 177L164 175L169 181L177 176Q190 179 202 163Q211 141 205 100L188 73Z" fill="url(#breast)" stroke="#9b896f" stroke-width="1.6"/>
+<path d="M146 91Q130 109 139 133M153 104Q145 116 147 126M156 136l2 4M145 128l1 3M162 149l2 3M166 120l3 5M170 134l1 3" fill="none" stroke="#caba99" stroke-width="2.5" stroke-linecap="round"/>
+<path id="wing" d="M178 69Q198 60 214 83Q225 100 232 133Q239 163 252 197Q230 187 207 166Q181 144 172 114Q165 86 178 69Z" fill="url(#mantle)"/>
+<path d="M178 71Q203 63 214 93L225 131Q208 136 192 120Q170 95 178 71Z" fill="url(#freckles)"/>
+<g fill="none" stroke-linecap="round"><path d="M185 104Q199 142 241 182M191 104Q211 148 246 187M205 113Q223 151 242 174" stroke="#8c7865" stroke-width="2.2"/><path d="M206 146l10-3M213 157l11-3M223 168l9-2" stroke="#e1c59f" stroke-width="3"/></g>
+<!-- Unequal halves of the heart-shaped facial disc suggest the turned head. -->
+<path d="M118 47Q121 24 147 21Q180 17 194 40Q207 65 193 82Q176 93 154 102Q134 95 122 78Q114 66 118 47Z" fill="url(#mantle)" stroke="#8b7157" stroke-width="1.5"/>
+<path d="M145 45Q131 27 121 42Q111 54 122 72Q133 89 148 97Q162 91 180 72Q195 55 185 40Q174 23 157 35Z" fill="#eacfac" stroke="#ad855c" stroke-width="2"/>
+<path d="M145 50Q132 35 125 45Q116 57 128 73Q138 87 148 92Q165 81 178 66Q187 53 179 43Q169 31 155 45Z" fill="#fff7e2"/>
+<path d="M146 51Q137 50 131 55M152 51Q162 40 170 44" fill="none" stroke="#d7c5ad" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="133" cy="56" rx="4.7" ry="6.1" fill="#322f2d"/><ellipse cx="161" cy="53" rx="6" ry="7" fill="#302d2d"/><g fill="#faf8e9"><circle cx="132" cy="54" r="1.4"/><circle cx="159" cy="51" r="1.6"/></g>
+<path d="M147 58Q141 63 139 71Q142 74 144 77Q150 68 150 61Z" fill="#c49d79"/><path d="M144 63L139 71L143 71" fill="#e8cba7"/>
+<g fill="none" stroke-linecap="round"><path d="M154 174l-2 10-9 5M154 182l8 5m9-12-1 10-7 5m8-6 8 4" stroke="#b6a387" stroke-width="4"/><path d="M143 189l-2 4m21-6 1 4m0-1-2 4m18-6 1 4" stroke="#524b42" stroke-width="1.7"/></g>
+</svg>

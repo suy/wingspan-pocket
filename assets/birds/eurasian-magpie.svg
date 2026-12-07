@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species" aria-describedby="scene">
+<title id="species">Eurasian Magpie (Pica pica)</title><desc id="scene">A magpie looks right from a hawthorn limb. A white shoulder and belly break up its black silhouette; its long stepped tail shines bottle green.</desc>
+<defs><linearGradient id="air" x2=".7" y2="1"><stop stop-color="#d7e1df"/><stop offset="1" stop-color="#f5e6ca"/></linearGradient><linearGradient id="tail" x1=".4" y1=".4" x2=".65" y2=".8"><stop stop-color="#263c44"/><stop offset=".45" stop-color="#37675e"/><stop offset=".76" stop-color="#315056"/><stop offset="1" stop-color="#353343"/></linearGradient><linearGradient id="hood" x2=".65" y2="1"><stop stop-color="#475157"/><stop offset=".6" stop-color="#222c32"/><stop offset="1" stop-color="#303139"/></linearGradient><linearGradient id="white" x2=".2" y2="1"><stop stop-color="#fffbed"/><stop offset="1" stop-color="#c9cec7"/></linearGradient></defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/><path fill="#a7b49c" opacity=".32" d="M0 110q19-19 38-10 8-24 34-15 17-11 38 6 22-4 33 16-43-13-83 0T0 121zM279 232q8-30 30-28 11-23 29-19 7-14 22-16v71h-81z"/>
+<path fill="#685d50" d="M-2 224q70-11 131-36 35-12 77-11 79 4 155-28v9q-69 29-143 29-47-3-86 10Q66 225-2 235Z"/><path fill="none" stroke="#ac9678" stroke-width="2" d="M5 228q52-11 97-27m151-20q57-7 92-22"/>
+<path fill="none" stroke="#786753" stroke-width="2.8" d="M295 171q17-13 25-42l-2-11m-2 24 16-12m-23 26-4-14"/><g fill="#985747"><circle cx="319" cy="117" r="4.8"/><circle cx="334" cy="128" r="5.5"/><circle cx="306" cy="140" r="4.4"/></g>
+<path fill="url(#tail)" d="M182 110Q112 151 16 195Q13 201 29 198L24 203Q38 206 57 196L51 202Q72 202 103 184L189 137Z"/><path fill="#6c8580" d="M168 126Q81 177 23 196Q79 171 168 126Z"/>
+<g fill="none" stroke="#47484b" stroke-width="3.8" stroke-linecap="round"><path d="M193 149l-6 28-14 6m14-6 10 5m18-31 6 27-12 5m12-5 12 4"/></g>
+<path fill="url(#white)" stroke="#6b7474" stroke-width="1.2" d="M150 123q14-34 51-51l58-12q18 17 9 44-6 30-31 47-31 20-66 3l-26-6z"/>
+<path fill="url(#hood)" d="M139 135q11-34 47-54 25-11 33-33 8-20 32-19 25 0 31 25l-5 24-9 11q-3 19-13 30l-1-8-7 6q-8-25-38-25l-47 49z"/>
+<path fill="#242b30" d="M277 50q21 0 39 13-21-1-38 7l-4-9z"/><path fill="#667071" d="M278 52q19 1 32 9l-32-4z"/><circle cx="265" cy="52" r="5.4" fill="#566064"/><circle cx="265" cy="52" r="3.9" fill="#121a20"/><circle cx="266" cy="51" r="1.3" fill="#fff8e6"/>
+<path fill="#263644" d="M224 83q-21-15-47 3-29 17-68 70 28-3 50-13l-9 9q35-9 61-36 20-20 13-33Z"/>
+<path fill="#3b6179" d="M195 101q-36 38-78 51 31-20 62-54z"/><path fill="#8497a7" d="M180 110q-22 26-51 35l42-31z"/><path fill="#455469" d="M196 113q-16 21-43 33l30-26z"/>
+<path fill="url(#white)" d="M224 82q-14-12-34-4-19 7-36 28 16-6 27-3l-7 6q22-2 40-12 12-7 10-15Z"/>
+</svg>

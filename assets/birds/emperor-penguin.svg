@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">Emperor Penguin (Aptenodytes forsteri), adult facing left on Antarctic fast ice</title>
+<defs>
+<linearGradient id="sky" x2=".18" y2="1"><stop stop-color="#94adb9"/><stop offset="1" stop-color="#e3e3d6"/></linearGradient>
+<linearGradient id="mantle" x2=".88" y2=".68"><stop stop-color="#19252d"/><stop offset=".52" stop-color="#3f505a"/><stop offset="1" stop-color="#27353d"/></linearGradient>
+<linearGradient id="silk" x1=".04" y1=".32" x2=".98" y2=".57"><stop stop-color="#fff9e6"/><stop offset=".48" stop-color="#f3f1e4"/><stop offset=".82" stop-color="#ced8d6"/><stop offset="1" stop-color="#9baeb3"/></linearGradient>
+<linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="175" y1="45" x2="183" y2="109"><stop stop-color="#efa93a"/><stop offset=".28" stop-color="#ffd46a"/><stop offset=".68" stop-color="#f8e6ab"/><stop offset="1" stop-color="#faf5df" stop-opacity="0"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#b9c9cc" d="M0 143l24-4 18-1 14-7 12 1 24 7 28 3 28 4H0zm264 2 32-6 15-1 21-7 28 3v14z"/>
+<path fill="#dce6e4" d="M0 145q93-3 168 1t192-2v96H0z"/>
+<path fill="#c6d6d8" d="M0 160l64-3 30 1-65 3zm268-4 53-4 39 1v2l-54 1zM0 202l55-11 38-1-35 4-38 10zM251 234l30-10 29-3-24 6-15 7z"/>
+<path fill="#aebfc2" d="M120 216q37-6 86-5l57 4 25 3-76 2-31-2-49 1z"/>
+<!-- Feet sit low in the feather skirts. -->
+<path fill="#303b40" d="m192 197 18 2-2 10 8 5-15-1-23 2q2-4 13-7z"/>
+<path fill="#424b4c" d="m165 198 19 2-3 11 8 4-16-1-17 3 2-3-14 2q3-5 15-8z"/>
+<path fill="#75807e" d="m147 213 17-5 6-5-4 7zm15 1 13-5-3 3z"/>
+<path fill="#233139" d="M205 176q9 15 26 36-10-1-19-6l4 5q-17-5-23-16z"/>
+<path fill="url(#mantle)" d="M135 40c8-6 15-16 24-19 15-6 29-1 34 12 5 11 4 22 12 36 15 24 24 54 23 84 0 25-6 43-16 52-13 6-32 6-45 0-23-12-34-40-35-66-1-26 9-51 16-69 3-9-9-16-13-22z"/>
+<path fill="url(#silk)" d="M149 66q17 4 35-12 0 15 13 33 12 20 15 52 5 39-8 64-7 7-25 4-25-3-38-31-14-31-7-68 3-18 15-42z"/>
+<path fill="url(#gold)" d="M147 70q12-6 15-17 4-14 15-15 10-1 12 8 2 9-1 15-1 9 8 24 8 13 11 30-24-17-47-10-17 5-26 15 2-29 13-50z"/>
+<path fill="#18232b" d="M135 40q8-6 16-15 9-9 23-7 16 2 20 18 2 8 2 17l-5 8q1-12-3-18-5-7-13-3-10 5-13 18-3 12-16 20 3-11-3-18l-11-13z"/>
+<path fill="#344149" d="M143 36q11-15 22-16 9-1 15 2-13-2-22 5z"/>
+<path fill="#172229" d="M140 38q-8 2-18 7-18 8-30 20 2 1 8-2 20-9 37-12l8-5z"/>
+<path fill="#dd8d50" d="M100 61q22-13 37-17 2 1 1 4-19 4-38 13z"/>
+<path fill="#52616a" d="M101 57q19-13 30-16l3 1q-15 4-33 15z"/>
+<path fill="#566168" d="M145 39q4-5 9-1-3 6-9 1z"/><circle cx="150" cy="38.7" r="2.5" fill="#10191d"/><circle cx="149.3" cy="38" r=".8" fill="#dddccf"/>
+<path fill="#27363f" d="M192 74q8-4 16 9 14 24 19 61 2 20 12 47-8-4-16-16-18-25-29-58-10-34-2-43z"/>
+<path fill="#475863" d="M190 82q0-12 9-7 15 10 21 43-11-33-23-37-4-2-7 1z"/>
+<path fill="#344650" d="M197 96q17 33 22 54 4 14 12 28-14-18-21-44z"/>
+<path fill="#b9c7c7" d="M151 176q9 16 19 20-12-2-19-20zm11 3q8 11 17 15-10-1-17-15z"/>
+</svg>

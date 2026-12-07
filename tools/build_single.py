@@ -3,6 +3,7 @@
 Usage:  python3 tools/build_single.py
 Output: dist/wingspan-pocket.html  (p5.js and Google Fonts still load from CDNs)
 """
+import base64
 import pathlib
 import re
 
@@ -17,6 +18,9 @@ def main():
     def inline(match):
         src = match.group(1)
         code = (ROOT / src).read_text(encoding="utf-8")
+        if src == 'js/art.js':
+            code = re.sub(r'assets/birds/[\w-]+\.svg', lambda m: 'data:image/svg+xml;base64,' +
+                          base64.b64encode((ROOT / m[0]).read_bytes()).decode('ascii'), code)
         return "<script>\n" + code + "\n</script>"
 
     html = re.sub(r'<script src="(js/[^"]+)"></script>', inline, html)

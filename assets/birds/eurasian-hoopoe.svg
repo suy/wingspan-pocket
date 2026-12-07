@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="bird"><title id="bird">Eurasian Hoopoe (Upupa epops) in sandy grassland</title>
+<defs>
+<linearGradient id="sky" x2=".18" y2="1"><stop stop-color="#e1e7dc"/><stop offset="1" stop-color="#fbefd3"/></linearGradient>
+<linearGradient id="plume" x1=".2" x2=".8" y2="1"><stop stop-color="#f3bb7f"/><stop offset=".62" stop-color="#db915d"/><stop offset="1" stop-color="#ae6745"/></linearGradient>
+<linearGradient id="breast" x1=".55" x2=".8" y2="1"><stop stop-color="#e9aa77"/><stop offset=".45" stop-color="#cf885f"/><stop offset=".77" stop-color="#e5b48b"/><stop offset="1" stop-color="#ece0c2"/></linearGradient>
+<clipPath id="fold"><path d="M207 107C194 97 169 105 145 121Q114 144 77 179Q93 180 109 173L101 180Q135 176 163 160C190 144 215 123 207 107Z"/></clipPath>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#d5c59e" opacity=".55" d="M0 193Q52 178 113 190T235 190Q312 171 360 184V240H0Z"/>
+<path fill="#e2c99e" d="M0 208Q59 193 111 199Q162 203 194 197Q265 189 360 201V240H0Z"/>
+<path fill="#ab986f" opacity=".72" d="M18 202q-4-16-12-24 10 5 15 18-2-22 3-32 0 20 1 32l10-15-9 20zM308 197q-1-12-7-22 8 6 10 17 2-23 13-38-9 22-10 39l15-14-13 18z"/>
+<path fill="#bfa883" d="M124 204q51-9 109-4-31 7-109 4zM43 219l15-2 6 2zM274 213l9-2 4 2z"/>
+<!-- Tail and its single transverse sash -->
+<path fill="#2f3030" d="M157 133Q106 147 36 168Q26 172 20 178Q25 181 40 179L32 184Q66 186 107 171L160 151Z"/>
+<path fill="#f5ebd6" d="M64 160l13-4q-3 10 9 21l-15 4q-11-8-7-21z"/>
+<g fill="none" stroke="#62564c" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M170 166l4 15-8 17-11 4m11-4 14 2m-14-2-8-2M195 166l-1 16 6 17 15 2m-15-2-11 5m11-5-8-1"/></g>
+<!-- Cinnamon mantle running into the face and sandy underparts -->
+<path fill="url(#breast)" stroke="#976c50" stroke-width="1" d="M107 154Q130 126 163 108Q194 92 206 71Q218 51 238 59Q252 62 258 77L255 89Q241 96 234 109Q229 130 214 151Q200 172 177 176Q150 181 128 165L111 169L119 161L98 164Z"/>
+<!-- Separate vanes of the erect crest -->
+<g fill="url(#plume)"><path d="M219 79Q184 86 149 76Q142 72 148 69Q168 62 219 79Z"/><path d="M220 77Q177 72 146 55Q139 49 146 47Q170 46 220 77Z"/><path d="M222 76Q179 60 155 32Q153 25 162 28Q187 37 222 76Z"/><path d="M224 75Q189 47 178 19Q176 12 183 15Q206 31 224 75Z"/><path d="M226 73Q204 40 201 14Q202 7 208 13Q224 31 226 73Z"/><path d="M229 73Q219 37 225 17Q228 9 232 18Q239 40 229 73Z"/><path d="M232 72Q233 39 245 26Q252 20 251 30Q247 53 232 72Z"/></g>
+<g fill="#303132"><path d="M159 78Q149 77 146 74Q141 68 158 67l7 1q-7 4-6 10Z"/><path d="M158 61Q139 53 143 48Q147 44 165 51q-8 2-7 10Z"/><path d="M167 45Q149 30 156 27Q162 25 175 36q-6 1-8 9Z"/><path d="M184 32Q174 15 179 14Q184 12 195 26q-7-1-11 6Z"/><path d="M203 27Q198 9 204 10Q208 10 216 25q-8-3-13 2Z"/><path d="M222 30Q223 13 228 13Q234 14 235 31q-6-5-13-1Z"/><path d="M239 38Q247 21 251 24Q255 27 247 43q-1-6-8-5Z"/></g>
+<path fill="#e3a06d" d="M199 86Q214 67 224 62Q244 52 256 73L257 84Q241 88 232 103Q229 87 213 87L217 83Z"/>
+<path fill="#c78257" d="M219 83q13-8 24-5-13 1-19 8zM219 92q10-6 17-6-9 4-14 9z"/>
+<path fill="#343335" d="M253 74C275 77 312 92 336 111C310 96 276 85 254 84Z"/><path fill="#806d5d" d="M255 76q32 7 59 22-35-16-59-19Z"/>
+<path fill="#f2c99b" d="M232 74q8-11 17-1-8-5-17 1z"/><circle cx="242" cy="75" r="4.7" fill="#332b29"/><circle cx="243" cy="73.7" r="1.25" fill="#fff7e2"/>
+<g clip-path="url(#fold)"><path fill="#323334" d="M70 95h145v90H70z"/>
+<path fill="#f4ebd6" d="M175 98q13 14 38 16l-3 8q-28-3-44-19ZM150 114q17 19 46 22l-7 8q-32-5-48-23ZM124 134q19 19 47 21l-9 9q-30-4-47-21ZM99 156q11 13 38 16l-12 5q-20-2-33-14Z"/>
+<path fill="#b78964" d="M158 115q27-24 53-13l-2 9q-21 1-37-4l6 7z"/>
+<path fill="none" stroke="#a99c86" stroke-width="1" opacity=".6" d="M179 136q-34 25-88 40M170 147q-24 18-59 28"/></g>
+<path fill="#bb8767" d="M204 148l9-10q-2 8-8 13zM194 158l10-9q-3 8-10 11z"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">Splendid Fairywren (Malurus splendens), breeding male in mallee scrub</title>
+<defs><linearGradient id="dust" x2=".4" y2="1"><stop stop-color="#e4e6cc"/><stop offset="1" stop-color="#f3d9bd"/></linearGradient><linearGradient id="blue" x2=".8" y2="1"><stop stop-color="#59c5e1"/><stop offset=".45" stop-color="#3589d2"/><stop offset="1" stop-color="#354e9e"/></linearGradient></defs>
+<path fill="url(#dust)" d="M0 0h360v240H0z"/><g fill="#a1b29b" opacity=".46"><path d="M0 151q29-38 50-47-11 32-50 47m22-27q-7-38 6-60 12 27-6 60M283 240q19-39 77-69v5q-47 28-72 64zm43-46q-9-33 1-49 10 25-1 49m13-10q0-30 19-41-2 22-19 41"/></g>
+<path fill="#73614f" d="M0 212q67-2 127-18 47-13 102-15 77-3 131-33v8q-61 31-129 33-59 2-102 16-64 19-129 21z"/><path fill="none" stroke="#a89273" stroke-width="2" d="M18 216q56-4 105-18m118-15q46-3 74-15"/>
+<path fill="none" stroke="#807963" stroke-width="3" d="M277 176q22-20 30-51m-12 31 31-24"/><path fill="#859982" d="M306 133q-10-19 4-40 7 21-4 40m6 9q14-26 37-25-10 20-37 25m-15 15q-16-9-18-33 18 10 18 33"/>
+<!-- Narrow graduated feathers cocked high above the back. -->
+<path fill="#304f80" d="M144 145Q108 115 73 18q-6-11-8-4 2 42 23 86L64 62q0 29 40 77l26 19z"/><path fill="#497fa9" d="M133 143Q95 100 69 21q10 67 57 125z"/><path fill="#8ebbc5" d="M99 100Q78 54 73 34q13 43 29 66z"/>
+<g fill="none" stroke="#71554c" stroke-width="3.5" stroke-linecap="round"><path d="M163 158l-6 17 9 12-12 5m12-5 10 3m20-32-3 13 9 11-11 5m11-5 10 4"/></g>
+<path fill="url(#blue)" stroke="#465e7d" stroke-width="1.4" d="M106 137q23-13 45-34 16-17 30-18 3-24 28-29 27-5 39 17 11 19-3 40-6 9-11 23-12 29-41 34-32 5-55-13l-28-9 12-4z"/>
+<path fill="#243043" d="M180 84q7 12 24 16l36-6-3 11q-17 9-30 3-13-5-21-4l-10-9zm1 36q22 9 52-2l-5 14q-24 10-53-1z"/>
+<path fill="#314c9b" d="M201 99q22 4 40-8 9 15-5 27-16 12-41 7z"/><path fill="#62c8eb" d="M186 78q10-24 34-21 14 1 21 12-19-7-40 6z"/>
+<path fill="#233044" d="M198 84q19-11 43-9l11 6-9 8q-18-9-39 4z"/><path fill="#7acfed" d="M188 94q10-13 25-10l20 5q-16 17-36 16l5-5-16 2z"/>
+<circle cx="235" cy="79" r="4.7" fill="#121e29"/><circle cx="236.2" cy="77.8" r="1.4" fill="#fff4d9"/><path fill="#27333c" d="M247 77q14 1 26 9l-26 2z"/>
+<path fill="#406aa4" d="M183 100q-16-10-38 4-15 11-36 39 23 6 54-11 25-16 20-32z"/><path fill="#498fd0" d="M179 100q-23-8-44 17 18 4 37-9l-7 9q17-7 14-17z"/><path fill="none" stroke="#83a9c5" stroke-width="1.8" d="M162 119q-16 12-35 17m40-12q-19 13-34 15"/></svg>

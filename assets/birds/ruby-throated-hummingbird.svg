@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Ruby-throated Hummingbird (Archilochus colubris) hovering at a trumpet flower</title>
+<defs>
+<linearGradient id="air" x2=".8" y2="1"><stop stop-color="#e1e9d8"/><stop offset="1" stop-color="#f9ebce"/></linearGradient>
+<linearGradient id="mantle" x1=".2" x2=".8" y2="1"><stop stop-color="#8cab54"/><stop offset=".38" stop-color="#41845b"/><stop offset=".72" stop-color="#236953"/><stop offset="1" stop-color="#354c46"/></linearGradient>
+<linearGradient id="silk" x2=".2" y2="1"><stop stop-color="#bcc7b8"/><stop offset=".58" stop-color="#84998d"/><stop offset="1" stop-color="#425e59"/></linearGradient>
+<linearGradient id="ruby" x1=".75" x2=".24" y2="1"><stop stop-color="#ff8861"/><stop offset=".32" stop-color="#ed3e54"/><stop offset=".66" stop-color="#a92046"/><stop offset="1" stop-color="#562d42"/></linearGradient>
+<linearGradient id="bell" x2=".25" y2="1"><stop stop-color="#ffaf67"/><stop offset=".6" stop-color="#ed7752"/><stop offset="1" stop-color="#be5347"/></linearGradient>
+</defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/><circle cx="214" cy="69" r="47" fill="#faf3dc"/>
+<!-- The vine returns along the margin, leaving open air below the bird. -->
+<path d="M350 248Q330 206 349 161Q357 142 347 117" fill="none" stroke="#75805b" stroke-width="4"/>
+<path d="M340 209Q314 209 299 179Q330 182 340 209ZM346 172Q345 150 365 138Q363 161 346 172Z" fill="#8d9f71"/>
+<path d="M340 207Q326 194 308 185" fill="none" stroke="#68815e" stroke-width="1.4"/>
+<!-- Five-lobed trumpet in profile -->
+<path d="M350 121Q323 121 311 111Q302 104 294 110Q288 116 284 109Q282 104 286 97Q275 95 277 87Q279 81 288 84Q282 72 289 70Q298 68 300 79Q303 68 309 73Q314 76 309 86Q314 103 350 115Z" fill="url(#bell)"/>
+<path d="M287 84Q294 85 298 78Q297 89 307 96Q298 96 294 105Q294 96 284 95Q293 92 287 84Z" fill="#a84743"/>
+<path d="M306 91Q318 108 340 114Q318 112 306 99Z" fill="#ffc082"/><path d="M353 123Q346 124 337 119L341 117L334 112Q347 113 351 117Z" fill="#738359"/>
+<!-- Offset opaque sweeps of the far wing -->
+<path d="M155 130Q110 113 71 52Q58 33 53 15Q91 37 127 73Q155 98 157 119Z" fill="#c6d0bf"/>
+<path d="M157 128Q121 108 88 60L66 25Q114 56 142 89Q159 108 157 128Z" fill="#aebfb0"/>
+<!-- Narrow forked tail -->
+<path d="M113 151Q85 175 32 203Q46 206 80 192L45 214Q69 213 120 179L139 153Z" fill="#334847"/>
+<path d="M119 154Q88 181 49 197Q88 185 128 161Z" fill="#527466"/>
+<!-- Unbroken shoulder, crown and breast contour -->
+<path d="M84 178Q102 149 130 127Q151 111 173 103Q183 98 188 85Q197 65 218 67Q238 68 245 84Q250 96 239 107Q231 116 225 128Q207 153 176 163Q146 176 119 171L94 183L98 175Z" fill="url(#mantle)" stroke="#445e4b" stroke-width="1.4"/>
+<path d="M123 169Q152 161 171 142Q187 126 197 104Q212 104 237 105Q230 116 224 128Q206 152 176 162Q148 173 123 169Z" fill="#e9e4cd"/>
+<path d="M129 168Q157 158 177 138Q172 151 161 158Q176 154 187 147Q166 166 142 168Z" fill="#bbc6ac"/>
+<!-- Broad proximal coverts and pointed swept primaries -->
+<path d="M165 128Q161 109 132 92Q80 61 24 31Q39 60 77 91L62 83Q84 108 120 125Q143 142 158 140Q167 138 165 128Z" fill="url(#silk)"/>
+<path d="M31 38Q75 77 127 104Q81 85 49 58ZM52 65Q91 95 129 111Q93 100 68 81ZM79 93Q108 112 137 120Q105 116 79 93Z" fill="#667e76"/>
+<path d="M115 96Q151 105 162 122Q169 135 157 137Q144 138 128 124L143 128Q130 120 120 111L138 118Z" fill="#4c7663"/>
+<path d="M184 96Q193 73 211 71Q221 69 230 76Q204 72 192 93Z" fill="#95b967"/>
+<path d="M198 92Q216 87 235 85L245 89Q246 98 235 105Q222 113 208 106Z" fill="#294840"/>
+<path d="M202 103Q215 106 225 99Q234 96 243 94Q239 109 227 119L219 123L220 119L210 125L211 120L202 122Q205 112 202 103Z" fill="url(#ruby)"/>
+<path d="M211 107l8 -2 -5 5ZM224 103l8 -3 -5 6ZM219 112l7 -3 -4 5Z" fill="#ff896d"/>
+<path d="M238 85Q262 84 295 88Q269 88 240 92Z" fill="#273936"/><path d="M244 86Q266 85 281 87L245 88Z" fill="#657469"/>
+<circle cx="225" cy="84" r="5.1" fill="#849578"/><circle cx="225" cy="84" r="4" fill="#17292a"/><circle cx="226.1" cy="82.8" r="1.2" fill="#fff7de"/>
+<path d="M217 94q4 1 7 -1q-2 5 -7 4Z" fill="#e4e6cc"/>
+<path d="M163 165q-3 5 -8 6q0 -4 4 -6m1 4q-3 5 -7 5" fill="none" stroke="#49544b" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,10 +1,52 @@
 /* Wingspan Pocket — original procedural artwork drawn with p5.js.
- * Every bird portrait is generated from a small shape/color recipe in data.js,
- * so none of the published card illustrations are reproduced.
+ * Original SVG field-guide portraits override the procedural recipe by species.
+ * All other birds still use the shape/color recipes in data.js.
  * Images are rendered once to off-screen p5.Graphics and cached as data URLs.
  */
 
 const ART = { bird: {}, food: {}, egg: null, eggOutline: null };
+
+const FIELD_GUIDE = {
+  'Milvus migrans': 'assets/birds/black-kite.svg',
+  'Struthio camelus': 'assets/birds/common-ostrich.svg',
+  'Corvus corax': 'assets/birds/common-raven.svg',
+  'Sturnus vulgaris': 'assets/birds/european-starling.svg',
+  'Pica pica': 'assets/birds/eurasian-magpie.svg',
+  'Camaroptera brachyura': 'assets/birds/green-backed-camaroptera.svg',
+  'Passer domesticus': 'assets/birds/house-sparrow.svg',
+  'Dacelo novaeguineae': 'assets/birds/laughing-kookaburra.svg',
+  'Eudyptula minor': 'assets/birds/little-penguin.svg',
+  'Pandion haliaetus': 'assets/birds/osprey.svg',
+  'Falco peregrinus': 'assets/birds/peregrine-falcon.svg',
+  'Tyrannus forficatus': 'assets/birds/scissor-tailed-flycatcher.svg',
+  'Menura novaehollandiae': 'assets/birds/superb-lyrebird.svg',
+  'Podargus strigoides': 'assets/birds/tawny-frogmouth.svg',
+  'Meleagris gallopavo': 'assets/birds/wild-turkey.svg',
+  'Setophaga ruticilla': 'assets/birds/american-redstart.svg',
+  'Turdus migratorius': 'assets/birds/american-robin.svg',
+  'Haliaeetus leucocephalus': 'assets/birds/bald-eagle.svg',
+  'Hirundo rustica': 'assets/birds/barn-swallow.svg',
+  'Anas platyrhynchos': 'assets/birds/mallard.svg',
+  'Bubo scandiacus': 'assets/birds/snowy-owl.svg',
+  'Ramphastos sulfuratus': 'assets/birds/keel-billed-toucan.svg',
+  'Pelecanus erythrorhynchos': 'assets/birds/american-white-pelican.svg',
+  'Sula nebouxii': 'assets/birds/blue-footed-booby.svg',
+  'Pavo cristatus': 'assets/birds/indian-peafowl.svg',
+  'Malurus splendens': 'assets/birds/splendid-fairywren.svg',
+  'Sagittarius serpentarius': 'assets/birds/secretarybird.svg',
+  'Aptenodytes forsteri': 'assets/birds/emperor-penguin.svg',
+  'Dryocopus pileatus': 'assets/birds/pileated-woodpecker.svg',
+  'Pharomachrus mocinno': 'assets/birds/resplendent-quetzal.svg',
+  'Archilochus colubris': 'assets/birds/ruby-throated-hummingbird.svg',
+  'Balaeniceps rex': 'assets/birds/shoebill.svg',
+  'Upupa epops': 'assets/birds/eurasian-hoopoe.svg',
+  'Fratercula arctica': 'assets/birds/atlantic-puffin.svg',
+  'Cyanocitta cristata': 'assets/birds/blue-jay.svg',
+  'Trichoglossus moluccanus': 'assets/birds/rainbow-lorikeet.svg',
+  'Cardinalis cardinalis': 'assets/birds/northern-cardinal.svg',
+  'Tyto alba': 'assets/birds/barn-owl.svg',
+  'Platalea ajaja': 'assets/birds/roseate-spoonbill.svg',
+};
 
 const FOOD_STYLE = {
   I: { bg: '#f1d2a8', ink: '#6b3d16' },
@@ -21,7 +63,7 @@ function setup() {
   const jobs = [];
   FOOD_TYPES.concat(['W']).forEach(f => jobs.push(() => { ART.food[f] = foodIcon(f); }));
   jobs.push(() => { ART.egg = eggIcon(false); ART.eggOutline = eggIcon(true); });
-  BIRDS.forEach(b => jobs.push(() => { ART.bird[b.id] = birdArt(b); }));
+  BIRDS.forEach(b => jobs.push(() => { ART.bird[b.id] = FIELD_GUIDE[b.sci] || birdArt(b); }));
   let k = 0;
   function step() {
     const end = Math.min(jobs.length, k + 6);

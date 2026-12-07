@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="name" aria-describedby="note">
+<title id="name">Black Kite (Milvus migrans)</title><desc id="note">A brown kite banks to the right above a winding river, showing its shallowly forked tail, angled wings and spread black flight feathers.</desc>
+<defs><linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#d5e4e6"/><stop offset="1" stop-color="#fff0cf"/></linearGradient><linearGradient id="mantle" x2=".8" y2="1"><stop stop-color="#ab8058"/><stop offset=".5" stop-color="#805b42"/><stop offset="1" stop-color="#513e33"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/><path fill="#d3d4b8" d="M0 185q48-28 92-10t94 1q48-24 98-18t76-4v86H0z"/><path fill="#b5bca1" d="M0 198q69-26 135-7t123-4q48-20 102-17v70H0z"/><path fill="#dde0c9" d="M296 176q-150 27-118 33t-27 31H45q152-30 111-31t140-33z"/>
+<!-- Far wing bends at the wrist; each primary tapers to a separate tip. -->
+<path fill="#443831" d="M181 106Q157 78 145 56L94 35Q82 30 88 30L132 41L84 19Q81 16 90 18L135 33L98 10Q98 7 105 10L145 29L120 8Q121 5 129 10L158 29L145 12Q151 12 171 31Q184 44 185 58L218 98Z"/>
+<path fill="url(#mantle)" d="M183 102Q164 76 151 52L125 37L155 47L130 29L160 41L149 26Q174 37 178 55Q183 69 210 93Z"/>
+<!-- Rudder with the central pair distinctly shorter than the outer feathers. -->
+<path fill="#534036" d="M177 94Q128 102 39 96L65 118L48 144Q117 131 181 116Z"/><g fill="none" stroke="#846950" stroke-width="2"><path d="M54 101l93 4M65 110l81-2M68 119l82-8M61 136l93-21"/></g>
+<path fill="url(#mantle)" d="M133 103Q160 92 187 90Q210 90 226 80Q242 70 255 78Q265 83 263 93Q260 102 246 102L229 105Q206 121 171 119L139 123L146 115L128 114Z"/>
+<path fill="#a4937d" d="M217 90q13-19 31-15q14 2 16 14l-7 9q-13 7-30 4l10-6-15 3 9-7z"/><path fill="#625447" d="M230 85l15-6-9 7zm0 10 16-8-10 8zm9 3 12-8-7 8z"/><path fill="#caa450" d="M256 83q11-2 15 5l-8 7-8-3z"/><path fill="#393733" d="M266 85q13 2 9 14l-4-6-10-1z"/><circle cx="252" cy="84" r="3.4" fill="#392f27"/><circle cx="253" cy="83" r="1" fill="#faf1cc"/>
+<!-- Near wing sweeps back below the body. -->
+<path fill="#403631" d="M211 100Q222 116 207 143L185 172Q172 188 130 210Q122 214 126 208L155 185L110 209Q102 212 107 205L145 176L93 200Q87 201 93 195L137 165L85 184Q80 184 87 178L138 151L96 162Q91 162 98 157L150 131L166 107Q184 90 211 100Z"/>
+<path fill="#9c7857" d="M206 105Q218 117 200 142L177 167L149 188L161 169L134 185L154 163L126 177L151 155L124 164L154 144L137 148L159 131L173 111Z"/><path fill="url(#mantle)" d="M207 99q14 9-1 33l-19 22 3-11-16 15 5-12-19 15 9-15-16 9 16-23-15 10q8-11 13-25 16-28 40-18z"/><g fill="#b59370"><path d="M194 106q-14 3-21 17l12-10-3 7zM202 116l-17 20 9-6-3 7q11-12 11-21z"/></g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">American White Pelican (Pelecanus erythrorhynchos) soaring above a prairie lake</title>
+<defs>
+ <linearGradient id="air" x2=".25" y2="1"><stop stop-color="#b9d1da"/><stop offset="1" stop-color="#f7e7c9"/></linearGradient>
+ <linearGradient id="wing" x2=".4" y2="1"><stop stop-color="#fcf8e9"/><stop offset=".55" stop-color="#e6e5dc"/><stop offset="1" stop-color="#a9b5b8"/></linearGradient>
+ <linearGradient id="pouch" x2=".2" y2="1"><stop stop-color="#f4c968"/><stop offset="1" stop-color="#d9924d"/></linearGradient>
+</defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/>
+<path fill="#aebaa7" d="M0 184q38-19 82-10t87 6q41-3 75-14t67-7l49 8v28H0z"/><path fill="#c3d5d0" d="M0 188q84-15 152-1 61 10 112-7t96-9v69H0z"/><path fill="#e3e3ce" d="M0 196q62-14 124-7l28 5q-78-7-152 8zm212 8q55-14 100-16-65 9-88 18zm53 15q48-14 95-13v5q-39-1-95 8z"/>
+<!-- The far wing is foreshortened; its dark flight feathers frame the white coverts. -->
+<path fill="#43494b" d="M168 125Q149 91 146 66l-8-45q5-1 13 14l-3-23q5 1 13 20l-1-22q7 3 12 23l3-17q7 6 8 24l4-13q5 9 4 25 15 27 24 61l-19 19z"/>
+<path fill="url(#wing)" stroke="#959f9f" d="M161 43q9 7 15 22l-5-26q12 10 18 29l-4-18q20 23 30 55l-5 17-38 5q-3-36-11-84z"/>
+<path fill="#ce9156" d="M135 125l-22 1-13 8 13-2-6 6 17-6 15-1z"/><path fill="#b9c3c4" stroke="#8d989a" d="M153 109l-48 5q3 10 22 17l30-3z"/>
+<path fill="url(#wing)" stroke="#969c99" stroke-width="1.3" d="M120 115q20-6 39-14 22-10 49-7l25 5q5-11 19-14 15-3 24 9l5 13-13 11q-5 16-23 19l-26-2q-43 11-76-2z"/>
+<path fill="#faf6e5" d="M219 110q18 4 25-10 1-12 14-12 15 0 19 14l-11 11q-10 18-26 17-21-1-28-10 12 2 23-3z"/><path fill="#eddfb7" d="M247 91l-12 4 8-9-8 1q14-12 31 1z"/>
+<path fill="url(#pouch)" stroke="#b78448" stroke-width="1.2" d="M270 101q27 10 74 28 4 4-3 4l-49-2q-22-1-33-16z"/><path fill="#e8b451" d="M269 101l10-1 68 28-4 2-77-22z"/><path fill="none" stroke="#b87940" stroke-width="1.3" d="M269 109l72 21"/><path fill="#e8b456" d="M260 102q3-9 11-7l6 7-7 7z"/><circle cx="266" cy="100" r="3.4" fill="#343b3c"/>
+<!-- Broad near wing banks toward the viewer, black fingers spread at the wrist. -->
+<path fill="#30393f" d="M195 110q-28-20-58-34L84 48 28 23q-5 3 27 25L14 30q-5 5 35 27L8 43q-1 7 38 24L9 59q0 7 39 19l-28-3q2 8 43 15 36 23 82 40 27 6 50-7z"/>
+<path fill="url(#wing)" stroke="#929da1" stroke-width="1.2" d="M196 113q-16-23-50-39Q102 51 68 39L46 31q9 12 37 28L58 48q8 11 31 23L67 61q8 11 34 24l-19-6q28 24 62 37 36 16 52-3z"/>
+<path fill="#bfc7c7" d="M90 62q26 16 49 24-28-6-49-24zm8 16q26 16 50 21-24-1-50-21zm13 17q20 12 44 17-27-1-44-17z"/>
+<path fill="#626b6d" d="M53 73q25 10 52 25-27-11-52-25zm15 12q31 11 48 23-21-9-48-23z"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Roseate Spoonbill sweeping its bill above the tidal flats</title>
+<defs>
+  <linearGradient id="lagoon" x2=".18" y2="1"><stop stop-color="#f3e7cf"/><stop offset=".48" stop-color="#e4ead9"/><stop offset=".72" stop-color="#b9d6cb"/><stop offset="1" stop-color="#8fbeb8"/></linearGradient>
+  <linearGradient id="rose" x2=".24" y2="1"><stop stop-color="#fae4db"/><stop offset=".42" stop-color="#f8b8b9"/><stop offset="1" stop-color="#ce677c"/></linearGradient>
+  <linearGradient id="bill" x2=".65" y2="1"><stop stop-color="#aaa48e"/><stop offset="1" stop-color="#656b66"/></linearGradient>
+</defs>
+<path fill="url(#lagoon)" d="M0 0h360v240H0z"/><circle cx="258" cy="47" r="29" fill="#fff1cd" opacity=".8"/>
+<path d="M0 111Q46 89 87 101T167 111T260 108T360 100V118H0Z" fill="#99b9a2" opacity=".7"/>
+<path d="M0 122Q85 115 162 122T360 118" fill="none" stroke="#e9eedb" stroke-width="4"/>
+<g fill="none" stroke-linecap="round"><path d="M14 173q22-3 40-1m212-22q34-4 60-2M29 211q43-4 65-1m154-18q22-3 45-1M78 224q69-6 114-1" stroke="#d7e6d9" stroke-width="2.5"/><path d="M81 202q33-5 72-1m-47 4q27-2 48-1" stroke="#709f9a" stroke-width="2"/></g>
+<!-- Two long, jointed legs: one planted, one trailing. -->
+<g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M130 131l-7 32-8 36 13 2m-13-2-12 3" stroke="#86595e" stroke-width="4.4"/><path d="M147 133l-4 31-23 27 9 2m-9-2-10 2" stroke="#a37072" stroke-width="4"/><path d="M124 162l-3 4m23-2-3 3" stroke="#735860" stroke-width="5"/></g>
+<path d="M88 99Q68 105 40 122L69 121L49 132Q83 133 107 119Z" fill="#ca7977"/><path d="M85 105L53 125L88 117" fill="#e6aaa0"/>
+<!-- Back and arched neck form one outline; the bill has a narrow shaft and broad tip. -->
+<path d="M64 115Q73 91 103 83Q134 70 159 84Q174 91 181 92Q191 92 199 76Q206 61 214 55Q226 46 238 53Q248 58 245 70Q242 76 234 79Q221 81 215 96Q208 121 191 131Q175 141 153 139L143 147L133 142L126 147L117 140Q90 135 64 115Z" fill="url(#rose)" stroke="#b67d82" stroke-width="1.5"/>
+<path d="M157 85Q180 98 190 90Q199 81 205 68Q214 53 226 53L236 69Q217 75 211 93Q204 115 186 123Q171 130 154 126Q167 111 157 85Z" fill="#f7eee2"/>
+<path d="M206 70Q204 59 214 51Q228 42 239 52Q249 59 244 69Q238 77 226 76L214 82Z" fill="#b4b8a0"/><path d="M209 58Q214 49 222 48L222 55L214 65Z" fill="#839782"/>
+<path d="M215 75Q223 72 229 76L222 82L214 85Z" fill="#bf6e72"/>
+<path d="M235 63Q251 69 271 80L296 93Q304 95 315 98Q323 100 324 106Q322 111 313 111Q303 111 296 105L286 97Q261 83 234 73Z" fill="url(#bill)" stroke="#656d66" stroke-width="1.5"/>
+<path d="M240 69Q269 82 293 97Q305 104 318 106" fill="none" stroke="#c6bea5" stroke-width="1.7" stroke-linecap="round"/>
+<circle cx="231" cy="60" r="4.4" fill="#f8d3ad"/><circle cx="231" cy="60" r="3" fill="#863d40"/><circle cx="231" cy="60" r="1.5" fill="#262c2b"/>
+<path d="M158 88Q141 76 111 87Q86 96 65 116Q95 124 120 122Q148 121 159 107Q166 95 158 88Z" fill="#ee9aa8"/>
+<path d="M148 91Q130 84 111 94Q104 99 97 108Q111 106 120 108L111 114Q132 113 145 106Q157 99 148 91Z" fill="#d95078"/>
+<g fill="none" stroke-linecap="round"><path d="M124 97q9-6 18-5m-24 13q13-7 21-7M83 112q9-9 22-13M79 118q14-7 25-8" stroke="#f9c9c5" stroke-width="2.4"/><path d="M163 131q10 0 21-5m-52 10 7 3" stroke="#ce8995" stroke-width="2"/></g>
+<g fill="none" stroke="#7a9e85" stroke-width="2" opacity=".77"><path d="M329 184q1-30 12-55m-12 55q-5-23-14-35m19 37q12-21 17-28M18 146Q17 118 9 104m11 40q6-23 13-34"/></g>
+</svg>

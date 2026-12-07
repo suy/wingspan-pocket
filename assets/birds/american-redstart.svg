@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">American Redstart (Setophaga ruticilla) fanning its tail in a woodland thicket</title>
+<defs><linearGradient id="mist" x2=".7" y2="1"><stop stop-color="#bfcec0"/><stop offset="1" stop-color="#f3ebcc"/></linearGradient><linearGradient id="ink" x2=".8" y2="1"><stop stop-color="#435056"/><stop offset=".6" stop-color="#262c31"/><stop offset="1" stop-color="#161c20"/></linearGradient></defs>
+<path fill="url(#mist)" d="M0 0h360v240H0z"/>
+<g fill="#789780" opacity=".24"><path d="M18 240Q57 131 44 0h8q12 148-24 240zM48 85Q16 68 13 38q28 8 35 47m2-41Q60 12 86 5 78 35 50 44M326 240q-19-83 34-167v14q-40 79-27 153zM328 155q-25-10-28-39 24 11 28 39"/></g>
+<path fill="#635b49" d="M0 224q98-51 167-48 103 3 193-48v8q-86 49-192 47Q94 182 0 235z"/><path fill="none" stroke="#867b5d" stroke-width="3" d="M285 161q25-21 27-54m-4 22 17-11"/><path fill="#829263" d="M312 114q-10-17 3-34 7 19-3 34m10 7q3-16 22-18-5 15-22 18"/>
+<!-- Cocked, spread tail: orange basal panels, dark terminal band. -->
+<path fill="#252c32" d="M151 146Q96 118 46 63l11-3-7-8 12-1-6-10 15 3-3-12q46 24 92 105z"/><path fill="#f49b41" d="M147 139Q103 116 71 86l7-1-7-10q40 28 76 64m2-4Q111 96 87 65l9 3-5-10q34 29 58 77"/>
+<path fill="none" stroke="#4a4942" stroke-width="3" stroke-linecap="round" d="m169 150 8 26-10 4m10-4 8 4m6-32 8 28-9 4m9-4 9 3"/>
+<path fill="#eee9d9" stroke="#696d64" d="M132 132q22-28 55-43l40-5q16 22-1 48-17 28-43 28-27 1-51-28z"/>
+<path fill="url(#ink)" d="M121 135q27-29 55-48 13-9 17-24 6-22 30-22 25-1 32 19 6 19-12 34-8 10-10 24-19 15-40 4l-36 17z"/>
+<path fill="#ef8135" d="M191 108q14 11 36 10-6 15-24 25-14-2-26-12z"/>
+<path fill="#30383e" stroke="#20272b" d="M195 86q-29-7-49 14l-38 44q30 0 59-15 33-20 34-35z"/><path fill="#f39a41" d="M173 98q11-1 18 2-9 12-25 20l-14 3q8-14 21-25z"/><path fill="#556066" d="m118 139 35-27-12 14zm35-36q18-20 35-16-18 6-35 16"/>
+<path fill="#252b2b" d="m253 61 24 1-22 8z"/><circle cx="242" cy="60" r="4.6" fill="#101619"/><circle cx="243" cy="59" r="1.5" fill="#fff4da"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">Mallard (Anas platyrhynchos), a drake on a reed-lined pond</title>
+<defs>
+ <linearGradient id="pond" x2=".25" y2="1"><stop stop-color="#f6e7c7"/><stop offset=".51" stop-color="#dce1cb"/><stop offset="1" stop-color="#9fbfba"/></linearGradient>
+ <linearGradient id="silk" x2=".7" y2="1"><stop stop-color="#59886a"/><stop offset=".42" stop-color="#18665b"/><stop offset="1" stop-color="#183e42"/></linearGradient>
+ <linearGradient id="flank" x2=".2" y2="1"><stop stop-color="#988f80"/><stop offset=".55" stop-color="#e1ded1"/><stop offset="1" stop-color="#aaa99e"/></linearGradient>
+</defs>
+<path fill="url(#pond)" d="M0 0h360v240H0z"/>
+<path fill="#aeba9f" opacity=".55" d="M0 111q49-19 94-7t94-3q60-18 105-6t67-2v14q-40 5-80 0t-97 5q-52 10-98 2t-85 8z"/>
+<g stroke="#909375" stroke-width="2" fill="none"><path d="M8 163Q20 113 15 50m9 102q0-49 14-99m-25 88Q9 99 0 90m24 48q13-34 25-42"/></g><path stroke="#90836a" stroke-width="6" stroke-linecap="round" d="M15 61l-1-18m21 25 5-21"/>
+<path fill="#789e99" opacity=".55" d="M18 167q61-17 141-10t156-2q-35 16-113 17t-184-5z"/>
+<path fill="#333c3e" d="M107 128Q72 121 32 102q8 17 26 33l-19-6q15 24 61 29z"/>
+<path fill="url(#flank)" stroke="#827f71" stroke-width="1.3" d="M56 133q28 4 63-17 40-23 84-17l41-12q32 14 33 41 2 25-26 33-72 18-158 0-25-6-37-28z"/>
+<path fill="#834e39" d="M209 101q16-10 19-26l33 4q-5 15 5 26 25 30 3 48-13 12-36 12 13-27-6-45z"/><path fill="#f6f1dc" d="M222 89q14 6 36-3l1 7q-20 11-40 3z"/>
+<path fill="url(#silk)" d="M221 87q5-11-3-24-10-19 5-33 10-10 29-8 22 2 26 23l4 14-13 10q-11 5-11 18-17 10-37 0z"/>
+<path fill="#477e67" d="M224 42q10-21 32-14-17 0-32 14z"/><path fill="#d5ae48" stroke="#968044" stroke-width="1.1" d="M275 48q7 8 24 10l17 3q7 5-3 9-17 5-46-5 8-7 8-17z"/><path fill="#473f34" d="M309 62q13 0 10 5l-8 2z"/><circle cx="264" cy="46" r="4.6" fill="#252925"/><circle cx="265" cy="44.7" r="1.3" fill="#fff5da"/>
+<path fill="#746f61" d="M213 107q-27-20-64-9-33 11-80 19 39 22 91 19 35-2 53-29z"/><path fill="#b7ac97" d="M211 106q-34-18-62-4l-38 15q51 3 81 6z"/>
+<path fill="#f4f0db" d="M108 116q22 5 50 4l-13 14q-34 0-55-10z"/><path fill="#43577e" d="M105 119q22 5 49 4l-9 8q-30 0-49-8z"/>
+<path fill="none" stroke="#343936" stroke-width="4" stroke-linecap="round" d="M77 122q-24-9-22-21 3-8 9-1m8 17q-11-12-5-17"/>
+<path fill="none" stroke="#e8ebd9" stroke-linecap="round" stroke-width="2.5" d="M16 171q23-6 55 0m18 9q47 6 83 2m64-9q42-1 75-12m-57 37q22 0 39-4"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">Shoebill (Balaeniceps rex) standing in a papyrus marsh</title>
+<defs>
+<linearGradient id="air" x2="0" y2="1"><stop stop-color="#e4e6d9"/><stop offset=".59" stop-color="#faf0d7"/><stop offset="1" stop-color="#bacab9"/></linearGradient>
+<linearGradient id="water" x2=".12" y2="1"><stop stop-color="#cbd7bd"/><stop offset="1" stop-color="#93b5ac"/></linearGradient>
+<linearGradient id="slate" x2=".55" y2="1"><stop stop-color="#adbfc5"/><stop offset=".55" stop-color="#899ea9"/><stop offset="1" stop-color="#657c89"/></linearGradient>
+<linearGradient id="wing" x2=".8" y2="1"><stop stop-color="#99afba"/><stop offset=".54" stop-color="#748e9f"/><stop offset="1" stop-color="#4e6574"/></linearGradient>
+<linearGradient id="horn" x2=".2" y2="1"><stop stop-color="#e0c49c"/><stop offset=".53" stop-color="#cba47f"/><stop offset="1" stop-color="#ab8972"/></linearGradient>
+</defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/>
+<path fill="#b4c3a9" d="M0 148q33-11 60-7t48 3q42-13 80-7t71 3q54-12 101-9v24H0z"/>
+<path fill="url(#water)" d="M0 151q74-8 145-2t124-3q46-5 91-4v98H0z"/>
+<g fill="none" stroke-linecap="round"><path d="M12 167q34-4 57-2m24 33q18-2 34-1m146-30 43-2m-69 36q22-4 47-2M38 228q30-4 56-2" stroke="#e1e6cf" stroke-width="2"/><path d="M147 222q16-3 40-2m12-8q18-3 43-1" stroke="#799e96" stroke-width="2"/></g>
+<!-- The far leg disappears a little sooner into the water. -->
+<g stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M219 150l-4 27 9 31-19 2m19-2 12 3" stroke="#686f67" stroke-width="4.6"/><path d="M185 149l-1 29-8 39-23 4m23-4-7 6m7-6 15 3" stroke="#61685f" stroke-width="5"/><path d="M184 164l-.8 13m-.8 8-5.3 26m38-31 6 22" stroke="#a8a589" stroke-width="1.7"/></g>
+<path d="M235 122q26 5 54 28l-17-2 13 10q-26-1-52-15z" fill="#536977"/>
+<path d="M120 45q0-18 17-24 13-5 27 2l13-3-7 7 12-1-11 9q6 10 4 22-2 13 9 21 9 6 27 10 30 6 47 29l13 23q-10 15-38 19l-9 5-7-2-5 7-6-5q-9 1-17-3l-6 6-4-8q-28-8-39-29-8-15-6-33l-4 4 1-14-6 4 3-16q-12-9-8-30z" fill="url(#slate)" stroke="#526975" stroke-width="1.5"/>
+<path d="M132 28q12-10 30-3l-9 2 10 1q-11 1-21 7z" fill="#c6d1d1"/>
+<path d="M134 56q16 5 30-6-6 13-20 18l7-1-11 11 5-2-8 18q-5-8-2-20l-5 5z" fill="#c1cdcd"/>
+<path d="M167 74q0 12 13 17l-10 1 7 7q-14-3-17-13z" fill="#718995"/>
+<path d="M142 102q0 24 16 41l-7-2 10 10q-20-10-24-32z" fill="#a8bbbb"/>
+<path d="M174 98q11-20 36-12 23 6 41 25 15 16 31 39-15-1-31-8l13 10q-23-4-42-13l9 8q-27-4-47-21-17-14-10-28z" fill="url(#wing)" stroke="#607885" stroke-width="1.4"/>
+<path d="M177 99q13-17 32-10 19 6 35 23-19-11-32-12 9 4 17 11-16-9-30-10l11 8q-17-7-30-5z" fill="#adc0c6"/>
+<g fill="none" stroke-linecap="round"><path d="M186 112q12 11 29 16m-12-17q18 15 39 22m-19-20q21 14 38 25" stroke="#647d8e" stroke-width="2.5"/><path d="M191 110q9 7 18 10m5-9 15 9m12 0 17 12" stroke="#afc1c6" stroke-width="1.6"/></g>
+<!-- Broad, vaulted maxilla with a dark terminal nail and bowed lower jaw. -->
+<path d="M126 41q-13-7-29-3-17 4-34 13-14 8-17 16-3 10 2 17l4-8q13 6 29 4 25-2 46-17 8-7 12-13z" fill="url(#horn)" stroke="#675d54" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M52 68q18 2 39-2 25-4 44-15-16 17-42 23-25 7-41-1z" fill="#dcc0a0"/>
+<path d="M48 68q17 4 43-1 24-4 45-16" stroke="#7c6759" stroke-width="1.8" fill="none"/>
+<path d="M55 59q-4 6-3 13 1 8-5 14-7-13-1-21z" fill="#756759"/>
+<path d="M64 54q19-12 38-14-15 4-31 14z" fill="#eed7b2"/>
+<path d="M98 46q5-5 13-3-3 4-13 3z" fill="#726456"/>
+<path d="m68 61 5-2m5-3 6-2m5 5 4-1" stroke="#ab876b" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M125 39q6-10 17-5l4 4q-9 8-17 6z" fill="#5a707b"/>
+<circle cx="135" cy="38" r="5.1" fill="#efe4b3"/><circle cx="134" cy="38" r="2.55" fill="#273841"/><circle cx="133.4" cy="37" r=".8" fill="#fff7de"/>
+<!-- Papyrus umbels, held clear of the head. -->
+<g fill="none" stroke="#7f9983" stroke-width="2" stroke-linecap="round"><path d="M310 221q9-47 7-95m7 92q6-36 19-64M32 211q-2-27-10-48"/></g>
+<g fill="#89a18a"><path d="M317 124q-12-8-20 4 10-7 17-3-13 0-17 13 8-11 18-11-8 5-10 15 6-11 12-14 8 4 13 14-1-10-11-16 11 2 19 10-5-12-19-12 9-4 17 1-8-9-19-2zM344 152q-11-6-18 5 9-6 15-4-9 4-11 13 6-8 13-11 7 2 12 10-2-9-10-12 8-1 14 4-6-8-15-5zM22 161q-10-6-18 5 9-6 16-3-7 3-10 12 6-8 12-11 7 1 14 9-3-10-12-11 7-2 12 1-6-6-14-2z"/></g>
+</svg>

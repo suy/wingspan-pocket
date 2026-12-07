@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species" aria-describedby="scene">
+<title id="species">Green-backed Camaroptera (Camaroptera brachyura)</title><desc id="scene">In leafy undergrowth a round little warbler faces right, its short olive tail cocked sharply upward. A grey crown, pale throat and fine dark bill set off the green mantle.</desc>
+<defs><linearGradient id="light" x2=".9" y2="1"><stop stop-color="#d1ddc2"/><stop offset=".6" stop-color="#efe9ce"/><stop offset="1" stop-color="#d4ddbf"/></linearGradient><linearGradient id="breast" x1=".7" x2=".3" y2="1"><stop stop-color="#e1e3d8"/><stop offset=".55" stop-color="#d3d5ca"/><stop offset="1" stop-color="#b5b39a"/></linearGradient><linearGradient id="leaf" x2=".9" y2="1"><stop stop-color="#89994e"/><stop offset=".6" stop-color="#697d40"/><stop offset="1" stop-color="#57653d"/></linearGradient><linearGradient id="cap" x2=".8" y2="1"><stop stop-color="#91978b"/><stop offset=".7" stop-color="#808780"/><stop offset="1" stop-color="#aaafa4"/></linearGradient></defs>
+<path fill="url(#light)" d="M0 0h360v240H0z"/>
+<g fill="#91a485" opacity=".36"><path d="M0 139Q32 95 39 27l3-29h4q-3 92-46 154zM32 65Q9 51 10 27q24 7 22 38M38 43Q38 19 64 6q1 23-26 37M22 98Q28 67 55 58q-3 29-33 40M16 113Q-1 102 0 76q18 13 16 37"/><path d="M310 240q26-60 50-77v8q-28 30-45 69zM335 196q-10-26 5-44 13 23-5 44M323 216q14-24 37-22-8 21-37 22"/></g>
+<path fill="#78694f" d="M-3 210q51-5 103-24 39-14 79-8 59 13 105-23l78-66v6l-74 66q-47 39-110 25-39-6-76 8-52 20-105 25Z"/>
+<path fill="none" stroke="#a3936c" stroke-width="2" d="M5 214q43-6 79-20m108-11q44 6 77-14"/>
+<path fill="none" stroke="#666e49" stroke-width="2.8" d="M60 201q-18-8-32-37m15 22 5-25m239-3q28-6 47-25"/><g fill="#819255"><path d="M33 174q-22-3-27-28 24 5 27 28M46 168q-6-22 9-37 8 24-9 37M315 149q10-21 33-22-9 21-33 22"/><path fill="#9da56d" d="M305 153q24-9 42 5-21 9-42-5"/></g>
+<!-- Short, raised fan behind the rump. -->
+<path fill="#566341" d="M143 129q-12-4-25-17L76 59q-4-8 2-9l11 6-7-13q1-5 7-2l12 11-5-13q2-4 7 1l48 67z"/><path fill="#86934e" d="M87 46q26 30 49 67-28-29-49-67M101 44q20 25 36 53l-10-9z"/>
+<g fill="none" stroke="#aa826b" stroke-width="3.4" stroke-linecap="round"><path d="M168 150l-9 14-5 14q-10-3-15 2m15-2 10 5M193 152l-5 13 8 17q-9-3-17 1m17-1 9 5"/></g>
+<path fill="url(#breast)" stroke="#777e6c" stroke-width="1.2" d="M115 116q6-23 30-35l50-24 42 1q12 11 8 35-1 29-21 48-20 23-47 21-26 0-47-22l-16-9 5-4-8-3z"/>
+<path fill="url(#leaf)" d="M110 128q1-28 20-44 11-10 30-14 18-4 27-16l19 11-14 32-45 34-25 8 3-7z"/>
+<path fill="url(#cap)" d="M169 73q7-24 29-30 19-6 35 6 11 7 13 20l-5 16q-11 5-23 1l-9 7q-20-4-29-15z"/>
+<path fill="#c4c9bd" d="M211 76q14 4 29-3l3 7q-12 12-29 10l5-5-13-1z"/><path fill="#535d54" d="M216 66q9-8 17-3l12 3-1 5-14-2-11 2z"/><circle cx="227" cy="65" r="5.6" fill="#b5b6a2"/><circle cx="227" cy="65" r="4.2" fill="#272c27"/><circle cx="228" cy="63.8" r="1.4" fill="#fffde9"/>
+<path fill="#3a4039" d="M243 63q17 0 34 8-20-1-34 4l-3-5z"/><path fill="#737968" d="M244 64q14 1 25 5l-25-2z"/>
+<path fill="#566639" d="M186 87q-5-14-24-11-19 2-32 19l-26 38q25 0 48-11 30-13 34-35z"/><path fill="#829348" d="M181 83q-13-11-30 0-14 8-25 26 15 0 31-6l-5 6q21-7 29-26z"/><path fill="#a2aa68" d="M165 101q-19 18-51 28 23-13 43-27zM152 94q-6 9-18 13l11-12z"/>
+<path fill="#b7bbab" d="M218 107q9-1 16-8-4 9-15 12zM212 118q9-1 16-8-4 10-15 12z"/>
+</svg>

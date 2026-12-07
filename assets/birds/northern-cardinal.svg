@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Northern Cardinal on a winter dogwood</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d8e6d9"/><stop offset="1" stop-color="#f6edd8"/></linearGradient>
+  <linearGradient id="plumage" x1=".75" y1="0" x2=".25" y2="1"><stop stop-color="#ff6241"/><stop offset=".48" stop-color="#db322f"/><stop offset="1" stop-color="#9e2637"/></linearGradient>
+  <linearGradient id="flight" x2=".7" y2="1"><stop stop-color="#cb3838"/><stop offset="1" stop-color="#632e43"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<circle cx="264" cy="61" r="47" fill="#fff8df" opacity=".77"/>
+<g fill="none" stroke="#94a99c" stroke-width="2" opacity=".36"><path d="M-7 138Q44 91 86 -10M27 104Q41 61 38 26M48 75Q78 64 92 42M284 239Q271 203 312 123Q332 84 328 44M297 155Q324 147 356 120"/></g>
+<!-- Branch is also the visual baseline for the toes and long tail. -->
+<path fill="#564637" d="M-10 224Q102 201 172 171Q236 157 370 114L370 122Q243 168 175 179Q93 217 -10 237Z"/>
+<path d="M-7 225Q115 201 176 174T366 118" fill="none" stroke="#a28a69" stroke-width="3"/>
+<g fill="none" stroke="#77634e" stroke-width="2.5"><path d="M285 143Q302 131 307 107M305 115L318 100M87 201Q57 203 30 180M47 191L44 177"/></g>
+<g fill="#a93b37"><circle cx="307" cy="106" r="4.6"/><circle cx="319" cy="99" r="4.5"/><circle cx="44" cy="176" r="4"/><circle cx="29" cy="179" r="4"/></g>
+<!-- Rectrices, then the continuous nape, back, and breast silhouette. -->
+<path d="M141 131Q114 157 46 209Q64 207 113 177L58 220Q82 219 154 164L177 143Z" fill="#8e303e" stroke="#712e3b" stroke-width="1.5"/>
+<path d="M146 145L66 207M150 152L78 211" fill="none" stroke="#d45d53" stroke-width="1.7"/>
+<path d="M118 145Q119 113 158 81Q176 66 192 61Q207 52 207 39L195 15Q217 22 230 37L220 16Q243 28 249 46Q263 55 260 75Q256 93 249 105Q243 133 212 151Q185 165 159 158L135 162L139 153Z" fill="url(#plumage)" stroke="#993736" stroke-width="1.6"/>
+<path d="M229 45Q246 46 255 58L263 63L258 78Q247 83 244 94L235 87L232 94Q224 81 220 75Q211 62 218 52Z" fill="#302b2f"/>
+<path d="M248 57Q265 52 280 65L259 69L247 66Z" fill="#ff9b48" stroke="#a34f32" stroke-width="1.2"/>
+<path d="M248 66L279 65Q266 76 253 76Z" fill="#e96635"/>
+<circle cx="236" cy="54" r="6" fill="#7f4942"/><circle cx="236" cy="54" r="4.5" fill="#181c21"/><circle cx="237.4" cy="52.8" r="1.4" fill="#fff4de"/>
+<path d="M195 72Q172 71 148 90Q122 113 105 151L121 145L113 155Q129 152 153 140Q177 129 195 108Q210 90 195 72Z" fill="url(#flight)"/>
+<g fill="none" stroke-linecap="round"><path d="M192 83Q184 102 159 122L119 147M184 84Q174 102 150 120L116 144M175 85Q160 105 139 121" stroke="#e77459" stroke-width="1.6"/><path d="M157 92Q177 79 192 80M152 98Q166 89 179 89M151 105Q163 98 171 97" stroke="#f28160" stroke-width="2.4"/><path d="M212 119Q205 130 198 134M219 122Q214 130 209 133" stroke="#ed6553" stroke-width="2"/></g>
+<g fill="none" stroke="#674538" stroke-width="3" stroke-linecap="round"><path d="M176 154L171 171Q166 173 162 178M171 171Q178 168 181 174M196 153L194 166Q188 167 186 172M194 166Q200 163 204 169"/></g>
+</svg>

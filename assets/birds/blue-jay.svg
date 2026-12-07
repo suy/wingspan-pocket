@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">Blue Jay (Cyanocitta cristata) on an oak limb</title>
+<defs>
+ <linearGradient id="air" x2=".8" y2="1"><stop stop-color="#dce4d8"/><stop offset="1" stop-color="#f6e8cd"/></linearGradient>
+ <linearGradient id="blue" x1=".2" x2=".65" y2="1"><stop stop-color="#85b8dc"/><stop offset=".52" stop-color="#538ac3"/><stop offset="1" stop-color="#345779"/></linearGradient>
+ <linearGradient id="down" x1=".8" y1=".2" x2=".25" y2="1"><stop stop-color="#fffae9"/><stop offset=".6" stop-color="#e4e0d4"/><stop offset="1" stop-color="#b1b8b8"/></linearGradient>
+</defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/>
+<g fill="#a9b9a2" opacity=".26"><path d="M0 58Q31 39 53 0H50Q30 34 0 51zM15 44Q14 24 28 17Q31 32 15 44M33 25Q49 22 60 8Q46 6 33 25"/><path d="M321 240Q325 208 360 170V165Q322 206 317 240zM335 203Q332 186 341 176Q349 189 335 203"/></g>
+<!-- A crooked oak with two winter buds. -->
+<path fill="#63564b" d="M-5 179Q53 172 99 180Q140 189 174 180L222 176Q272 177 314 160L363 141V152L316 169Q267 186 222 185Q197 184 173 189Q132 198 96 188Q53 181 -5 191Z"/>
+<path d="M5 181Q58 176 95 183M229 180Q271 180 309 165" fill="none" stroke="#b3a083" stroke-width="2"/>
+<path d="M292 172Q314 158 320 133M315 146L333 137" fill="none" stroke="#796955" stroke-width="3"/><path fill="#997859" d="M318 136Q312 128 322 120Q326 130 318 136M331 139Q330 132 342 131Q341 138 331 139"/>
+<!-- Long graduated tail, tipped in ivory. -->
+<path fill="#334e70" d="M151 118Q105 156 27 214Q34 219 52 211L40 222Q53 225 82 206L167 143Z"/>
+<path fill="#5384b1" d="M147 126L48 210Q76 201 156 142Z"/><path fill="#e9e9df" d="M38 206L47 211Q32 218 27 214ZM55 211L64 217Q47 226 40 222Z"/>
+<path fill="#283c52" d="M81 177l12 4 5-5-11-4zM94 167l13 3 6-5-13-3zM106 157l15 2 6-5-15-2z"/>
+<g fill="none" stroke="#4a4847" stroke-width="3.5" stroke-linecap="round"><path d="M180 151l3 28q-8 0-13 6m13-6q7-3 10 5M207 151l2 25q-8 0-12 6m12-6q8-2 12 5"/></g>
+<path fill="url(#down)" stroke="#707f83" stroke-width="1.3" d="M129 124Q147 93 178 80L214 57L267 65Q276 85 260 107Q251 132 228 149Q207 166 180 160L154 158L134 166L140 153L117 156Z"/>
+<path fill="url(#blue)" d="M110 144Q129 109 155 88Q174 73 202 63Q207 60 208 53L186 36L208 40L181 19Q203 21 222 31L204 14Q230 21 246 35Q267 39 274 59L267 77L211 93L176 127Z"/>
+<path fill="#a5cee9" d="M193 25Q218 30 239 45Q217 35 204 34ZM213 24Q232 30 243 41Q227 32 220 31Z"/>
+<!-- The collar climbs the nape, curls under the cheek and crosses the throat. -->
+<path fill="#242e37" d="M205 50Q209 59 218 62Q211 77 221 87Q236 99 264 86L260 100Q239 111 220 103Q201 95 199 78Q200 62 205 50Z"/>
+<path fill="#fff9e8" d="M220 55Q240 45 259 52Q270 56 272 65L264 75L269 79Q260 90 243 92Q226 91 218 79Q214 67 220 55Z"/>
+<path fill="#283039" d="M216 64Q227 64 238 57Q248 51 257 58L272 62L270 68Q259 67 253 63Q246 62 242 64Q228 72 218 69Z"/>
+<path fill="#c6d1d1" d="M226 76Q239 78 250 70Q243 81 230 82Z"/>
+<circle cx="248" cy="59" r="5.6" fill="#34404b"/><circle cx="248" cy="59" r="3.8" fill="#141b23"/><circle cx="249.4" cy="57.5" r="1.4" fill="#fffbed"/>
+<path fill="#242e38" d="M266 58Q282 57 302 68Q281 70 267 75Q270 68 266 58Z"/><path fill="#53616c" d="M268 60Q281 60 298 67L270 65Z"/>
+<!-- Folded primaries under tiered coverts and wing bars. -->
+<path fill="#2e4662" d="M202 81Q183 71 158 91Q134 110 93 163Q106 163 123 154L112 164Q138 160 170 138Q204 113 209 95Q211 86 202 81Z"/>
+<path fill="#668eb2" d="M180 111Q149 144 106 159Q142 137 167 111ZM187 114Q165 143 122 159Q159 139 179 116Z"/>
+<path fill="#f2f1e4" d="M132 137l8 3q-11 8-20 11zM143 141l7 1-19 12z"/>
+<path fill="#5b96cb" d="M204 82Q183 74 164 89Q146 100 130 128Q149 132 170 122Q192 113 204 95Q209 88 204 82Z"/>
+<path fill="#22394e" d="M150 103Q164 108 183 103L178 109Q162 115 145 109ZM141 115Q155 121 171 116L165 122Q148 128 137 121Z"/>
+<path fill="#fcf7e8" d="M158 95Q172 100 190 95L185 101Q170 106 152 101ZM132 125Q144 131 158 126Q145 136 127 132Z"/>
+<path fill="#78a6c8" d="M168 89Q182 77 199 82Q190 83 180 90L182 85Z"/>
+<path fill="#c5c6be" d="M219 128q8-3 13-9-3 9-12 13zM215 138q10-2 17-11-4 11-16 15z"/>
+</svg>

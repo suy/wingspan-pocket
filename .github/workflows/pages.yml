@@ -27,7 +27,7 @@ jobs:
           python3 tools/build_single.py
           git diff --exit-code -- dist/wingspan-pocket.html
           mkdir _site
-          cp -r index.html m.html css js dist _site/
+          cp -r index.html m.html portraits.html assets css js dist _site/
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         with:

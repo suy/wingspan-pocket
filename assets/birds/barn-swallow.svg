@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="species">
+<title id="species">Barn Swallow (Hirundo rustica) banking over a hay meadow</title>
+<defs><linearGradient id="day" x2=".6" y2="1"><stop stop-color="#bbd4d7"/><stop offset="1" stop-color="#f8eaca"/></linearGradient><linearGradient id="steel" x2=".8" y2="1"><stop stop-color="#547c92"/><stop offset=".45" stop-color="#344e65"/><stop offset="1" stop-color="#223143"/></linearGradient><linearGradient id="buff" x2=".3" y2="1"><stop stop-color="#f8e9c9"/><stop offset="1" stop-color="#d7b187"/></linearGradient></defs>
+<path fill="url(#day)" d="M0 0h360v240H0z"/><path fill="#afb99a" d="M0 192q66-23 142-4 79 16 140-3 40-12 78-6v61H0z"/><path fill="#c9bd92" d="M0 203q66-17 159-4t201-10v51H0z"/>
+<g opacity=".74"><path fill="#997c68" d="m269 176 16-17 32 4 14 14v14l-62 4z"/><path fill="#6e736c" d="m265 178 9-15 10-8 33 4 10 8 7 11-19-2-12-14-14-3-17 19z"/><path fill="#625d52" d="m277 193 1-14 12-1v14z"/></g><path fill="none" stroke="#e9dcb5" stroke-width="2" d="M6 214q52-14 103-11m125 22q58-18 113-20m-72 29 52-13"/>
+<!-- Far wing lifted, with a swept carpal bend and needle tip. -->
+<path fill="url(#steel)" d="M179 112q-16-12-22-29-3-16-19-33-15-16-43-41 35 13 68 35 19 13 26 27l16 31z"/><path fill="#7391a0" d="M114 21q44 25 61 47-28-25-61-47m55 45q12 7 19 24-12-11-19-24"/>
+<!-- The outer rectrices extend well beyond the central notch. -->
+<path fill="#263a4d" d="M152 117q-51-3-108-25 36 25 69 37-31 16-78 24 55 2 118-24z"/><path fill="#f2ead5" d="m91 111 14 4-1 4-11-5zm11 27 13-6 2 3-13 6z"/>
+<path fill="url(#buff)" stroke="#8c8678" d="M126 124q28-16 64-24l39-16 16 16q-6 18-31 27-40 15-88-3z"/><path fill="url(#steel)" d="M124 124q31-25 64-30 9-2 18-12 10-13 27-11 18 1 23 16l-7 12q-19 5-31 17l-13 2q4-9 2-13-36 2-83 19z"/>
+<path fill="#ac5436" d="M239 74q11 1 16 11l-8 1q-2-7-8-12zm-12 21q14 0 25-8l5 4q-3 17-21 23-10-6-9-19z"/><path fill="#242f38" d="m253 85 17 4-17 4z"/><circle cx="244" cy="86" r="3.7" fill="#141c22"/><circle cx="245" cy="85" r="1.1" fill="#fff3d8"/>
+<!-- Near wing sweeps back below the body through a sharp wrist. -->
+<path fill="url(#steel)" d="M200 107q15 4 10 21-4 22-21 38-27 22-74 52 33-39 45-68 5-14 12-27 11-18 28-16z"/><path fill="#6e8995" d="M201 113q6 8 0 20-7 14-21 25 17-22 21-45m-7 30q-20 33-57 60 32-31 57-60m-11 6q-8 18-30 38 16-20 30-38"/><path fill="#91a0a0" d="M178 125q7-13 19-14-11 6-19 14z"/>
+</svg>
