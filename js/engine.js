@@ -151,7 +151,7 @@ function effectiveCost(p, bird) {
 function matches(r, food, wild) { return r === 'W' || food.includes(r) || food.some(f => wild.has(f)); }
 function solvePay(reqs, foods, wild) {
   if (!reqs.length) return foods.length === 0;
-  if (foods.length < reqs.length) return false;
+  if (foods.length < reqs.length || foods.length > reqs.length * 2) return false;
   const r = reqs[0], rest = reqs.slice(1);
   for (let i = 0; i < foods.length; i++) {
     if (matches(r, foods[i], wild) && solvePay(rest, foods.filter((_, k) => k !== i), wild)) return true;
@@ -164,21 +164,26 @@ function solvePay(reqs, foods, wild) {
 function suggestPay(p, reqs) {
   const wild = wildFoods(p);
   const pool = p.reserve.map((r, i) => ({ r, i })).filter(x => x.r.side === 'food');
-  // prefer single-food cards and cards that are not wild
-  pool.sort((a, b) => a.r.card.food.length - b.r.card.food.length);
-  const used = new Set(); const pick = []; const unmet = [];
-  for (const r of reqs) {
-    let found = pool.find(x => !used.has(x.i) && r !== 'W' && x.r.card.food.includes(r));
-    if (!found) found = pool.find(x => !used.has(x.i) && r !== 'W' && x.r.card.food.some(f => wild.has(f)));
-    if (!found && r === 'W') found = pool.find(x => !used.has(x.i));
-    if (found) { used.add(found.i); pick.push(found.i); } else unmet.push(r);
+  // Find the maximum number of one-card payments before converting pairs.
+  // Reassign a flexible card if a later requirement needs it more.
+  pool.sort((a, b) => a.r.card.food.length - b.r.card.food.length ||
+    Number(a.r.card.food.some(f => wild.has(f))) - Number(b.r.card.food.some(f => wild.has(f))));
+  const assigned = new Map();
+  function matchCost(index, tried) {
+    for (const { r, i } of pool) {
+      if (tried.has(i) || !matches(reqs[index], r.card.food, wild)) continue;
+      tried.add(i);
+      if (!assigned.has(i) || matchCost(assigned.get(i), tried)) {
+        assigned.set(i, index);
+        return true;
+      }
+    }
+    return false;
   }
-  for (const r of unmet) {
-    const two = pool.filter(x => !used.has(x.i)).slice(0, 2);
-    if (two.length < 2) return null;
-    two.forEach(x => { used.add(x.i); pick.push(x.i); });
-  }
-  return pick;
+  reqs.forEach((_, i) => matchCost(i, new Set()));
+  const needed = 2 * (reqs.length - assigned.size);
+  const spare = pool.filter(({ i }) => !assigned.has(i)).slice(0, needed);
+  return spare.length === needed ? [...assigned.keys(), ...spare.map(({ i }) => i)] : null;
 }
 function eggTotal(p) { return p.nestEggs + p.flock.reduce((a, s) => a + s.eggs, 0); }
 function canAfford(p, bird) {
@@ -454,9 +459,14 @@ async function doStep(p, host, st, mandatory, seen = new Set()) {
       if (!keys.length) return;
       const r = await UI.ask({ player: p.id, title, prompt: `Choose a food deck. Its top card's bird side is revealed: if the wingspan is under ${st.max} cm it is tucked behind ${hostName}; otherwise it is discarded.`, targets: keys, buttons: skip });
       if (!r.key) return;
-      const c = drawFromDeck(+r.key.split(':')[1]);
-      if (c.bird.wingspan < st.max) { host.tucked.push(c); flash(`Hunt success! ${c.bird.name} (${c.bird.wingspan} cm) was tucked behind ${hostName}.`); }
-      else { G.discard.push(c); flash(`Hunt failed. ${c.bird.name} (${c.bird.wingspan} cm) was too large and was discarded.`); }
+      const deck = +r.key.split(':')[1];
+      const c = G.decks[deck].pop();
+      const success = c.bird.wingspan < st.max;
+      (success ? host.tucked : G.discard).push(c);
+      // A missed hunt is already in the discard when this deck is rebuilt.
+      ensureDeck(deck);
+      flash(success ? `Hunt success! ${c.bird.name} (${c.bird.wingspan} cm) was tucked behind ${hostName}.`
+        : `Hunt failed. ${c.bird.name} (${c.bird.wingspan} cm) was too large and was discarded.`);
       return;
     }
     case 'lay': {

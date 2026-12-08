@@ -22,6 +22,7 @@ jobs:
           for file in js/*.js; do node --check "$file"; done
           node tools/test_cancel.cjs
           node tools/test_workbook_deck.cjs
+          node tools/test_human_rules.cjs
           python3 tools/sync_portraits.py --check
       - name: Check bundle and stage public files
         run: |

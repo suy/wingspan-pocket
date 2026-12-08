@@ -15,12 +15,14 @@ const UI = (() => {
     $('setup').hidden = false;
     $('game').hidden = true;
     const form = $('setup-form');
+    let hotGoals = $('opt-goals').checked;
+    $('opt-goals').addEventListener('change', () => { hotGoals = $('opt-goals').checked; });
     const sync = () => {
       const solo = $('mode-solo').checked;
       $('solo-opts').hidden = !solo;
       $('hot-opts').hidden = solo;
       $('opt-goals').disabled = solo;
-      if (solo) $('opt-goals').checked = true;
+      $('opt-goals').checked = solo || hotGoals;
       const n = +$('hot-count').value;
       for (let i = 1; i <= 4; i++) $('hot-name-wrap-' + i).hidden = i > n;
     };

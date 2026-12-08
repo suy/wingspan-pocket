@@ -16,7 +16,7 @@ Both interfaces use the same engine and 106-card workbook deck. All 106 birds ha
 
 ## Workbook deck (work in progress)
 
-Play the current branch at `index.html` or `m.html`; no workbook or build step is needed. The checked-in `js/workbook-deck.js` contains the shared card data. All 106 workbook cards have implemented powers. Start with multiplayer and goals off for the human-play audit: goals and Automa still use fan data.
+Play the current branch at `index.html` or `m.html`; no workbook or build step is needed. The checked-in `js/workbook-deck.js` contains the shared card data. All 106 workbook cards have implemented powers. Both pages default to pass-and-play with goals off. See the [human-play audit](docs/human-play-audit.md) for rule checks and suggested playtest cases. Goals and Automa remain outside this audit and still use fan data.
 
 To regenerate the deck when changing the importer, run from the repository root with the source workbook available:
 
