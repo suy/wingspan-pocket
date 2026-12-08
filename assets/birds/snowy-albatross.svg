@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Snowy Albatross gliding left above a grey Southern Ocean swell</title>
+<defs><linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d4d7cc"/><stop offset="1" stop-color="#f2e7d1"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#e2e1d3" d="M0 63q62-22 104-13t98-8q61-17 158 2v19q-74-9-147 5t-106 0Q52 53 0 81z"/>
+<path fill="#9ba9a4" d="M0 152q66-6 125 2t112-2q68-13 123-3v91H0z"/>
+<path fill="#7f9596" d="M0 182q48 10 101-3t119-3q78 9 140-13v77H0z"/>
+<path fill="#687f85" d="M0 220q42-19 108-14t108-6q69-20 144-6v46H0z"/>
+<path fill="none" stroke="#d5ddd1" stroke-width="2" stroke-linecap="round" d="M14 181q40 7 78-3m139 2q54 3 98-10M24 215q44-12 75-8m102-1q63-20 117-15"/>
+<path fill="#fbf6e8" stroke="#5d6461" stroke-width="1.3" stroke-linejoin="round" d="M123 119Q108 105 93 93 60 68 19 39q19 1 43 14 45 26 82 48 16-4 34 1Q252 74 343 64q-11 13-38 23l8-1q-18 12-47 18-40 8-69 19l17 12q-23 5-45-3-24 6-46-1-16-2-29-1-14 0-17-10 0-11 12-14 14-4 24 7z"/>
+<path fill="#30383c" d="M19 39q19 1 43 14 34 20 57 34-28-10-49-20l8 9-14-6 5 7Q46 58 19 39zm217 45q53-15 107-20-11 13-38 23l8-1q-17 11-43 17l12-10-19 5 8-7-29 5 14-8z"/>
+<path fill="#d9dacf" d="M115 119q22 6 46 3 52-14 112-27l-9 8q-45 11-67 20l15 11q-23 3-43-4-25 6-47-1l-22-1q10-2 15-9z"/>
+<path fill="none" stroke="#aaa99d" stroke-width="1.2" stroke-linecap="round" d="m94 83 36 23m2-8 9 7m38 3q32-8 60-16m-39 17 42-11"/>
+<path fill="#e2a99e" stroke="#946e68" stroke-width="1.2" stroke-linejoin="round" d="M81 116q-9-1-18 3l-16 5q-5 2-4 8l5-3 29-3 7-5z"/>
+<path fill="none" stroke="#a5716b" d="m48 127 26-5"/>
+<circle cx="88" cy="115" r="2.3" fill="#292e30"/>
+</svg>

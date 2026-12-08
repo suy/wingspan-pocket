@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Pied Crow facing right on a weathered branch in open African country</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f5ebd7"/><stop offset="1" stop-color="#dfc49a"/></linearGradient><linearGradient id="ink" x2=".8" y2="1"><stop stop-color="#38424a"/><stop offset=".65" stop-color="#151c20"/><stop offset="1" stop-color="#111416"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#d5b68b" opacity=".55" d="M0 163q47-29 91-14t94 7q96-34 175-2v86H0z"/>
+<path fill="#af976e" opacity=".45" d="M300 156l3-24-9-8-16 1q8-11 24-12 21-1 35 9l-25 2-6 10-1 22z"/>
+<path fill="none" stroke="#b49a70" stroke-width="2" opacity=".55" d="M19 240q1-22-9-41m11 35 10-23m290 29q2-21-5-35m7 31 14-21m8 25 6-17"/>
+<path fill="#745e47" d="M36 224q57-23 120-30l40-8 43-21-18 17 45-6-23 10-47 10q-88 12-132 29z"/>
+<path fill="none" stroke="#ab8d62" stroke-width="3" d="M61 218q64-18 130-26l33-10"/>
+<path fill="none" stroke="#303336" stroke-width="5" stroke-linecap="round" d="m155 158 6 24-12 13m26-38 7 22-9 13m-13-9 11 8 9-1m1-12 13 9 9-2"/>
+<path fill="#171c20" d="M127 127q-30 20-84 61 24 6 58-7l55-34z"/>
+<path fill="#f5efdf" d="M103 134q24-40 68-53 21-7 32-30l39 26q-4 14-1 31 8 39-30 54-23 10-58 1z"/>
+<path fill="#ded8c9" d="M171 153q47 2 65-32-3 27-25 39-28 15-63 2z"/>
+<path fill="url(#ink)" d="M191 76q9-12 11-27 4-24 29-29 27-6 43 15 26 3 44 21l-43 4q-9 3-20 15-20 24-42 14z"/>
+<path fill="#11181b" d="M269 37q30 2 49 19-25-3-47 5l-8-10z"/>
+<path fill="none" stroke="#5d6567" stroke-width="1.5" d="M273 51q25-3 42 5M211 41q15-16 35-13"/>
+<path fill="url(#ink)" d="M182 100q22 9 13 31-20 30-87 39l-29 6q14-25 43-52 29-26 60-24z"/>
+<path fill="none" stroke="#536068" stroke-width="1.6" stroke-linecap="round" d="M129 130q20-18 41-18m-61 40q43-6 68-28m-77 38q42-8 59-18"/>
+<circle cx="251" cy="42" r="5" fill="#100f0e"/><circle cx="252" cy="41" r="1.8" fill="#ece4c9"/>
+</svg>

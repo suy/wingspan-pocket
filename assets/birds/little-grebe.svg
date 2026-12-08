@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Breeding Little Grebe facing left on a reed-lined pond</title>
+<rect width="360" height="240" fill="#e9e1c8"/>
+<path d="M0 113Q63 91 127 111T251 109Q306 93 360 108V240H0Z" fill="#bac5ad"/>
+<path d="M0 150Q89 133 180 153T360 144V240H0Z" fill="#a8b7a5"/>
+<path d="M28 140L19 64M39 137Q43 96 62 70M53 133L57 89M325 134L334 52M310 129Q307 91 289 75M343 133L352 89" stroke="#8e9170" stroke-width="3" fill="none"/>
+<path d="M19 67L16 49M333 58L336 39M57 93L59 77" stroke="#9b7a57" stroke-width="6" stroke-linecap="round"/>
+<path d="M58 186Q115 175 178 180T302 179M96 204Q152 195 223 201M248 215L294 213M26 160L56 158" stroke="#d7d9bd" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M74 177Q144 165 271 170Q298 173 314 179Q275 191 191 193Q113 193 74 177Z" fill="#829689"/>
+<path d="M106 119Q127 92 155 108Q172 119 188 118Q228 104 260 121L279 131L270 136L286 144L276 149L288 155Q276 159 280 169Q253 187 198 184Q138 186 112 165Q94 147 106 119Z" fill="#453b37"/>
+<path d="M228 153Q255 162 275 148L288 155L278 162L282 168Q262 183 228 182Q245 173 233 171L247 168Z" fill="#aa9783"/>
+<path d="M87 108Q84 80 105 67Q128 53 150 69Q167 80 161 110Q157 124 169 135Q157 158 130 155Q105 150 100 132Z" fill="#904b36"/>
+<path d="M87 103Q84 82 100 71Q121 54 144 64Q163 73 163 92Q145 81 129 88Q115 94 109 106Z" fill="#392f2d"/>
+<path d="M109 111Q124 128 144 118Q138 137 154 144Q129 156 112 136Z" fill="#ae6044"/>
+<path d="M92 101Q79 101 62 116L91 112Z" fill="#48453a"/>
+<path d="M90 101Q100 100 102 106Q97 112 89 113Z" fill="#d5da8c"/>
+<circle cx="110" cy="92" r="4.7" fill="#241f20"/><circle cx="109" cy="91" r="1.3" fill="#f2d1a2"/>
+<path d="M172 145Q209 124 248 142M179 155Q210 142 238 150M189 165Q213 156 229 161" stroke="#655247" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

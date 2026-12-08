@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Round European robin facing right on a mossy woodland root</title>
+<defs><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#eae4cd"/><stop offset="1" stop-color="#bdc3a0"/></linearGradient><linearGradient id="plumage" x2=".5" y2="1"><stop stop-color="#79734f"/><stop offset=".62" stop-color="#9a8b6c"/><stop offset="1" stop-color="#e0d5bd"/></linearGradient><linearGradient id="bib" x2=".25" y2="1"><stop stop-color="#d68443"/><stop offset="1" stop-color="#bf592d"/></linearGradient></defs>
+<path fill="url(#wood)" d="M0 0h360v240H0z"/>
+<path fill="#a2a785" opacity=".4" d="M25 0h24q-7 94 13 182l-37 17Q35 118 25 0zM292 0h30q-19 91-8 197l-36-16Q293 107 292 0zM73 80l-36-24 2 12 32 21z"/>
+<path fill="#a8ae87" d="M0 207q61-27 122-14 40 14 95 5 64-21 143 1v41H0z"/>
+<path fill="#79694f" d="M13 240q36-29 91-34l54-12q50-10 89 6 36 13 86 8l27 17v15z"/>
+<path fill="#909757" d="M30 230q17-13 42-15 10-10 31-9 10-10 37-8 10-9 30-7 22-8 47 0 17 0 29 10-22 8-54 1-30 6-56 4-29 15-49 10-27 10-57 14z"/>
+<g fill="none" stroke="#b6b781" stroke-width="2" stroke-linecap="round"><path d="m94 214 8-4m24-3 9-4m87-4 9 2m-65-5 5-2m-94 24 6-3"/></g>
+<!-- Cocked tail and compact body -->
+<path fill="#777052" d="M135 130Q89 104 56 105q-8 0-5 7 28 31 88 47z"/>
+<path fill="none" stroke="#a09673" stroke-width="2" d="M59 111q28 10 54 28m-51-20 40 22"/>
+<path fill="url(#plumage)" d="M104 146q-1-30 39-55 16-11 27-27 19-28 55-25 34 3 48 31 8 18 2 38 7 26-9 48-21 30-65 33-40 1-75-16-20-10-22-27z"/>
+<path fill="#a5a29a" d="M205 59q25-13 48 1 16 11 22 29-8 13-1 30-1 23-19 38-20 18-51 9-26-8-29-34-1-46 30-73z"/>
+<path fill="url(#bib)" d="M220 61q22-7 40 7 15 11 16 28-6 10-1 24-5 26-29 37-25 12-45-3-15-13-13-34 2-23 13-40 9-14 19-19z"/>
+<path fill="#8a7b57" d="M116 143q14-24 42-35 22-5 27 9 5 22-19 36-21 13-45 4-8-4-5-14z"/>
+<path fill="none" stroke="#b0a17e" stroke-width="2" stroke-linecap="round" d="M123 149q19-4 36-17m-28 22q20-4 36-16m-21 19q17-6 27-16"/>
+<path fill="#494239" d="m270 87 24 7-22 5-5-5z"/><path fill="#877a67" d="m274 89 17 5-19-1z"/>
+<ellipse cx="250" cy="83" rx="6" ry="6.5" fill="#292724"/><circle cx="252" cy="81" r="1.7" fill="#fff2d6"/>
+<path fill="none" stroke="#806756" stroke-width="2.8" stroke-linecap="round" d="m184 182-5 14-10 3m10-3 9 1m21-11-3 11-8 5m8-5 11 2"/>
+<path fill="#666f4e" d="M304 214q-9-23-26-29 2 15 21 29-16-9-30-5 13 9 32 9 12-10 17-28-14 5-14 24z"/>
+</svg>

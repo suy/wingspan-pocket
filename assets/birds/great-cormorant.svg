@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Great Cormorant swimming low on a quiet lake</title>
+<defs><linearGradient id="lake" x2="0" y2="1"><stop stop-color="#f3e8cd"/><stop offset="1" stop-color="#a9beb3"/></linearGradient><linearGradient id="wing" x2=".8" y2="1"><stop stop-color="#76604b"/><stop offset="1" stop-color="#302e2b"/></linearGradient></defs>
+<path fill="url(#lake)" d="M0 0h360v240H0z"/>
+<path fill="#a1aa94" opacity=".55" d="M0 113q40-16 87-8t89 0q83-32 184-8v39H0Z"/>
+<path fill="#99b1a9" d="M0 129q100 6 203-2t157 1v112H0z"/>
+<g fill="none" stroke="#e1e3cc" stroke-linecap="round" opacity=".8"><path d="M10 150h66m231 0h40M16 193h78m183 7h68M42 220h82m34-15h89M4 175h38m248-10h48"/><path d="M49 190q112 15 215-3m-176 23q100 10 151 0"/></g>
+<path fill="#262b2a" d="M97 173 45 191q44 1 77-8 71 18 123-6c31-15 33-37 23-62-8-20-20-38-11-54 6-7 21-4 30-10l-2-12c-29-18-51-7-60 12-13 27 2 53 5 78 2 12-4 16-18 17-44-13-86-3-115 27Z"/>
+<path fill="#3a4039" d="M236 53c-14 25 6 57 8 80 1 15-6 28-23 36 42-11 38-32 25-61-10-23-15-39-10-55Z"/>
+<path fill="#e6dfc9" d="M249 57q12 11 30-4l-1 10q-15 19-33 10zM219 161q15-9 24 6-5 13-27 14-9-9 3-20Z"/>
+<path fill="#c8a134" d="M272 49q9-4 17 2l-9 12-15 6z"/>
+<path fill="#9e9d8c" d="m280 40 43 7q8 1 5 9l-5 1 1-5-45-1z"/><path fill="none" stroke="#544e42" d="m282 48 43 3"/>
+<circle cx="274" cy="42" r="3.4" fill="#69a498"/><circle cx="274.6" cy="42" r="1.7" fill="#152321"/>
+<path fill="url(#wing)" d="M91 177c21-21 56-37 94-33 30 3 39 15 27 26-18 18-74 19-121 7Z"/>
+<path fill="none" stroke="#a68963" stroke-width="1.5" opacity=".8" d="M125 162q10 6 20-6 10 8 21-5 9 10 22 0 8 9 17 6m-89 12q14 6 25-3 10 8 22-4 10 10 22-1 9 8 19 2m-99 11q15 6 29 1 10 6 25-3 13 7 28-3"/>
+<path fill="none" stroke="#d5ded0" stroke-width="2" stroke-linecap="round" d="M51 193q96-12 159-3m-72 7q69 3 116-13"/>
+</svg>

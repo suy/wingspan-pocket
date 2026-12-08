@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Bluethroat with a bright blue bib and a rust-red central spot on a willow twig</title>
+<defs>
+  <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#e4edf1"/><stop offset="1" stop-color="#d4d7b4"/></linearGradient>
+  <linearGradient id="body" x2=".6" y2="1"><stop stop-color="#83746a"/><stop offset=".52" stop-color="#b29478"/><stop offset="1" stop-color="#ede2c9"/></linearGradient>
+  <linearGradient id="blue" x2=".4" y2="1"><stop stop-color="#5ab4d6"/><stop offset=".6" stop-color="#3178bb"/><stop offset="1" stop-color="#324e82"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#a6babb" opacity=".55" d="M0 119q24-18 51-23l33-24 47 37 43-12 42 21 44-37 47 17 53 24v118H0z"/>
+<path fill="#b3c099" d="M0 141q79-18 146-1t214-5v105H0z" opacity=".65"/>
+<g stroke="#8a9a77" fill="none" opacity=".6" stroke-width="2"><path d="M0 214q29-67 58-93M26 160l1-38m0 38 29-19M336 193q-10-47-41-80m20 30 3-32m2 38-32-8"/></g>
+<path fill="#675848" d="M19 240q50-36 103-44 59-10 108-21 73-16 132-38v10q-70 29-128 36l-107 22q-49 14-81 35z"/>
+<path fill="none" stroke="#9d886c" stroke-width="2" d="M37 234q41-26 94-36 58-11 110-23 74-16 111-33"/>
+<path fill="none" stroke="#796957" stroke-width="3" stroke-linecap="round" d="M264 172q16-14 18-34m-5 18q18-1 35-15m-189 59q-26-8-42-27"/>
+<g fill="#a5a36d"><path d="M282 137q-5-14 3-24 5 12-3 24zm28 5q9-14 24-13-8 12-24 13zM84 178q-17 1-27-12 21-1 27 12z"/></g>
+<path fill="#5b4b47" d="M141 124q-22 8-80 46l39-10-18 16q44-9 75-36z"/>
+<path fill="#d48450" d="M132 131q-18 8-43 25l17-4 30-17zm7 4q-9 9-33 25l10-2q18-8 25-18z"/>
+<path fill="none" stroke="#68574d" stroke-width="3.3" stroke-linecap="round" d="M171 151l3 24-12 13m12-13 13 7m13-29 1 19-9 11m9-11 13 6"/>
+<path fill="url(#body)" stroke="#74665b" stroke-width="1.3" d="M120 144q12-39 51-57 7-5 15-8 5-24 32-32 31-8 48 11 12 13 3 28-4 7-6 15 1 31-20 50-18 17-44 15-42 2-79-22z"/>
+<path fill="#76665e" d="M192 77q8-30 38-32 22-4 38 14-5 19-23 24-27 4-53-6z"/>
+<path fill="#f2e7cb" d="M214 66q10-14 32-13 11 1 18 7-18-5-31 1l-13 7z"/>
+<path fill="#514742" d="M240 66q9-3 23 0l6-3-3 12q-19 0-30-3z"/>
+<path fill="#56504a" stroke="#4a433f" d="M264 62q17 0 35 6l-33 7-4-7z"/>
+<circle cx="252" cy="66" r="4.7" fill="#292932"/><circle cx="253" cy="65" r="1.25" fill="#f9efce"/>
+<path fill="#a65336" d="M231 88q16 4 36-9-3 21-8 33-5 16-21 22-12 2-21-9 10-13 14-37z"/>
+<path fill="#e6d3b4" d="M233 86q14 6 34-7-2 17-9 33-14 17-32 13-7-2-10-7z"/>
+<path fill="#454456" d="M233 85q14 6 34-7-3 28-20 39-12 9-26 4z"/>
+<path fill="url(#blue)" d="M229 80q16 8 38-2-2 18-13 29-16 13-29 10-7-2-9-7 11-9 13-30z"/>
+<path fill="#c27344" d="M245 93q5-6 12-5-1 9-8 12-4 1-7-2z"/>
+<path fill="none" stroke="#83c2e0" stroke-width="1.7" stroke-linecap="round" d="M233 87q4 5 8 5m-8 12q5 1 9-1m-15 7q12 2 21-5"/>
+<path fill="#776357" d="M196 100q-16-12-34 2-23 17-42 41 22-3 36-10l-11 11q32-4 47-18 13-12 4-26z"/>
+<path fill="none" stroke="#b79b7e" stroke-width="2.3" stroke-linecap="round" d="M168 109q14-9 23-5m-35 15q14-10 27-9m-45 24q17-6 30-17m-11 16q15-7 24-16"/>
+</svg>

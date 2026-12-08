@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Common Ringed Plover with a black breast band and orange legs on a pebbled beach</title>
+<defs>
+  <linearGradient id="shore" x2=".25" y2="1"><stop stop-color="#d7e5df"/><stop offset=".53" stop-color="#a4bcba"/><stop offset="1" stop-color="#dcc8a4"/></linearGradient>
+  <linearGradient id="sand" x2=".63" y2="1"><stop stop-color="#eadcbe"/><stop offset="1" stop-color="#c6a889"/></linearGradient>
+  <linearGradient id="back" x2=".6" y2="1"><stop stop-color="#ae9c81"/><stop offset="1" stop-color="#655d56"/></linearGradient>
+</defs>
+<path fill="url(#shore)" d="M0 0h360v240H0z"/>
+<path fill="#d5e0d5" d="M0 95q57-13 104-6t103 3q72-9 153 0v15q-77-7-153 0-48 5-105-2t-102 5z" opacity=".8"/>
+<path fill="url(#sand)" d="M0 156q53-27 139-22t221-22v128H0z"/>
+<path fill="none" stroke="#f8eed5" stroke-width="3" stroke-linecap="round" d="M0 158q58-25 127-22m134-6q54-6 97-15"/>
+<g fill="#a49384"><path d="M17 213q4-8 15-7 9 2 9 8-14 3-24-1zm61-24q5-7 14-7 9 0 12 6-13 4-26 1zm194-17q5-10 15-10 11 3 12 9-14 4-27 1zm32 46q7-12 22-10 7 3 6 8-15 6-28 2zm-159 6q6-10 18-8 9 2 8 7-10 4-26 1z"/><ellipse cx="237" cy="196" rx="8" ry="3.5"/><ellipse cx="318" cy="148" rx="7" ry="2.5"/><ellipse cx="50" cy="167" rx="6" ry="3"/></g>
+<ellipse cx="171" cy="193" rx="76" ry="7" fill="#9f8975" opacity=".26"/>
+<path fill="none" stroke="#c7763d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M164 151l-2 17-11 19-17 4m17-4 9 4m27-38 2 17 10 16-14 5m14-5 11 3"/>
+<path fill="#6d635b" d="M220 125q23 3 59 22l14 8-28-2 9 6q-28 2-53-11z"/>
+<path fill="#f5ebd6" stroke="#85786a" stroke-width="1.4" d="M110 101q14-18 37-18 19 2 30 14 29 1 57 20 25 15 27 33-16 14-37 18-39 6-88-8-20-5-27-23-8-17 1-36z"/>
+<path fill="url(#back)" d="M143 95q14-10 29-3 10 7 21 9 18 2 41 16 19 11 28 31-23 9-47 4-36-8-50-27-11-3-22-30z"/>
+<path fill="#faf1dd" d="M109 95q8-11 17-14 16-6 32 4l13 17q-13 20-26 20-22 4-38-11z"/>
+<path fill="#33373a" d="M112 98q16 4 35-7l10 4-11 11q-15 8-33 5l-8-6zM108 121q26 12 56-6l8 13q-27 20-63 7z"/>
+<path fill="#a39276" d="M116 88q8-12 25-11 15-1 24 11l-9-1q-10-6-21-3z"/>
+<path fill="#ed9450" d="M109 101q-15-3-30 6l27 2 7-4z"/><path fill="#383639" d="M91 102q-6 1-12 5l11 1z"/>
+<circle cx="128" cy="101" r="4.8" fill="#181e23"/><circle cx="127" cy="99.9" r="1.2" fill="#fff7e2"/>
+<path fill="#84735e" d="M182 107q15-9 32 1 25 13 40 38-17 2-36-4 6 5 15 8-24 0-41-12-18-11-10-31z"/>
+<path d="M183 115q14-3 31 8m-23-2q14 1 27 12m-25-5q13 6 20 12m6-11 23 14" fill="none" stroke="#b9a489" stroke-width="2" stroke-linecap="round"/>
+</svg>

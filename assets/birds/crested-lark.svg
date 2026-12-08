@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Crested Lark (Galerida cristata) facing right on dusty grassland</title>
+<defs>
+<linearGradient id="dust" x2="0" y2="1"><stop stop-color="#f3e7cc"/><stop offset="1" stop-color="#d2aa7c"/></linearGradient>
+<linearGradient id="plume" x1=".2" y1="0" x2=".55" y2="1"><stop stop-color="#937351"/><stop offset=".49" stop-color="#c6a378"/><stop offset="1" stop-color="#eccea1"/></linearGradient>
+</defs>
+<path fill="url(#dust)" d="M0 0h360v240H0z"/>
+<path fill="#d9c39b" d="M0 136q45-17 84-10 38 7 82-2 50-8 84-4 60 8 110-11v53H0Z"/>
+<path fill="#e2c197" d="M0 158q43 5 103-8 54-11 110 0 42 9 81-2l66-9v101H0Z"/>
+<path fill="#b89869" opacity=".55" d="M49 220q42-13 104-11 62-2 124 6-65 13-145 10Z"/>
+<g stroke="#a88b58" fill="none" stroke-width="2" stroke-linecap="round"><path d="M35 173q4-18-5-38m5 38q9-22 16-27m-16 27q-11-14-20-15m301 40q0-24 13-45m-13 45q-4-25-15-30m15 30q12-15 24-19"/><path stroke-width="4" d="m28 132 3 10m18 7 5-6m275 12 4-8"/></g>
+<g fill="none" stroke="#8f6954" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="m176 166 4 22-13 20 24 3m-24-3-12 5m57-44-5 18 2 22 21 4m-21-4-12 4"/></g>
+<path fill="#8e6e4f" d="M149 133q-43 19-105 50l10 5 71-16 36-22Z"/>
+<path fill="#c39d70" d="m47 182 94-35-23 17-64 21Z"/>
+<path fill="url(#plume)" stroke="#8a6c50" stroke-width="1.3" d="M104 149q24-29 65-42l26-11q8-11 15-27 4-9 13-14l-2-9 7 3-4-21q17 8 22 24 19 1 28 16l7 14-9 13q1 23-13 48-15 33-61 36-56 4-94-30Z"/>
+<path fill="#ead0a6" d="M270 89q-9 13-29 10l-18 17q-7 11 2 34 8 12-10 24 33-7 44-31 13-22 11-54Z"/>
+<path fill="#9c7c57" d="M117 147q41-41 85-39 24 4 13 24-18 24-70 31Z"/>
+<g fill="#70543f"><path d="m128 145 33-14-18 14Zm18 9 42-19-24 17Zm16-22 32-16-13 13Zm28 15 20-20-8 15Zm42-35 5-7 2 6-8 12Zm10 8 7-11 1 8-8 14Zm9 11 8-13-1 10-8 13Zm-17 3 4-8 2 7-5 9Z"/></g>
+<path fill="#f1d8ae" d="M224 75q14-14 40-6l6 6q-21-6-44 4Zm6 12q14 6 32-2l-5 9q-17 5-27-7Z"/>
+<path fill="#715b47" d="m271 74 25 6q17 6 26 15l-9-3-37-4-9-5Z"/>
+<path fill="#bb9a78" d="m274 77 19 4 21 9-40-8Z"/>
+<circle cx="251" cy="77" r="5" fill="#302921"/><circle cx="252.4" cy="75.4" r="1.4" fill="#fff0cf"/>
+</svg>

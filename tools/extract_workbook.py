@@ -108,7 +108,7 @@ def export(path, out):
               *[[p, len(names), '; '.join(names)] for p, names in sorted(powers.items())]])
     # Match the in-game scientific name first, never collapse distinct herons by similarity.
     game = json.loads(subprocess.check_output(['node', '-e', '''const fs = require('node:fs'), vm = require('node:vm');
-console.log(vm.runInNewContext(fs.readFileSync('js/data.js','utf8') + '\\nJSON.stringify(BIRDS.map(b=>[b.name,b.sci]))'));'''], cwd=ROOT, text=True))
+console.log(vm.runInNewContext('const WORKBOOK_ROWS = [];\\n' + fs.readFileSync('js/data.js','utf8') + '\\nJSON.stringify(FAN_BIRDS.map(b=>[b.name,b.sci]))'));'''], cwd=ROOT, text=True))
     by_sci = {s.casefold(): n for n, s in game}
     by_name = {n.casefold(): s for n, s in game}
     cross = [['sheet row', 'workbook common name', 'workbook scientific name', 'match', 'game common name']]

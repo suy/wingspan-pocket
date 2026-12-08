@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Great Tit facing left on an oak twig with autumn leaves</title>
+<defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#f5ebd8"/><stop offset="1" stop-color="#c4c8a9"/></linearGradient><linearGradient id="belly" x2="0" y2="1"><stop stop-color="#e9d867"/><stop offset="1" stop-color="#c5ac43"/></linearGradient></defs>
+<path fill="url(#mist)" d="M0 0h360v240H0z"/>
+<path fill="#a8b095" opacity=".45" d="M0 70q26-26 80-31-13 30-80 46zm360 44q-37-23-91-19 24 31 91 37zM0 176q51-21 99-2-29 17-99 18z"/>
+<path fill="none" stroke="#735941" stroke-linecap="round" stroke-width="7" d="M35 221q128-32 300-54"/>
+<path fill="none" stroke="#826147" stroke-width="2.5" d="m259 180 24-39m-196 68-24-30m237-6 15 21"/>
+<path fill="#a89251" d="M281 146c-14-10-12-19-4-18-8-16 0-22 8-14-1-18 10-25 14-9 10-7 14 4 5 15 12 0 5 18-23 26Z"/>
+<path fill="#b0804d" d="M70 187c-15 3-27-4-21-9-17-1-19-10-10-11-15-9-9-19 6-13 0-10 10-5 15 5 8-7 16 6 10 28Z"/>
+<path fill="#879452" d="M309 193c10-8 22-4 18 2 15-1 20 9 10 10 12 9 2 15-9 9-4 9-16-2-19-21Z"/>
+<path fill="#435767" d="m219 128 87 46-7 13-98-39Z"/>
+<path fill="url(#belly)" d="M106 78q25-24 67-8c43 12 75 48 62 70-12 23-63 40-100 26-31-11-49-55-29-88Z"/>
+<path fill="#828b46" d="M145 73q33-13 71 15l24 33q-50-8-91-20Z"/>
+<path fill="#596e7a" d="M164 95q24-18 54 4 22 17 42 46-32 9-69-11-25-15-27-39Z"/>
+<path fill="none" stroke="#cad4cb" stroke-width="4" d="M176 104q12-1 20 1l17 10"/>
+<path fill="#272c29" d="M90 73c10-28 37-34 60-20 21 13 22 38 3 55l-16 6q0 26 36 58l-17-1q-29-20-35-56-32-3-31-42Z"/>
+<path fill="#fcf3dd" d="M100 82q17 8 50-7 7 19-16 29-20 5-34-22Z"/>
+<path fill="#282d29" d="m93 73-36 11 35 6z"/><circle cx="107" cy="73" r="3" fill="#d5c1a0"/><circle cx="107" cy="73" r="2" fill="#151818"/>
+<path fill="none" stroke="#50463b" stroke-width="3.5" stroke-linecap="round" d="m158 169 4 20-10 5m30-23 6 13-11 5"/>
+</svg>

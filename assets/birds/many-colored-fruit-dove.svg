@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Male Many-colored Fruit-Dove on a fruiting Pacific forest twig</title>
+<defs><linearGradient id="cream" x2=".8" y2="1"><stop stop-color="#fff2bd"/><stop offset="1" stop-color="#ddc984"/></linearGradient></defs>
+<path fill="#dce4c7" d="M0 0h360v240H0z"/>
+<g fill="#aeba98" opacity=".46"><path d="M0 102Q43 48 109 40 73 91 0 125zM0 46Q40 9 94 6 71 43 0 63zM360 74q-52-52-105-44 31 50 105 63zM360 149q-65-43-109-17 42 39 109 39z"/><path d="M18 240Q19 130 69 57L58 52Q13 117 2 240z"/></g>
+<path d="M35 220q124-34 235-41 27-1 55-16" fill="none" stroke="#705947" stroke-width="8" stroke-linecap="round"/>
+<path d="M264 182q21-12 25-42m-9 24 24-7" fill="none" stroke="#76684a" stroke-width="3"/>
+<path fill="#74855c" d="M287 152q-4-25 16-36 3 21-16 36zm5 11q21-23 42-12-17 16-42 12z"/>
+<g fill="#895064"><circle cx="291" cy="142" r="7"/><circle cx="305" cy="156" r="7"/><circle cx="301" cy="167" r="6"/></g>
+<path fill="#889052" d="M141 127q-30 21-73 48-12 8-20 1 25-32 78-64z"/>
+<path fill="#b8768b" d="M131 146q-21 25-63 35l-20-5q37-10 67-35z"/>
+<path fill="#aa7366" d="m168 173 7 19-9 7 4 2 13-7-7-23m20-1 7 18-9 6 5 2 12-6-7-23"/>
+<path fill="url(#cream)" d="M102 142q-2-29 31-50 26-18 68-15 9-30 40-30 33 0 39 28 2 12-12 23-10 12-9 28-4 40-55 54-57 15-92-15-9-8-10-23z"/>
+<path fill="#a03d73" d="M217 57q12-15 33-10 15 3 23 14-9 7-24 4-17-7-32-8z"/>
+<path fill="#75364b" d="M110 122q32-46 93-44 3 12-9 22-24 20-84 31z"/>
+<path fill="#9ea052" d="M107 132q25-14 58-24 26-8 43-7-4 23-23 39-31 23-79 19-13-5 1-27z"/>
+<path d="M117 149q39-8 67-29m-65 35q35-2 59-18" fill="none" stroke="#c6c374" stroke-width="3" stroke-linecap="round"/>
+<path fill="#70744d" d="m276 73 17 7-16 8-5-7z"/><circle cx="261" cy="73" r="5" fill="#382c2c"/><circle cx="262" cy="71.5" r="1.3" fill="#fff1c8"/>
+</svg>

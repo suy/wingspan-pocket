@@ -4,15 +4,28 @@ The Pages site serves the desktop game at its root and the phone playtest at `m.
 
 A browser version of *Wingspan Pocket*, built from the published rulebook, player aid and Automa solo rules. Play solo against Automa or pass-and-play with 2 to 4 people on one screen.
 
-All artwork is original. All 39 bird species shared by the workbook and playable deck have original field-guide SVGs; the other 27 bird portraits and the food icons are drawn procedurally with **p5.js**. No published card art is reproduced. Open [the portrait comparison](portraits.html) for a side-by-side look at phone size. Species names, scientific names and approximate wingspans are real. Costs, points, egg limits, powers, flavor text, goal cards and Automa cards are original designs that follow the rulebook's structure, because the actual card lists are not printed in the rulebooks.
+Both interfaces use the same engine and 106-card workbook deck. All 106 birds have original field-guide SVGs. Open [the portrait gallery](portraits.html) to browse the full set at card size and compare against the original p5.js portraits where available. Run `python3 tools/sync_portraits.py` after adding SVGs or changing the roster.
 
 ## Run it
 
 - **Locally:** open `index.html` in a browser. Everything is static.
-- **Mobile UI prototype:** serve the folder (`python3 -m http.server 8080`) and open `m.html`. **Turn** contains the current decision and its bottom action controls. **Supply**, **Flocks**, and **Log** are separate read-only views. Switching views does not submit or clear a pick. For draws and Nest egg placement, tap all desired targets, then confirm once. Tap again to deselect; **Clear selection** empties the draft, while **Cancel** returns to Nest actions. Neither changes the board. Supply spaces refill only after the turn ends.
+- **Mobile UI prototype:** serve the folder (`python3 -m http.server 8080`) and open `m.html`. **Turn** contains the current decision and its bottom action controls. **Supply**, **Flocks**, and **Log** are separate read-only views. Switching views does not submit or clear a pick. Confirm draws one card at a time; the next food card appears immediately, so you can draw twice from the same deck. Bird spaces refill at turn end. For Nest egg placement, select all targets and confirm once. Cancel returns to Nest actions before committing a draw or egg placement.
 - **Phone preview from WSL:** To bypass WSL networking, open the repository folder in Windows Explorer (`explorer.exe .` in WSL), open PowerShell in that folder, and run `py -m http.server 8080 --bind 0.0.0.0` with Windows Python. Stop the WSL server first. On a trusted private Wi-Fi network allow Python through the Windows firewall for Private networks only. Visit `http://<Windows Wi-Fi IPv4 address>:8080/m.html` on the phone (use `ipconfig` in Windows). Stop the server with Ctrl+C.
 - **GitHub Pages (phone playtesting):** In repository **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**. Only pushes to the repository’s default branch publish automatically; pull requests run checks only. A manual deployment from another branch replaces the same Pages site. To run manually, `.github/workflows/pages.yml` with `workflow_dispatch` must also exist on the repository’s **default branch**. In the fork’s **Actions** tab, enable workflows if prompted, select **Test and publish to GitHub Pages** in the sidebar, then **Run workflow → Branch → Run workflow** (requires write access). Choose a branch containing this workflow revision. If deployment is blocked by branch policy, allow that branch under **Settings → Environments → github-pages**. Open the deploy job’s environment URL and append `m.html` after the trailing slash.
 - **Single file:** `python3 tools/build_single.py` writes `dist/wingspan-pocket.html` with the CSS and JS inlined. p5.js and the fonts still load from their CDNs.
+
+## Workbook deck (work in progress)
+
+Play the current branch at `index.html` or `m.html`; no workbook or build step is needed. The checked-in `js/workbook-deck.js` contains the shared card data. All 106 workbook cards have implemented powers. Start with multiplayer and goals off for the human-play audit: goals and Automa still use fan data.
+
+To regenerate the deck when changing the importer, run from the repository root with the source workbook available:
+
+```sh
+python3 tools/extract_workbook.py wingspan-pocket-20260729.xlsx
+python3 tools/import_workbook_deck.py
+node tools/test_workbook_deck.cjs
+python3 tools/build_single.py
+```
 
 ## Files
 
@@ -20,7 +33,7 @@ All artwork is original. All 39 bird species shared by the workbook and playable
 | --- | --- |
 | `index.html` | Page shell, setup form, rules dialog |
 | `css/style.css` | Theme tokens (light and dark), layout, card styling |
-| `js/data.js` | 66 birds, double-sided card food sides, goal cards, Automa cards |
+| `js/workbook-deck.js`, `js/data.js` | Shared 106-bird deck, card parsing, goals, Automa cards |
 | `js/engine.js` | Rules engine: setup, Nest actions, payment, powers, refills, end game, scoring, Automa |
 | `js/ui.js` | Accessible HTML interface; answers the engine's `UI.ask()` prompts |
 | `js/art.js`, `assets/birds/` | Select an SVG by scientific name, or paint and cache the original procedural portrait |
@@ -43,11 +56,11 @@ The engine is written with `async`/`await`. Whenever a player must decide someth
 
 ## Rules notes and assumptions
 
-- Implemented as written: Nest actions, the 2-for-1 food conversion, egg costs, left-to-right brown powers, green ongoing powers, bird and food spaces refilling at end of turn, food decks rebuilt from the bottom half of the discard pile, the optional discard of 3 or more matching food cards, the game end at 6 birds with equal turns, and the Reserve-size tiebreaker.
+- Implemented as written: Nest actions, the 2-for-1 food conversion, egg costs, left-to-right brown powers, green ongoing powers, bird spaces refilling at end of turn and food decks replenishing immediately, food decks rebuilt from the bottom half of the discard pile, the optional discard of 3 or more matching food cards, the game end at 6 birds with equal turns, and the Reserve-size tiebreaker.
 - Advanced setup: goal cards (required with Automa; the 2 incompatible goal cards are removed) and choosing which 2 of 6 starting cards are birds.
 - Automa: the setup and reshuffle with one card set aside face down, all 3 phases, goal-based selection with egg-limit and arrow tiebreakers, position-based selection, her scoring, and "all players" powers tucking from the discard pile for her.
 - Difficulty: Easier uses Automa cards 1 to 6 with nothing set aside. Harder swaps in hard cards 1 to 3.
-- Simplifications: for "all players draw from 1 deck", the active player always draws first. "Copy a green power" is chosen at the start of your turn (and again right after you play that bird) and lasts the whole turn.
+- For "all players draw from 1 deck", the active player chooses who draws first, then draws proceed clockwise. A green copy power is chosen at turn start, or immediately after playing the copier, and lasts for the rest of that turn.
 - If a position-based Automa pick lands on an empty slot, she takes the next bird in the arrow's direction.
 
 ## Testing hooks

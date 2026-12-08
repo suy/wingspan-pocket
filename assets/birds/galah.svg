@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Galah with a pale pink crest, rose breast and ash-grey wings on flowering eucalyptus</title>
+<defs>
+  <linearGradient id="sky" x2=".5" y2="1"><stop stop-color="#f6eadb"/><stop offset="1" stop-color="#b9ceb5"/></linearGradient>
+  <linearGradient id="rose" x2=".36" y2="1"><stop stop-color="#f8adb8"/><stop offset=".58" stop-color="#e17391"/><stop offset="1" stop-color="#b6456a"/></linearGradient>
+  <linearGradient id="wing" x2=".62" y2="1"><stop stop-color="#aaa4ad"/><stop offset="1" stop-color="#676779"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<circle cx="301" cy="61" r="37" fill="#fcf1d8" opacity=".8"/>
+<path fill="#a4b39b" d="M0 145q46-14 123-6t119-10q65-21 118 16v95H0z" opacity=".56"/>
+<path fill="#c9c4a4" d="M0 176q80-12 165 0t195-10v74H0z" opacity=".63"/>
+<path fill="#685c50" d="M-9 223q83-17 153-35 47-13 94-18 60-7 130-32v12q-70 31-129 36-49 5-91 17-70 21-157 33z"/>
+<path fill="none" stroke="#b49b81" stroke-width="2.3" d="M0 225q85-17 145-32t94-18q52-3 114-28"/>
+<path fill="none" stroke="#817c66" stroke-width="2.7" stroke-linecap="round" d="M64 209q-21-19-23-59m6 22q-12-10-29-12m291 6q14-32 19-64m-6 28q-12-9-24-9m26 6q15-9 25-27"/>
+<g fill="#698c78"><path d="M42 157q-13-15-9-38 16 15 9 38zm8 20q4-23 23-38-4 21-23 38zm-24-14q-15 0-23-18 16 2 23 18zm303-57q-3-18 9-35 7 19-9 35zm-26 15q-17 4-28-10 14-7 28 10zm33 3q8-11 24-10v8q-8 5-24 2z"/></g>
+<g fill="#e8b3a5"><circle cx="320" cy="134" r="4"/><circle cx="314" cy="129" r="4.7"/><circle cx="315" cy="137" r="4.1"/><circle cx="49" cy="179" r="3.8"/><circle cx="54" cy="183" r="3.6"/></g>
+<path fill="#727080" d="M148 134q-39 14-99 72 41-13 82-35l-41 32q22-3 47-19l41-39z"/>
+<path d="M154 144q-39 15-83 48m90-43q-17 11-45 33" fill="none" stroke="#aaa6ae" stroke-width="1.7"/>
+<path fill="none" stroke="#756471" stroke-width="3.4" stroke-linecap="round" d="M172 150l1 23-11 13m11-13 15 8m14-25 2 13-9 12m9-12 11 8"/>
+<path fill="url(#rose)" stroke="#ae6784" stroke-width="1.4" d="M122 143q14-39 48-57 18-9 27-22 12-19 39-16 23 3 35 18 11 17-1 35-11 14-15 29-8 26-35 36-39 12-98-23z"/>
+<path fill="#fbe2da" d="M189 75q-6-10 3-23 16-21 38-17 25 3 37 21l4 15q-16-9-34-5-26 7-48 9z"/>
+<path fill="#ffede0" d="M192 60q9-22 32-24 22 1 32 13-25-10-40 0-12 7-24 11z"/>
+<path fill="#e4cbb3" stroke="#927e79" stroke-width="1.2" d="M263 76q8-7 17-5 12 3 8 12-1 6-7 8-1-8-7-7l-8 5-5-7z"/>
+<circle cx="256" cy="75" r="5.1" fill="#bc8d88"/><circle cx="257" cy="75" r="3.1" fill="#342d35"/><circle cx="258" cy="74" r=".98" fill="#fff3d7"/>
+<path fill="url(#wing)" stroke="#777480" stroke-width="1.1" d="M177 98q22-8 37 7 16 17-5 36-23 20-67 17l15-12-30 7q13-27 31-43 9-8 19-12z"/>
+<path fill="none" stroke="#c6bec4" stroke-width="2.1" stroke-linecap="round" d="M165 112q15-10 29-5m-35 13q18-11 35-7m-39 16q17-10 32-11m-34 25q23-7 36-20m-26 25q19-7 35-24"/>
+<path fill="none" stroke="#f9a4ac" stroke-width="2" stroke-linecap="round" d="M232 104q8-3 13-10m-9 20q6-3 13-12m-16 21q9-5 12-10m-16 23q6-1 9-7"/>
+</svg>

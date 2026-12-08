@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Male Common Cuckoo (Cuculus canorus) looking left from a bush edge</title>
+<defs><linearGradient id="meadow" x2="0" y2="1"><stop stop-color="#f1e4ce"/><stop offset="1" stop-color="#d7ceaa"/></linearGradient><linearGradient id="slate" x2=".5" y2="1"><stop stop-color="#69747a"/><stop offset="1" stop-color="#a2a19a"/></linearGradient><clipPath id="belly"><path d="M104 98q19 16 53 14l54 35 37 26q-34 2-75-12-52-16-69-63z"/></clipPath></defs>
+<path fill="url(#meadow)" d="M0 0h360v240H0z"/>
+<path fill="#d5d1b0" d="M0 153q47-40 106-16t130-9q58-31 124-7v119H0z"/>
+<path fill="#acb08b" d="M0 190q25-29 47-19-2-26 24-32 31-4 35 24 24-8 39 15 37-6 55 18 42-16 60 7 28-14 40 4 25-32 60-13v46H0Z"/>
+<path fill="#bfc09c" d="M0 218q18-21 45-13 22-25 43-6 30-12 48 10 54-15 76 31H0z"/>
+<path fill="none" stroke="#75634d" stroke-width="5" stroke-linecap="round" d="M66 207q63-20 142-38 53-12 78-36"/>
+<path fill="none" stroke="#928360" stroke-width="2" d="M108 195q-3-15-21-26m161-13q5-17 1-27"/>
+<path fill="#7f8f64" d="M89 172q-16 0-22-12 16-3 22 12zm159-36q-9-10-4-23 13 9 4 23zm20 10q5-15 21-16-2 12-21 16z"/>
+<path fill="#44484f" d="M190 125q43 14 128 83 5 5-6 5l-33-14q-1 5-9 2l-25-14q-3 3-10-1l-61-32z"/>
+<path fill="none" stroke="#73777a" stroke-width="1.7" d="m209 148 93 57m-94-48 61 39"/>
+<path fill="#eee3cf" d="m306 203 11 6q3 4-5 4l-10-5zm-29-8 7 3q-3 6-10 4l-4-2zm-27-12 7 4-5 2-8-3zm29 0 7 4-5 2-6-4zm-19-13 7 4-4 2-6-4z"/>
+<path fill="url(#slate)" d="M92 68q5-22 26-25 22-4 33 12 13 22 35 33 29 16 47 53 8 18 17 29-34 7-77-9-40-13-59-43-13-18-22-50z"/>
+<path fill="#f2e9d7" d="M104 98q19 16 53 14l54 35 37 26q-34 2-75-12-52-16-69-63z"/>
+<path clip-path="url(#belly)" fill="none" stroke="#555558" stroke-width="3.4" d="M108 114q19 9 46-3m-37 12q26 8 47-6m-36 17q28 4 49-11m-35 22q24 1 43-15m-30 23q26-1 39-17m-23 24q23-2 34-18m-20 23q23-2 33-16m-17 21q20-2 27-16m-13 19q17-4 23-11"/>
+<path fill="#606971" d="M148 88q17-13 39 0 30 16 61 65-38-11-71-32-24-15-29-33z"/>
+<path fill="none" stroke="#899094" stroke-linecap="round" stroke-width="2" d="M159 93q16-4 33 10m-21 2q20 3 35 17m-23-8q21 9 42 25"/>
+<path fill="#44444a" d="M99 62q-17 1-32 12l31-3 8-5z"/><path fill="#b29960" d="m70 74 28-6 3 3-9 4z"/>
+<circle cx="111" cy="61" r="6.4" fill="#d6ae4f"/><circle cx="111" cy="61" r="3.7" fill="#37322a"/><circle cx="110" cy="60" r="1" fill="#fff2cb"/>
+<path fill="none" stroke="#b58c49" stroke-linecap="round" stroke-width="3" d="m158 154 1 14-13 16m13-5 8 3m11-21-2 11-7 6m7-6 9 5"/>
+</svg>

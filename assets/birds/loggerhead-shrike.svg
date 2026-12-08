@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Loggerhead Shrike facing right on a thorny open-country twig</title>
+<rect width="360" height="240" fill="#f2e7d2"/>
+<path d="M0 148Q74 116 147 147T360 134V240H0Z" fill="#e3d3ad"/>
+<path d="M0 185Q90 148 169 184T360 165V240H0Z" fill="#d5c19a"/>
+<path d="M30 212Q32 197 27 188M38 211Q43 196 51 191M312 214Q310 205 299 194M320 209L328 186" fill="none" stroke="#bca780" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M149 124Q120 139 96 162L54 195Q53 201 65 200L107 186Q145 170 176 141Z" fill="#30343a"/>
+<path d="M63 190L126 153L107 177L58 199Z" fill="#e7e2d7"/>
+<path d="M179 148L171 172L181 176M200 148L196 174L205 177" fill="none" stroke="#4b4945" stroke-width="4" stroke-linecap="round"/>
+<path d="M23 197Q94 175 208 178Q270 175 327 152" fill="none" stroke="#79614a" stroke-width="5" stroke-linecap="round"/>
+<path d="M105 183L130 158L119 181M249 174L259 151L258 173M285 167L299 181L295 164" fill="#79614a"/>
+<path d="M125 120Q148 102 171 86Q170 54 196 43Q226 31 246 49Q265 64 259 87Q257 106 244 127Q225 162 188 164Q152 166 130 147Z" fill="#aaaeb0"/>
+<path d="M248 81Q263 94 244 127Q224 161 188 164Q167 163 151 153Q183 146 199 118Q210 97 248 81Z" fill="#eee9df"/>
+<path d="M183 91Q205 104 181 129Q162 151 115 159L128 135Q145 103 183 91Z" fill="#353940"/>
+<path d="M144 116Q154 107 169 103L161 117Q151 127 136 130Z" fill="#f2ede1"/>
+<path d="M129 144Q155 139 174 124M137 135Q160 129 179 112" fill="none" stroke="#5d646b" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M257 65Q236 59 221 66L200 75Q205 87 224 87L256 81L269 75Z" fill="#25282d"/>
+<path d="M253 67Q273 64 283 75Q286 82 277 88L277 81L253 80Z" fill="#34363a"/>
+<circle cx="235" cy="72" r="5" fill="#15191c"/><circle cx="236.2" cy="70.4" r="1.6" fill="#fff1dc"/>
+</svg>

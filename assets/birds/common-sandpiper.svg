@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Common Sandpiper (Actitis hypoleucos) on river stones, facing left</title>
+<defs>
+<linearGradient id="river" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#eee3ca"/><stop offset="1" stop-color="#9baea5"/></linearGradient>
+<linearGradient id="brown" x2=".3" y2="1"><stop stop-color="#a09872"/><stop offset="1" stop-color="#615d47"/></linearGradient>
+</defs>
+<path fill="url(#river)" d="M0 0h360v240H0z"/>
+<path fill="#d3d4b8" d="M0 75Q45 57 90 65t99 1q43-14 89-7t82-14v58H0Z"/>
+<path fill="#afc0b3" d="M0 100q63-13 107-4t111-2q83-12 142-5v70H0Z"/>
+<g fill="none" stroke="#e9e4ca" stroke-width="2" stroke-linecap="round" opacity=".72"><path d="M12 119h51m226 1h55M31 144h37m232 10h34M3 171h74m216 16h56M9 213h50m218 13h63"/></g>
+<path fill="#7e9085" d="m61 214 27-21 51-4 40 14 29-19 57 6 29 24-25 16H86Z"/>
+<path fill="#b7ac94" d="m61 214 27-21 51-4 40 14-29 12-55 5Zm118-11 29-19 57 6 29 24-45 3Z"/>
+<path fill="#8e806b" d="m111 210 35-8 26 12-9 12-53 2-23-8Z"/>
+<g fill="none" stroke="#69684e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m164 164-5 18 2 17-17 3m17-3 10 2m25-35-9 17 2 20-17 5m17-5 11 2"/></g>
+<path fill="#f7efd9" stroke="#6e6653" stroke-width="1.7" d="M88 93q-1-18 17-28 26-13 43 7l20 24q43-9 80 14l45 21 29 6-2 8-61 1q-36 29-91 30-42 0-58-23-15-19-20-45Z"/>
+<path fill="url(#brown)" d="M88 94q-1-19 17-29 26-13 43 7l20 24q43-9 80 14l45 21 30 6-3 8-61 1q-31 16-75 10 3-13-7-25-6-8-7-21-9 9-11 28l-19-3q-24-9-33-28l-13-4Z"/>
+<path fill="#716a50" d="M171 111q31-11 58 2l49 26q-26 13-65 11-27-1-35-17Z"/>
+<g fill="none" stroke="#c2ad80" stroke-width="2" stroke-linecap="round"><path d="M185 116q19-6 39 5m-38 2q20-3 42 7m-28 3q22 1 43 10m-21-25 29 15m-18-15 32 17m19 4 26 2"/></g>
+<path fill="#ede4c4" d="M91 91q14-11 32-6l12 6q-18-5-40 5Z"/>
+<path fill="#b6a281" d="m108 104 18-3 17 11-20-3Zm13 12 20 2 9 10-17-2Z"/>
+<path fill="#645d4b" d="m92 92-17 3-42 13 3 2 44-5 13-5Z"/>
+<path fill="#918568" d="m87 96-45 11 43-6Z"/>
+<circle cx="109" cy="92" r="5.1" fill="#292821"/><circle cx="107.6" cy="90.6" r="1.4" fill="#fff4d9"/>
+</svg>

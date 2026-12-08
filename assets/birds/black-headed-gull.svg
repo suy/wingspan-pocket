@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Black-headed Gull banking over an estuary, with a chocolate hood and white wing edges</title>
+<defs>
+  <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#d4e5e9"/><stop offset=".7" stop-color="#f6ecd2"/><stop offset="1" stop-color="#a9c5c6"/></linearGradient>
+  <linearGradient id="wing" x2=".7" y2="1"><stop stop-color="#a6b6bf"/><stop offset="1" stop-color="#dde3de"/></linearGradient>
+  <linearGradient id="white" x2=".3" y2="1"><stop stop-color="#fffdf1"/><stop offset="1" stop-color="#d1dbd9"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<circle cx="72" cy="59" r="24" fill="#fff7de" opacity=".8"/>
+<path fill="#a2b9b2" opacity=".62" d="M0 162q49-17 101-3 31 8 81-2 53-11 110-2 36 4 68-3v26H0z"/>
+<path fill="#8eb2b4" d="M0 183q75 6 155-1 116-6 205 0v58H0z"/>
+<path d="M0 213q78-8 175 0t185-6v15q-111 7-187 2T0 228z" fill="#a0c2c0"/>
+<g stroke="#e1e9de" stroke-width="2" stroke-linecap="round" fill="none"><path d="M16 193q33-3 80 0m118-2q52-5 106-2m-218 13q39-1 73 0m82 31q42-3 83 0M15 231q31-3 62-2"/></g>
+<!-- Far wing reaching back across the pale sky. -->
+<path fill="url(#wing)" stroke="#7c9aa8" stroke-width="1.3" d="M167 121q19-39 49-64 33-27 90-36-14 16-38 28l21-5q-26 20-59 32l14 1q-34 25-64 53z"/>
+<path fill="#343f4d" d="M221 58q34-29 85-37-15 17-39 28l22-5q-12 8-24 13-16-5-44 1z"/>
+<path fill="#f5f4e8" d="M212 62q35-25 87-38l-12 9q-39 11-71 33z"/>
+<path fill="url(#white)" stroke="#8a9da4" stroke-width="1.4" d="M120 111q24 1 43-7 23-10 48-1 24 8 50 16l-20 1 12 7q-25 3-46-1-22 16-48 21-40 8-63-11-8-7-8-15z"/>
+<!-- Near wing in a shallow downstroke, with its white leading wedge. -->
+<path fill="url(#wing)" stroke="#859ba6" stroke-width="1.4" d="M161 112q17-4 33 11 23 22 75 37l52 9-30 4 30 5-33 5 17 7q-79 2-127-28-32-20-17-50z"/>
+<path fill="#384454" d="M266 160l55 9-30 4 30 5-33 5 17 7q-30 0-51-5 18-3 17-10l11-2-15-3z"/>
+<path fill="#f9f8eb" d="M170 112q12 4 24 16 26 24 86 37l24 4-23 2q-55-8-85-29-18-11-31-13z"/>
+<path fill="none" stroke="#839aa7" stroke-width="1.7" stroke-linecap="round" d="M193 142q28 25 77 35m-75-26q17 19 53 29m-36-22q18 9 40 14"/>
+<path fill="#524048" stroke="#3f353d" stroke-width="1.3" d="M95 105q16-10 35 0 9 5 11 11l-9 5-6 13-11 6q-21 1-30-10-10-12 10-25z"/>
+<path fill="#a74447" stroke="#82363c" stroke-width="1.1" d="M91 115q-18-1-36 9 19 1 35-1z"/>
+<path fill="none" stroke="#f9f1dc" stroke-width="1.8" stroke-linecap="round" d="M95 113q4-5 9-2m-8 9q5 3 9-1"/>
+<circle cx="100" cy="115.5" r="3.2" fill="#271f26"/><circle cx="99" cy="114.7" r=".85" fill="#fcf3dc"/>
+<path fill="none" stroke="#a44e4f" stroke-width="2.5" stroke-linecap="round" d="M213 123l10 3 9-1m-15 2 10 3 8-3"/>
+</svg>

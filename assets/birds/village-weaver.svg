@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Male Village Weaver facing left beside a hanging grass nest</title>
+<rect width="360" height="240" fill="#f2e7ca"/>
+<path fill="#e6dfb6" d="M0 192q51-42 105-18 50 21 112-13 65-32 143-2v81H0Z"/>
+<path fill="none" stroke="#c6bd8b" stroke-width="2" d="M28 240l6-48m-1 35-18-22m48 35 15-37m252 37-6-44m3 32 19-21"/>
+<path fill="#89714c" d="M40 23q139 10 320-17v10Q179 43 40 27Z"/>
+<path fill="#a5a578" d="M246 23q-20-26-44-13 16 17 44 13m-53 6q-21 25-46 17 12-19 46-17m137-13q-19 23-45 19 13-18 45-19"/>
+<path fill="#b99a56" d="M279 22q6-5 12-1l4 40q28 10 34 39 5 38-23 51-16 7-36-3l-9 13-14-6 3-27q-12-20-2-41 8-18 27-26Z"/>
+<path fill="none" stroke="#dfc485" stroke-width="2.5" stroke-linecap="round" d="M283 26l-3 36m7-36 3 36m-36 24q43-19 66 8m-71 2q50-19 76 9m-77 1q43-18 78 8m-76 2q45-13 73 9m-69 1q34-9 63 8m-56 2q26-7 47 6m-43-67q-17 24-5 50m16-57q-15 25-8 54m18-56q12 18 2 72m8-66q13 28 3 64m8-58q14 26 2 49"/>
+<ellipse cx="257" cy="148" rx="8" ry="10" fill="#58452d"/>
+<path fill="#927451" d="M9 199q126-1 236-28l1 7Q114 213 9 207Z"/>
+<path fill="none" stroke="#73574d" stroke-width="3" stroke-linecap="round" d="M131 148l5 31-10 12m10-12 12 7m9-35 8 25-8 9m8-9 14 5"/>
+<path fill="#5b5740" d="M177 129q17 3 34 20l39 42-11 5-45-27-23-23Z"/>
+<path fill="#e9b534" d="M74 91q-6-34 25-46 26-9 46 12 10 12 22 17 42 13 51 58l-15 37q-27-10-49-9-34 2-55-18Q80 125 74 91Z"/>
+<path fill="#f6ca40" d="M91 102q19 15 34 4 17 19 58 22 15 13 20 41-24-11-46-9-47 4-66-35Z"/>
+<path fill="#85804a" d="M134 77q28-12 58 15 18 15 28 47l-21 19q-17-20-43-29-31-10-31-32 0-13 9-20Z"/>
+<path fill="none" stroke="#494837" stroke-width="5" stroke-linecap="round" d="M144 84q34 4 54 28m-62-17q35 4 69 34m-67-22q34 9 61 34"/>
+<path fill="#292929" d="M74 69q11-10 28-8 7 11 13 20 11 18 4 33-5 11-16 17-22-12-28-39L46 83Z"/>
+<path stroke="#6e6153" stroke-width="1.3" d="M49 83l26-4"/>
+<circle cx="88" cy="76" r="4.3" fill="#ca503c"/><circle cx="87" cy="76" r="2" fill="#281d1b"/><circle cx="86.5" cy="74.5" r=".8" fill="#ffdfad"/>
+</svg>

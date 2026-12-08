@@ -1,7 +1,6 @@
-/* Wingspan Pocket (fan-made digital edition) — card data
- * The bird roster uses real species and approximate real-world wingspans.
- * Costs, points, egg limits, powers, flavor text and all artwork are original
- * to this project; they are not copied from the published game cards.
+/* Wingspan Pocket — shared card model, portrait recipes, goals and Automa.
+ * The playable birds come from workbook-deck.js. The historical fan rows
+ * below are retained for portrait recipes and the workbook crosswalk.
  *
  * Food letters: I invertebrate, S seed, F fish, R fruit, M rodent, W any food, E egg
  *
@@ -99,7 +98,10 @@ function parseSteps(s) { return s.split('+').map(parseStep); }
 function parseStep(s) {
   const p = s.split(':');
   switch (p[0]) {
-    case 'draw': return { t: 'draw', what: p[1], food: p[2] || null };
+    case 'draw': return { t: 'draw', what: p[1], food: p[2] || null, filter: p[3] };
+    case 'lay': return { t: 'lay', where: p[1] };
+    case 'alldraw': return { t: 'alldraw', what: p[1] || 'food' };
+    case 'copy': return { t: 'copy', from: p[1] };
     case 'tuck': return { t: 'tuck', what: p[1], food: p[2] || null };
     case 'hunt': return { t: 'hunt', max: +p[1] };
     case 'dcard': return { t: 'dcard', what: p[1], food: p[2] || null };
@@ -114,10 +116,12 @@ function parsePower(s) {
   }
   if (s.includes('>')) {
     const [c, g] = s.split('>');
-    return { green: false, cost: parseSteps(c), gain: parseSteps(g) };
+    const costs = c.split('|');
+    return { green: false, cost: parseSteps(costs[0]), costChoices: costs.length > 1 ? costs.map(parseSteps) : null, gain: parseSteps(g) };
   }
+  if (s.includes('|')) return { green: false, cost: [], gain: s.split('|').map(parseStep), chooseOne: true };
   if (s.includes('&')) return { green: false, cost: [], gain: s.split('&').map(parseStep), either: true };
-  return { green: false, cost: [], gain: parseSteps(s) };
+  return { green: false, cost: [], gain: parseSteps(s), independent: s.includes('+') };
 }
 function parseArt(s) {
   const [a, c, m] = s.split('|').map(x => x.trim());
@@ -128,7 +132,7 @@ function parseArt(s) {
   return { type, beak, tail, body, wing, head, belly, bill, legs, marks };
 }
 
-const BIRDS = BIRD_ROWS.map((r, i) => {
+const FAN_BIRDS = BIRD_ROWS.map((r, i) => {
   const cost = r[3].split(/\s+/).filter(Boolean);
   return {
     id: i,
@@ -141,14 +145,20 @@ const BIRDS = BIRD_ROWS.map((r, i) => {
   };
 });
 
-/* Each physical card: bird on one side, food on the other. */
-const CARDS = BIRDS.map((b, i) => {
-  const f1 = FOOD_TYPES[(i * 3 + 1) % 5];
-  const food = (i % 6 === 5) ? [f1, FOOD_TYPES[(i * 3 + 3) % 5]] : [f1];
-  return { id: i, bird: b, food };
-});
+/* Both interfaces load the same workbook roster. */
+const fanBySpecies = new Map(FAN_BIRDS.map(b => [b.sci, b]));
+const BIRDS = WORKBOOK_ROWS.map((r, id) => ({
+  id, speciesId: r.sci, name: r.name, sci: r.sci, wingspan: r.wingspan,
+  food: r.food, eggCost: r.eggCost, points: r.points, eggLimit: r.eggLimit,
+  beak: r.beak, fact: r.fact,
+  art: fanBySpecies.get(r.sci)?.art || parseArt('perch short medium | #656762 #474d49 #555a53 #ddd8c8 #635642 #635642'),
+  power: parsePower(r.powerCode),
+}));
 
-function canTuck(b) { const p = b.power; return !!(p && !p.green && [...p.cost, ...p.gain].some(s => s.t === 'tuck' || s.t === 'hunt')); }
+/* Each physical card: bird on one side, food on the other. */
+const CARDS = BIRDS.map((b, i) => ({ id: WORKBOOK_ROWS[i].row, bird: b, food: WORKBOOK_ROWS[i].reverse }));
+
+function canTuck(b) { const p = b.power; return !!(p && !p.green && [...(p.costChoices || [p.cost]).flat(), ...p.gain].some(s => s.t === 'tuck' || s.t === 'hunt')); }
 function hasFood(b, f) { return b.food.includes(f); }
 
 /* Goal cards: double-sided. test(slot, flock, index, isAutoma) -> bool */

@@ -4,7 +4,6 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -22,6 +21,8 @@ jobs:
         run: |
           for file in js/*.js; do node --check "$file"; done
           node tools/test_cancel.cjs
+          node tools/test_workbook_deck.cjs
+          python3 tools/sync_portraits.py --check
       - name: Check bundle and stage public files
         run: |
           python3 tools/build_single.py
@@ -29,13 +30,13 @@ jobs:
           mkdir _site
           cp -r index.html m.html portraits.html assets css js dist _site/
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref_name == github.event.repository.default_branch)
         with:
           path: _site
 
   deploy:
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref_name == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     permissions:
       pages: write

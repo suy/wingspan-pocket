@@ -1,0 +1,111 @@
+"""Regenerate the shared game deck from the extracted workbook."""
+import argparse
+import collections
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parent.parent
+FOODS = dict(invertebrate='I', seed='S', fish='F', fruit='R', rodent='M', any='W')
+STEPS = {
+    'draw_any_card': 'draw:any', 'draw_bird': 'draw:bird', 'lay_egg': 'lay',
+    'tuck_any_card': 'tuck:any', 'tuck_bird': 'tuck:bird',
+    'discard_bird': 'dcard:bird', 'discard_egg': 'degg',
+    'hunt_75': 'hunt:75', 'hunt_100': 'hunt:100',
+}
+for food, code in FOODS.items():
+    label = food if food != 'any' else 'any_food'
+    STEPS[f'draw_{label}'] = STEPS[f'gain_{label}'] = f'draw:food:{code}'
+    STEPS[f'tuck_{label}'] = f'tuck:food:{code}'
+    STEPS[f'discard_{label}'] = f'dcard:food:{code}'
+
+
+def power_code(raw):
+    """Only translate powers whose structure this engine can represent."""
+    for pattern, kind in [(r'ignore 1 \[(\w+)\] in bird costs', 'ignore'),
+                          (r'use \[(\w+)\] as \[any\] when playing birds', 'wild')]:
+        match = re.fullmatch(pattern, raw)
+        if match and match[1] in FOODS:
+            return f'g:{kind}:{FOODS[match[1]]}'
+    match = re.fullmatch(r'\[(\w+)\] in powers are \[any\]', raw)
+    if match and match[1] in FOODS:
+        return f'g:powany:{FOODS[match[1]]}'
+    filtered = {
+        '[all_players]: [draw_any_food] from 1 deck': 'alldraw:food',
+        '[all_players]: [draw_bird] draw blind from 1 food deck': 'alldraw:bird',
+        '[lay_egg] and [all_players]: [lay_egg]': 'lay+alllay',
+        'copy a brown power on 1 of your birds': 'copy:own',
+        'copy any brown bird power of the player to your right': 'copy:right',
+        'copy rightmost brown bird power of the player to your left': 'copy:leftmostRecent',
+        'copy a green power in any flock (1 per turn)': 'g:copy',
+        '[draw_bird] largest [wingspan]': 'draw:bird::largest',
+        '[draw_bird] smallest [wingspan]': 'draw:bird::smallest',
+        '[draw_bird] with egg limit 2+': 'draw:bird::eggs2plus',
+        '[draw_bird] with egg limit of 1': 'draw:bird::eggs1',
+        '[lay_egg] on another bird': 'lay:other',
+        '[lay_egg] on this bird': 'lay:host',
+    }
+    if raw in filtered:
+        return filtered[raw]
+    match = re.fullmatch(r'\[draw_bird\] with \[(\w+)\] in (?:its )?cost', raw)
+    if match and match[1] in FOODS:
+        return f'draw:bird:{FOODS[match[1]]}'
+    cost, arrow, gains = raw.partition(' [arrow] ')
+    if not arrow and ' or ' in raw:
+        codes = [power_code(part) for part in raw.split(' or ')]
+        if all(code and not any(c in code for c in '+>|') for code in codes):
+            return '|'.join(codes)
+        return None
+    if not arrow:
+        gains, cost = cost, ''
+    tokens = re.findall(r'\[(\w+)\]', gains)
+    if ' '.join(f'[{token}]' for token in tokens) != gains or not tokens:
+        return None
+    if not all(token in STEPS and not token.startswith('discard_') for token in tokens):
+        return None
+    code = '+'.join(STEPS[token] for token in tokens)
+    if not arrow:
+        return code
+    costs = [re.fullmatch(r'\[((?:discard|tuck)_\w+)\]', part) for part in cost.split(' or ')]
+    if all(match and match[1] in STEPS for match in costs):
+        return '|'.join(STEPS[match[1]] for match in costs) + '>' + code
+    return None
+
+
+def normalize(birds):
+    rows = []
+    for b in birds:
+        rows.append(dict(row=b['row'], name=b['name'], sci=b['scientific'],
+                         wingspan=b['wingspan_cm'], points=b['points'], eggLimit=b['egg_limit'],
+                         eggCost=b['cost']['egg'], beak=b['beak'], fact=b['flavor'],
+                         food=[code for food, code in FOODS.items() for _ in range(b['cost'][food])],
+                         reverse=[code for food, code in FOODS.items() if b['reverse'].get(food)],
+                         green=b['color'] == 'green', powerRaw=b['power_raw'],
+                         powerCode=power_code(b['power_raw'])))
+    if len(rows) != 106 or len({r['sci'] for r in rows}) != 106 or len({r['row'] for r in rows}) != 106:
+        raise ValueError('Expected 106 unique species and physical cards')
+    if any(len(r['reverse']) not in (1, 2) or 'W' in r['reverse'] for r in rows):
+        raise ValueError('Invalid reverse food side')
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--reference', type=Path, default=ROOT / '.local/workbook/reference.json')
+    args = parser.parse_args()
+    rows = normalize(json.loads(args.reference.read_text(encoding='utf-8'))['birds'])
+    pending = collections.Counter(r['powerRaw'] for r in rows if not r['powerCode'])
+    if pending:
+        parser.error('Unmapped workbook powers: ' + '; '.join(sorted(pending)))
+    payload = ',\n'.join('  ' + json.dumps(row).replace('<', r'\u003c') for row in rows)
+    out = ROOT / 'js/workbook-deck.js'
+    out.write_text('// Generated by tools/import_workbook_deck.py.\n'
+                   f'const WORKBOOK_ROWS = [\n{payload}\n];\n', encoding='utf-8')
+    print(f'Wrote {out.relative_to(ROOT)}')
+    print(f'{106 - sum(pending.values())}/106 cards mapped; pending powers:')
+    for raw, count in sorted(pending.items()):
+        print(f'  {count:2d}  {raw}')
+
+
+if __name__ == '__main__':
+    main()

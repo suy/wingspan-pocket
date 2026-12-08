@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Greater Flamingo wading left through a pastel salt lagoon</title>
+<defs><linearGradient id="salt" x2="0" y2="1"><stop stop-color="#f5ebd7"/><stop offset="1" stop-color="#c6d4c8"/></linearGradient><linearGradient id="plume" x2="0" y2="1"><stop stop-color="#fff5e7"/><stop offset="1" stop-color="#efbac0"/></linearGradient></defs>
+<path fill="url(#salt)" d="M0 0h360v240H0z"/>
+<path fill="#d5b9ab" d="M0 108q49-9 90-4t93 0q83-12 177 1v25H0Z"/>
+<path fill="#adc7c1" d="M0 125q88-5 156 1t204-2v116H0z"/>
+<path fill="#e0dfd1" d="M0 137q117 5 241-2l119 3-66 5-105-2-130 4L0 142Zm0 66 95-5-42 9H0Zm302-16 58-5v7Z"/>
+<g fill="none" stroke="#d7e2d6" stroke-linecap="round"><path d="M30 166h67m169 2h64m-49 36h48M14 224h98m109 5h73"/><path d="M124 221q50-9 105-1m-83 6q35-5 76 0"/></g>
+<path fill="none" stroke="#c57d88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="m218 142 6 36-33 42-16 1"/>
+<path fill="none" stroke="#dc939e" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" d="m197 144-8 39-30 39-16 1"/>
+<path fill="#bd7481" d="M185 181q5-4 8 2-1 5-6 4z"/>
+<path fill="none" stroke="#c88d98" stroke-width="19" stroke-linecap="round" d="M167 130c-46 6-69-12-47-37 14-16 41-28 37-45-3-15-26-16-40-9"/>
+<path fill="none" stroke="#f5d6d3" stroke-width="15" stroke-linecap="round" d="M166 128c-46 6-67-11-46-35 14-16 41-28 37-45-3-15-26-16-40-9"/>
+<path fill="url(#plume)" d="M147 121c17-17 42-18 68-14 29 5 53 24 83 28l-18 5 8 4-28 2c-15 9-40 15-61 13-27-2-55-15-52-38Z"/>
+<path fill="#e6a3ac" d="M183 125q22-16 53-4 20 9 44 14-43 14-76 6-14-4-21-16Z"/>
+<path fill="#fbe9dd" d="M175 122q32-20 62-2 16 9 30 11-43 7-68 1Z"/>
+<path fill="#f8e2d9" d="M101 37q10-15 27-9 14 7 6 20-9 11-26 5z"/>
+<path fill="#da939e" d="M107 38q-17 1-24 13l-6 17 11 7q9-18 25-23z"/>
+<path fill="#302b30" d="M83 51q4 6 14 8l-9 16-11-7z"/>
+<circle cx="115" cy="38" r="3" fill="#d7ab60"/><circle cx="115" cy="38" r="1.5" fill="#29262a"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Bearded Reedling gripping two reeds, with a powder-grey head and black moustache</title>
+<defs>
+  <linearGradient id="sky" x2=".4" y2="1"><stop stop-color="#e4eee6"/><stop offset="1" stop-color="#e8d8ae"/></linearGradient>
+  <linearGradient id="body" x2=".25" y2="1"><stop stop-color="#cf8d51"/><stop offset=".8" stop-color="#f1cb9f"/><stop offset="1" stop-color="#f7dec5"/></linearGradient>
+  <linearGradient id="head" x2=".35" y2="1"><stop stop-color="#e0e9e9"/><stop offset="1" stop-color="#8dabb6"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#a4bbc0" d="M0 180q58-18 113-7t123 3q60-11 124 1v63H0z" opacity=".55"/>
+<path fill="none" stroke="#e9ece0" stroke-width="2" opacity=".9" d="M8 188q39-4 76 1m159 10q41-3 100 0m-130 22q52-3 100 0m-290-5q39-3 69 1"/>
+<g fill="none" stroke="#b6a270" stroke-width="2" opacity=".55"><path d="M26 243Q32 163 18 105m32 139q4-84 30-140M316 241q-11-67-31-100m43 100q11-88 8-167m-21 169q-19-43-48-57M11 241q-3-54-16-80"/></g>
+<path fill="none" stroke="#ad915b" stroke-width="4" stroke-linecap="round" d="M124 245q8-56 34-109 13-27 21-53m56 163q-18-56-14-101 4-44 48-107"/>
+<path fill="#a4824d" d="M253 61q0-13 9-26 8-10 14-12 0 15-8 26-6 10-15 12zm-60 25q-3-14 3-27 4-9 10-12 3 14-2 23-5 10-11 16z"/>
+<path fill="none" stroke="#b8a36e" stroke-width="2.7" d="M143 190q-17-35-43-45m124 47q25-31 45-36"/>
+<path fill="#906044" stroke="#805640" stroke-width="1.2" d="M151 125q-32 19-101 78 36-9 62-30l-43 43q22-4 58-30l45-40z"/>
+<path fill="none" stroke="#d7a670" stroke-width="2" d="M154 132q-37 22-92 65m95-55q-38 28-77 67"/>
+<path fill="none" stroke="#5d4b44" stroke-width="3" stroke-linecap="round" d="M168 151l-9 9-13-1m13 1-3 6m39-15 10 14 15 1m-15-1 12 6"/>
+<path fill="url(#body)" stroke="#956b54" stroke-width="1.4" d="M122 143q14-34 47-51 26-14 48 0 27 16 17 42-9 26-35 33-38 11-77-24z"/>
+<path fill="url(#head)" d="M173 95q-5-17 3-34 11-25 43-25 21 3 31 16 9 13 3 27-4 13-19 29-8 9-17 12-6-10-17-17-14-10-27-8z"/>
+<path fill="#f3e7d5" d="M250 80q-3 15-15 29-10 13-21 14l-11-13q11-4 19-13 10-10 28-17z"/>
+<path fill="#32353d" d="M239 66q8-1 10 5-6 7-9 16-6 17-17 26l-5-7q8-12 10-24 2-10 11-16z"/>
+<path fill="#e6a438" stroke="#936536" stroke-width="1.2" d="M246 64q14-4 28 5-14 9-28 5z"/>
+<circle cx="235" cy="61" r="5" fill="#df9d41"/><circle cx="235" cy="61" r="3" fill="#292b2e"/><circle cx="236" cy="60" r=".9" fill="#fffadc"/>
+<path fill="#a76642" d="M191 104q-13-14-31-3-16 9-35 39 15 1 32-6l-9 9q28-3 41-18 9-11 2-21z"/>
+<path fill="#352e31" d="M175 110q-21 4-45 26l14-4 12-8-10 12q22-7 29-26z"/>
+<path fill="none" stroke="#f2d5a8" stroke-width="2.5" stroke-linecap="round" d="M145 125q14-11 25-13m-13 15q10-7 17-9m-18-10q10-5 17-4"/>
+<path fill="none" stroke="#fcdec2" stroke-width="2" stroke-linecap="round" d="M206 139q5-1 10-7m-17 17q8-1 14-7"/>
+</svg>

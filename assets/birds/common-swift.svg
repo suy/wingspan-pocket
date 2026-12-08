@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Common Swift (Apus apus) banking left over rooftops in the late sky</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9fa5b5"/><stop offset=".62" stop-color="#dac2b2"/><stop offset="1" stop-color="#f3d9ae"/></linearGradient>
+<linearGradient id="soot" x1=".2" y1="0" x2=".77" y2="1"><stop stop-color="#51494b"/><stop offset=".56" stop-color="#393439"/><stop offset="1" stop-color="#27262c"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<circle cx="301" cy="156" r="33" fill="#f2d5a5" opacity=".77"/>
+<path fill="#ead1bd" opacity=".62" d="M0 75q20 3 39-2 23-8 71-2-26 5-48 12Q30 91 0 86Zm221 36q35-9 61-6 39 5 78-3v7q-25 7-63 4-36-3-76-2ZM0 166q53 2 85-4 36-4 84 1-52 2-81 9-46 5-88 1Z"/>
+<path fill="#a08e90" d="M0 217 31 204l18 1 32-13 30 14 19-1 35 15 33-5 41 5 37-19 20 3 28-18 36 17v37H0Z"/>
+<path fill="#7f737a" d="M0 230l24-8 29 3 20-7h9v-15h8v14h10l27 10 54-3 17 4 25-8 21 4 21-7 29-20 18 11v-17h9v21l39 13v15H0Z"/>
+<path fill="url(#soot)" d="M44 120q12-7 23-8 7-13 24-15 17-2 29 9 23-14 40-30 27-26 52-40 48-27 118-24-54 15-82 40-25 23-40 57l-14 23q18 5 39 3l29-5-23 16 24 11-34-4q-35 2-61-5-17 20-46 40-42 28-103 29 34-13 56-35 19-19 25-43-15 0-27-9-13-2-29-10Z"/>
+<path fill="#625459" opacity=".65" d="M121 109q23-11 45-31 34-36 81-49-33 20-53 44l-35 44q-17 10-38-8Z"/>
+<path fill="#4c4247" d="M101 139q20-6 40 1-15 12-29 26-31 35-77 47 24-15 42-32 19-20 24-42Z"/>
+<g fill="none" stroke="#9b817b" opacity=".43" stroke-width="1.5" stroke-linecap="round"><path d="M184 110q31-56 81-79m-64 70q28-49 61-61M132 153q-22 26-47 41m64-44q-24 29-49 42m73-54q21 8 52 7"/></g>
+<path fill="#ae9b8a" d="M63 122q15-2 24 1 10 4 20 10-18 4-32-3Z"/>
+<path fill="#25252a" d="m44 120 25-5-6 7Z"/>
+<path fill="#211f23" d="M76 110q3-5 10-4 4 2 1 6-7 3-11-2Z"/><circle cx="82" cy="108" r="1" fill="#e2c6aa"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Adult male Eurasian kestrel hovering over a meadow, facing right</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f5e9d1"/><stop offset="1" stop-color="#d4d7ae"/></linearGradient><linearGradient id="wing" x2=".8" y2="1"><stop stop-color="#ce8d50"/><stop offset="1" stop-color="#995535"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#b9c196" d="M0 203q66-29 129-9t129-2q54-20 102 2v46H0z"/><path fill="#aab486" d="M0 221q74 12 142-5t218 0v24H0z"/>
+<g fill="none" stroke="#8e9b71" stroke-width="2"><path d="M24 240q3-17-4-25m28 25-8-17m264 17q2-20 10-28m13 28-2-12m17 12 8-20M72 240l2-11"/></g>
+<!-- Lifted far wing, with separated primary tips -->
+<path fill="#854b36" d="M169 119q22-30 47-49 23-19 64-48 18-13 22-10 5 5-23 32 27-21 30-17 4 5-24 30 25-15 26-9 0 6-29 25 21-10 21-5 0 8-34 24-31 16-61 36z"/>
+<path fill="#b77546" d="M180 110q43-43 97-76-11 24-38 49-18 17-44 33z"/>
+<path fill="#633e33" d="m246 76 9-10-2 9-7 5zm-17 14 10-9-3 10-8 4zm29-32 8-9-2 8-7 5z"/>
+<!-- Splayed tail -->
+<path fill="#a4a8aa" d="M159 128q-49 10-102 44 14 28 45 45 43-34 78-74z"/>
+<path fill="#343738" d="M59 177q1 7 11 17 12 14 27 20 9-5 17-13-27-12-43-32z"/>
+<path fill="none" stroke="#777e80" stroke-width="1.5" d="m84 176 74-43m-63 54 68-50m-55 59 59-55"/>
+<!-- Body and near wing -->
+<path fill="#d5a370" d="M126 145q27-29 60-33 23-5 48-3l24 17q-9 19-33 29-34 14-80 5z"/>
+<path fill="url(#wing)" d="M194 119q-28-28-53-43Q84 47 35 45q-15 0-5 8l33 12q-40-10-36-2 2 5 39 17-36-5-29 2 4 6 39 13-27-2-21 4 7 6 41 13-22-1-15 5 8 6 38 11 22 17 49 19 18-4 26-28z"/>
+<path fill="#d29157" d="M51 53q69 13 114 47l15 19q-34-16-56-20Q81 84 51 53z"/>
+<path fill="#573b32" d="M80 68q10 1 11 8-8 0-11-8m19 9q13 2 13 9-10 0-13-9m22 11q12 2 13 10-9-1-13-10m23 13q11 2 12 10-8 0-12-10m-49-8q10 1 12 7-7 2-12-7m21 10q11 1 13 8-9 1-13-8m23 12q11 0 12 8-9 0-12-8m20 9q11 1 12 8-8 2-12-8m33 23 5-8 1 5-3 6zm17-5 5-9 2 4-4 7z"/>
+<path fill="#959fa6" d="M210 114q0-18 17-26 19-8 39 3 10 5 11 17l-15 12q-6 14-21 19-18-1-31-25z"/>
+<path fill="#d4c4a8" d="M241 117q8 1 23-4-5 16-20 20l-8-4z"/>
+<path fill="#525858" d="m251 107 7 3q-5 12-13 15z"/>
+<path fill="#e3b944" d="M269 101q10 0 13 7l-6 7-10-3z"/><path fill="#424440" d="M278 105q13 2 11 10l-6 5 1-7-8-1z"/>
+<circle cx="259" cy="101" r="5" fill="#dbb85c"/><circle cx="259" cy="101" r="3.6" fill="#272628"/><circle cx="260" cy="100" r="1" fill="#faf1d5"/>
+<path fill="none" stroke="#b38c3d" stroke-width="3" stroke-linecap="round" d="m192 154-7 9-9 1m11-3-7 8m25-17-5 9-8 4"/>
+</svg>

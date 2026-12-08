@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Cockatiel with a swept yellow crest and orange cheek on an inland gum branch</title>
+<defs>
+  <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#f3efd8"/><stop offset="1" stop-color="#dcc59d"/></linearGradient>
+  <linearGradient id="body" x2=".4" y2="1"><stop stop-color="#a19f96"/><stop offset=".55" stop-color="#82868a"/><stop offset="1" stop-color="#5e6671"/></linearGradient>
+  <linearGradient id="yellow" x2=".45" y2="1"><stop stop-color="#fff1a7"/><stop offset="1" stop-color="#ebc14f"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<circle cx="76" cy="61" r="37" fill="#fff1ca" opacity=".8"/>
+<path fill="#c5ac86" opacity=".52" d="M0 143q67-32 119-18 25 7 73 4 54-3 103 10 34 9 65 4v97H0z"/>
+<path fill="#b5b28a" opacity=".42" d="M0 172q76-15 152-1 75 13 208-4v73H0z"/>
+<path fill="none" stroke="#a7977e" stroke-width="3.5" opacity=".71" d="M360 15q-67 22-84 75m53-62q-25-3-60-17m47 23q-6 39 15 71"/>
+<g fill="#78937c" opacity=".64"><path d="M277 89q-13-27-1-45 8 24 1 45zm-7-78q-17 8-46-5 24-5 46 5zm61 94q-17-12-19-41 15 10 19 41zm-25-53q-13-11-33-10 10 14 33 10zm26 9q20-18 28-17v13q-13 9-28 4z"/></g>
+<path fill="#685747" d="M-10 223q95-31 185-40 97-11 195-66v15q-107 60-193 64Q74 211-10 238z"/>
+<path fill="none" stroke="#a4886f" stroke-width="2.3" d="M0 224q84-25 178-36 95-9 176-60"/>
+<path fill="#535a67" stroke="#50515a" stroke-width="1.3" d="M159 142q-28 10-103 69l-18 13 23-5 70-41-42 38q28-12 65-42l27-22z"/>
+<path fill="none" stroke="#9b9a91" stroke-width="1.8" d="M161 151Q109 177 55 218m112-60q-24 16-65 49"/>
+<path fill="none" stroke="#7c6660" stroke-width="3.4" stroke-linecap="round" d="M176 154l2 20-12 14m12-14 12 6m14-25 4 15-10 15m10-15 12 6"/>
+<path fill="url(#body)" stroke="#696971" stroke-width="1.4" d="M124 151q22-32 32-48 18-21 39-29 12-24 40-17 29 6 29 29-1 15-17 33-5 28-28 42-25 15-60 8-16-3-35-18z"/>
+<path fill="url(#yellow)" d="M187 85q9-22 28-28-3-18-24-36 19 4 30 18-5-17-18-28 25 11 31 34 2-17-3-24 14 11 14 35 17 10 17 25 1 18-17 32-20 1-27-8-10-12-29-12z"/>
+<path fill="none" stroke="#faf1bb" stroke-width="1.6" stroke-linecap="round" d="M214 35q13 13 19 28m-8-29q5 11 6 21m14 21q7 1 11 6"/>
+<path fill="#aa9280" stroke="#756b66" stroke-width="1.2" d="M254 81q13-8 22 0 5 9-6 16l-2-8-11 3z"/>
+<circle cx="239" cy="94" r="11" fill="#e68646"/><circle cx="240" cy="94" r="7.6" fill="#ec9a53"/>
+<circle cx="245" cy="73" r="4.8" fill="#43393d"/><circle cx="246" cy="72" r="1.35" fill="#fff5d5"/>
+<path fill="#6b6f79" d="M203 101q-15-13-37 0-22 17-44 51 24-4 42-11l-14 12q38-4 53-25 12-16 0-27z"/>
+<path fill="#f2eee0" d="M196 103q-13-6-27 4-15 10-33 33l20-12-6 10q29-16 46-35z"/>
+<path fill="none" stroke="#9a9da0" stroke-width="1.9" stroke-linecap="round" d="M185 123q10-6 15-13m-13 21q8-6 12-12m-27 21q9-4 15-10m23 11q9-5 13-13"/>
+</svg>

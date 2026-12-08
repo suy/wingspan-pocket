@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Male Mandarin Duck swimming right through calm autumn water</title>
+<rect width="360" height="240" fill="#eee0c4"/>
+<path d="M0 108Q29 88 60 101T119 104Q155 85 196 102T278 102Q318 87 360 99V240H0Z" fill="#cbb38a"/>
+<path d="M0 123Q67 114 136 123T267 121Q322 115 360 120V240H0Z" fill="#b3b8a2"/>
+<path d="M0 157Q65 147 130 158T267 156Q305 150 360 153V240H0Z" fill="#a2b3a5"/>
+<path d="M34 195Q101 181 174 189T323 186M66 211Q112 206 151 210M213 205Q248 208 282 200M17 141L54 140M293 139L341 138" fill="none" stroke="#d7d2b4" stroke-width="3" stroke-linecap="round"/>
+<path d="M76 175Q145 157 249 170Q283 171 303 181Q256 194 182 192Q117 192 76 175Z" fill="#819788"/>
+<path d="M55 139Q103 152 140 128Q178 114 213 121Q241 122 267 142Q285 174 235 182Q168 198 108 177Q73 165 55 139Z" fill="#68534d"/>
+<path d="M122 156Q166 139 215 147L238 176Q179 194 116 174Z" fill="#d5b68f"/>
+<path d="M100 149Q120 129 116 89Q146 94 160 127Q173 118 164 83Q205 102 206 148Q180 152 155 139Q129 159 100 149Z" fill="#cc783d"/>
+<path d="M120 101Q133 130 118 145M169 93Q192 118 191 143" fill="none" stroke="#eb9e54" stroke-width="4" stroke-linecap="round"/>
+<path d="M219 119Q249 103 263 125Q286 148 267 169Q255 182 224 183Q236 160 219 119Z" fill="#72506c"/>
+<path d="M214 135Q232 151 221 177L211 181Q218 156 203 142ZM231 131Q249 150 237 176L228 179Q237 156 222 138Z" fill="#fff0db"/>
+<path d="M210 114Q198 95 212 78Q235 52 262 73Q273 82 271 104Q268 125 251 136L220 141L227 130L207 134L216 122L202 124Z" fill="#a34f32"/>
+<path d="M267 84Q255 55 224 65Q206 71 185 72Q208 87 232 78Q248 75 267 84Z" fill="#315e5c"/>
+<path d="M269 88Q253 71 234 80Q218 89 203 89Q220 104 239 91Q253 86 269 95Z" fill="#fff1dc"/>
+<path d="M270 89Q282 90 300 101Q292 107 271 103L266 98Z" fill="#bd453b"/>
+<path d="M222 104Q235 101 246 95M216 117Q234 114 246 103M223 126Q241 120 249 110" fill="none" stroke="#cd7848" stroke-width="3" stroke-linecap="round"/>
+<circle cx="258" cy="87" r="4.3" fill="#28272b"/><circle cx="259" cy="86" r="1.2" fill="#fff0d9"/>
+</svg>

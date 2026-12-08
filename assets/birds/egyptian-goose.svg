@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Egyptian Goose with a chestnut eye patch and rosy bill on still water</title>
+<defs>
+  <linearGradient id="river" x2=".25" y2="1"><stop stop-color="#e2e8d0"/><stop offset=".51" stop-color="#c0cead"/><stop offset="1" stop-color="#8fb4b0"/></linearGradient>
+  <linearGradient id="plumage" x2=".5" y2="1"><stop stop-color="#e4cda9"/><stop offset=".54" stop-color="#b9aa91"/><stop offset="1" stop-color="#827b72"/></linearGradient>
+  <linearGradient id="wing" x2=".65" y2="1"><stop stop-color="#ad9374"/><stop offset="1" stop-color="#756c65"/></linearGradient>
+</defs>
+<path fill="url(#river)" d="M0 0h360v240H0z"/>
+<circle cx="264" cy="42" r="39" fill="#faf1d4" opacity=".8"/>
+<path fill="#80977b" opacity=".47" d="M0 105q52-29 85-16t73 8q28-16 84 3t118-7v30H0z"/>
+<path fill="#a7c3b4" d="M0 124q61-7 129 1t99-4q63-11 132 3v116H0z" opacity=".72"/>
+<g fill="none" stroke-linecap="round" opacity=".77"><path d="M18 127q35 4 72 0m206 11q23-3 50-1M15 175q13-2 41 1m187 31q42-3 92 0M22 220q54-8 119-5m174-27 21 2" stroke="#e5e9d8" stroke-width="2.2"/><path d="M48 193q22-3 38-1m26 17q41-3 62-2m108 13q31-3 55 0" stroke="#80a4a0" stroke-width="2"/></g>
+<path fill="#6b6860" d="M244 125q34 4 65 21l-19 8 11 4q-31 16-58 2z"/>
+<path fill="url(#plumage)" stroke="#8f7764" stroke-width="1.5" d="M104 79q-3-21 17-28 25-11 47 7 11 10 10 30-2 15 9 23 14 8 33 9 39 1 77 30 9 6-1 15-21 18-68 20-60 2-94-13-30-13-36-35-5-17 1-32 4-10 5-26z"/>
+<path fill="#eee1bf" d="M107 74q8-17 29-19 19-1 27 11 9 11 1 28-5 21 10 36-14-6-27-10-25-2-36-23-8-10-4-23z"/>
+<path fill="#ad7f58" d="M111 104q12 11 31 16 22 5 35 17-21-9-40-7-17 2-28-9z" opacity=".82"/>
+<path fill="#985938" d="M111 71q9-9 24-9 12 0 20 9-5 16-17 21-17 5-30-9z"/>
+<path fill="#cd8c8a" stroke="#8b6163" stroke-width="1.5" d="M111 72q-17 0-35 10-7 4 2 9 13 3 35-8z"/>
+<path fill="#554852" d="M81 79q-8 4-8 7 1 4 8 5-3-5 0-12z"/>
+<path fill="none" stroke="#ae7376" stroke-width="1.3" d="M80 86q15-2 28-9"/>
+<circle cx="125" cy="74" r="4.8" fill="#dbad59"/><circle cx="125" cy="74" r="3" fill="#2c2828"/><circle cx="124" cy="73" r="1" fill="#fff1dc"/>
+<path fill="#975c40" d="M122 146q9-8 16-1l6 12q-10 6-17 0z"/>
+<path fill="url(#wing)" d="M182 129q24-14 56-3 25 7 50 23 1 10-14 15-27 10-56 4-20-4-34-18-11-8-2-21z"/>
+<path fill="#eee3ca" d="M184 136q19-15 44-7 16 4 26 10-24 0-44 10-21 5-26-13z"/>
+<path fill="#875349" d="M208 149q26-12 44-11l19 8q-21 7-41 10-14 1-22-7z"/>
+<path fill="none" stroke="#c2ac8f" stroke-width="2" stroke-linecap="round" d="M212 159q17 8 42 3m-28-3q20 3 35-3m-38 17q16 4 39-2"/>
+<path fill="none" stroke="#e3e7d2" stroke-width="2.4" stroke-linecap="round" d="M65 167q15 7 38 7m9 12q50 14 114 6 55-4 90-18m-124 24q43 0 70-6"/>
+<g fill="#789476"><path d="M0 240v-42q19 16 25 42zm23 0q1-27-6-49 17 20 16 49zm319 0q-10-31-28-43 20 5 39 43zm5 0q2-36 13-57v57z"/></g>
+</svg>

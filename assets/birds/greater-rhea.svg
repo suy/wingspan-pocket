@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Greater rhea striding right across golden pampas grass</title>
+<rect width="360" height="240" fill="#f5ebd6"/>
+<path fill="#ebe0c2" d="M0 130Q67 96 146 119T265 111Q323 93 360 104V240H0Z"/>
+<path fill="#dfcea7" d="M0 176Q75 155 150 175T360 164V240H0Z"/>
+<path fill="none" stroke="#b6a076" stroke-width="2" stroke-linecap="round" d="M19 219q4-23-8-44m8 44q4-26 16-36m-9 37 15-15m281 14q-1-26-16-44m16 44q1-29 12-51m-12 50 21-25m-284-13-7-17m11 16 6-14"/>
+<path fill="#c4ad7e" d="M10 180q-12-10-7-23 12 7 11 22m293-1q-11-8-12-22 12 5 15 20m20-5q0-12 11-20 1 11-8 22"/>
+<ellipse cx="182" cy="221" rx="115" ry="6" fill="#cdbb94"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#94836b" stroke-width="8" d="m155 150-10 34-28 26"/>
+<path stroke="#94836b" stroke-width="3.5" d="m119 209-12 7-11-1m21-5-3 10m3-10-15 1"/>
+<path stroke="#776b5b" stroke-width="9" d="m185 157 13 32 37 23"/>
+<path stroke="#776b5b" stroke-width="3.7" d="m234 212 17 2 7 5m-23-7 12 9m-12-9 18-2"/>
+</g>
+<path fill="#9c9990" d="M186 145q15-24 35-45 18-20 29-52 7-24 19-28 12-7 25 0l6 10-12 9-11 1q-8 39-21 62-14 25-32 48l-24 14Z"/>
+<path fill="#514e48" d="M241 70q6-23 12-36 8-20 25-18 12-1 17 7-13-5-24 8-10 11-19 42l-12 23Z"/>
+<path fill="#c2bbb0" d="M278 40q-7 36-22 62-11 17-22 29 22-38 30-73 4-16 14-18Z"/>
+<path fill="#7b6e5e" d="m294 24 20 7-19 4-7-3Z"/>
+<circle cx="286" cy="25" r="3" fill="#2e2a25"/><circle cx="287" cy="24" r=".8" fill="#fff0cb"/>
+<path fill="#65645e" d="M224 124q14 15-11 35l-23 14 2-7-19 10 3-8-22 7 4-7-24 4 5-6-23 1 8-7-27-1 10-7-22-5 12-5-24-9 17-4-16-11q30-31 86-27 53 4 64 33Z"/>
+<path fill="#88857c" d="M83 117q29-32 78-24 39 5 52 26-11 23-38 35l6-11-24 12 5-10-25 9 5-9-26 5 7-10-28-1 12-7Z"/>
+<path fill="none" stroke="#aaa397" stroke-width="3" stroke-linecap="round" d="M99 117q22-13 51-12m-38 21q24-14 57-13m-43 22q24-13 58-15m-34 19 41-13"/>
+</svg>

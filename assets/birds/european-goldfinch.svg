@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">European goldfinch facing right, perched on a thistle with its yellow wing bar in view</title>
+<defs><linearGradient id="air" x2="0" y2="1"><stop stop-color="#f3e7d3"/><stop offset="1" stop-color="#d5d9bb"/></linearGradient><linearGradient id="fawn" x2=".5" y2="1"><stop stop-color="#ac8057"/><stop offset="1" stop-color="#eee2ca"/></linearGradient></defs>
+<path fill="url(#air)" d="M0 0h360v240H0z"/>
+<g fill="none" stroke="#a8ae87" stroke-width="2" opacity=".55"><path d="M39 240q19-39-5-81m21 80q-2-26 22-46m222 47q2-52 27-85m-10 85q9-22 27-31M103 240q4-23-8-37"/></g>
+<!-- Thistle, cut leaves and spent bracts -->
+<path fill="none" stroke="#727b53" stroke-width="5" d="M226 240q-14-26-20-62"/>
+<path fill="#889163" d="M218 226q-26-3-49-25l15 3-4-9 13 9 2-5 8 11 5-2zm1-7q13-25 43-34l-7 11 12-1-18 10 5 4-16 2-7 8z"/>
+<path fill="#778355" d="M207 197q-16-5-22-20l-7-8 13 2 2-8 9 7 9-6 2 8 14-4-6 9q-3 15-14 20z"/>
+<path fill="#9c6989" d="m187 174-6-13 9 4-2-11 9 8 2-12 6 11 7-10 1 11 10-7-3 10 9-1-8 12q-19-6-34-2z"/>
+<path fill="none" stroke="#a4aa78" stroke-width="1.7" d="m190 176 13 15-4-16m15 1-7 16 13-16"/>
+<!-- Tail and body -->
+<path fill="#322f2d" d="M145 123q-33 10-74 36l4 10 15-3 1 7q37-10 79-32z"/>
+<path fill="#e9dfcd" d="m81 155 17-8 4 5-18 10zm13 11 18-11 3 4-16 11z"/>
+<path fill="url(#fawn)" d="M114 126q8-30 47-49l34-14q15-24 44-22 34 3 42 29 4 16-11 31-10 10-15 33-15 29-53 28-45-1-76-14-15-7-12-22z"/>
+<path fill="#f2ead8" d="M240 94q20 3 27 9-10 15-13 29-14 27-50 29l-21-5q31-3 43-21 7-11 14-41z"/>
+<path fill="#292929" d="M193 65q14-26 43-25 25 0 39 18l-16 13-27-9q-15 9-20 27-11-6-19-24z"/>
+<path fill="#f6edde" d="M214 86q3-28 25-28 18 2 28 17l-3 17q-20 15-50-6z"/>
+<path fill="#b43d34" d="M249 63q12-9 25-5 8 8 9 19-4 14-20 23l-17-8q7-8 2-14z"/>
+<path fill="#d45d45" d="M250 65q13-8 22-5l-4 6-14 5z"/>
+<path fill="#e4cbb6" d="M276 69 304 78l-27 9-5-9z"/><path fill="none" stroke="#9f8275" stroke-width="1.3" d="m277 79 24-1"/>
+<circle cx="264" cy="71" r="4.7" fill="#291f21"/><circle cx="265" cy="70" r="1.3" fill="#fff2cf"/>
+<!-- Black folded wing and broad gold flash -->
+<path fill="#30302f" d="M121 133q27-30 59-39 25-9 40 4 9 17-16 30-42 23-81 19-8-3-2-14z"/>
+<path fill="#e9be40" d="M130 125q25-21 50-30 12 0 18 11-27 17-68 29l-9 4z"/>
+<path fill="#f5d365" d="M150 113q16-10 29-15l8 3q-18 11-37 12z"/>
+<path fill="#eee5d3" d="m125 141 17-5-5 6-13 4zm24-1 16-6-6 7-13 3zm24-8 15-7-4 7-14 5z"/>
+<path fill="none" stroke="#8a6552" stroke-width="3" stroke-linecap="round" d="m188 154 7 12q6-5 11 2m4-10 4 8q6-4 10 0"/>
+</svg>

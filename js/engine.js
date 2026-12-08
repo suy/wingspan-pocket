@@ -20,7 +20,7 @@ function flash(msg) { G.flash = msg; glog(msg, 'flash'); }
 function newGame(opts) {
   const deck = shuffleArr(CARDS.map(c => ({ ...c })));
   G = {
-    opts, players: [], foodTaken: [false, false, false, false], decks: [[], [], [], []], slots: [null, null, null, null], discard: [],
+    opts, players: [], decks: [[], [], [], []], slots: [null, null, null, null], discard: [],
     goals: [], cur: 0, first: 0, round: 1, endTriggered: false, over: false,
     log: [], flash: '', token: { p: -1, i: -1 }, copiedGreen: {}, automaCard: null, automaLog: [],
   };
@@ -90,14 +90,17 @@ function ensureDeck(i) {
   G.decks[i] = shuffleArr(G.decks[big].splice(0, n));
   glog(`Food deck ${i + 1} ran out and was rebuilt from the bottom half of deck ${big + 1}.`);
 }
-function deckTop(i) { const d = G.decks[i]; return !G.foodTaken[i] && d.length ? d[d.length - 1] : null; }
-function drawFromDeck(i) { G.foodTaken[i] = true; return G.decks[i].pop(); }
+function deckTop(i) { return G.decks[i].at(-1) || null; }
+function drawFromDeck(i) {
+  const card = G.decks[i].pop();
+  ensureDeck(i);
+  return card;
+}
 function refillSlots() {
   for (let i = 0; i < 4; i++) {
     ensureDeck(i);
     if (!G.slots[i] && G.decks[i].length) { G.slots[i] = G.decks[i].pop(); ensureDeck(i); }
   }
-  G.foodTaken.fill(false);
 }
 function topSig(i) { const c = deckTop(i); return c ? c.food.slice().sort().join('/') : null; }
 function tripleSig() {
@@ -107,13 +110,18 @@ function tripleSig() {
 }
 function discardTriple() {
   const sig = tripleSig(); if (!sig) return;
-  for (let i = 0; i < 4; i++) if (topSig(i) === sig) { G.discard.push(drawFromDeck(i)); }
+  const matching = G.decks.flatMap((_, i) => topSig(i) === sig ? [i] : []);
+  for (const i of matching) G.discard.push(G.decks[i].pop());
+  for (const i of matching) ensureDeck(i);
   glog(`Discarded the matching ${sig.split('/').map(foodName).join(' or ')} cards from the top of the food decks.`);
 }
-function gainFromKey(p, key) {
+function gainFromKey(p, key, side = 'food') {
   const [k, a] = key.split(':'); const i = +a;
   if (k === 'slot') { const c = G.slots[i]; G.slots[i] = null; p.reserve.push({ card: c, side: 'bird' }); glog(`${p.name} took ${c.bird.name} (bird) from the supply.`); return c; }
-  const c = drawFromDeck(i); p.reserve.push({ card: c, side: 'food' }); glog(`${p.name} drew a ${c.food.map(foodName).join(' / ')} food card from deck ${i + 1}.`); return c;
+  const c = drawFromDeck(i);
+  p.reserve.push({ card: c, side });
+  glog(`${p.name} drew ${side === 'bird' ? `${c.bird.name} (bird)` : `a ${c.food.map(foodName).join(' / ')} food card`} from deck ${i + 1}.`);
+  return c;
 }
 function supplyKeys() {
   const ks = [];
@@ -216,9 +224,9 @@ async function humanTurn(p) {
   G.token = { p: -1, i: -1 };
 }
 
-async function chooseCopiedGreen(p) {
-  G.copiedGreen[p.id] = [];
-  const copiers = p.flock.filter(s => s.card.bird.power && s.card.bird.power.t === 'copy' && s.card.bird.power.green);
+async function chooseCopiedGreen(p, newHost = null) {
+  if (!newHost) G.copiedGreen[p.id] = [];
+  const copiers = newHost ? [newHost] : p.flock.filter(s => s.card.bird.power?.green && s.card.bird.power.t === 'copy');
   for (const s of copiers) {
     const keys = [];
     G.players.forEach(q => { if (q.id !== p.id) q.flock.forEach((t, i) => { const pw = t.card.bird.power; if (pw && pw.green && pw.t !== 'copy') keys.push(`bird:${q.id}:${i}`); }); });
@@ -271,30 +279,27 @@ async function actPlay(p) {
   G.discard.push(...paid);
   p.flock.push({ card, eggs: 0, tucked: [] });
   glog(`${p.name} played ${bird.name}${paid.length ? `, discarding ${paid.length} food card${paid.length > 1 ? 's' : ''}` : ''}${eggKeys.length ? ` and ${eggKeys.length} egg` : ''}.`);
-  if (bird.power && bird.power.green && bird.power.t === 'copy') await chooseCopiedGreen(p);
+  if (bird.power && bird.power.green && bird.power.t === 'copy') await chooseCopiedGreen(p, p.flock.at(-1));
   return true;
 }
 function eggCountAt(p, k) { return k.startsWith('nest') ? p.nestEggs : p.flock[+k.split(':')[2]].eggs; }
 
 async function actDraw(p) {
-  // Draft even the optional discard: browsing or cancelling never changes G.
-  const sig = tripleSig();
-  const matching = sig ? G.decks.flatMap((_, i) => topSig(i) === sig ? [`deck:${i}`] : []) : [];
-  let discard = false;
-  while (true) {
-    const keys = supplyKeys().filter(k => !discard || !matching.includes(k));
-    const count = Math.min(2, keys.length);
-    const buttons = [{ id: 'ok', label: count ? `Draw ${count} card${count === 1 ? '' : 's'}` : 'Finish draw', primary: true, needsValid: true }, { id: 'back', label: 'Cancel draw' }];
-    if (matching.length) buttons.push({ id: 'triple', label: discard ? 'Keep matching food' : 'Set matching food aside' });
-    const r = await UI.ask({ player: p.id, title: 'Draw cards',
-      prompt: (discard ? 'Matching food will be discarded on confirmation. ' : '') + (count ? `Select ${count} different supply space${count === 1 ? '' : 's'}. Empty spaces refill at turn end.` : 'No cards are available.'),
-      multi: { keys, min: count, max: count }, buttons });
+  let committed = false;
+  for (let count = 0; count < 2;) {
+    const targets = supplyKeys();
+    if (!targets.length) break;
+    const buttons = committed ? [] : [{ id: 'back', label: 'Cancel draw' }];
+    if (tripleSig()) buttons.push({ id: 'triple', label: 'Discard matching food and continue' });
+    const r = await UI.ask({ player: p.id, title: `Draw card ${count + 1} of 2`,
+      prompt: 'Choose a card. Food is revealed immediately; bird spaces refill at turn end.', targets, buttons });
     if (r.id === 'back') return false;
-    if (r.id === 'triple') { discard = !discard; continue; }
-    if (discard) discardTriple();
-    r.selected.forEach(key => gainFromKey(p, key));
-    return true;
+    committed = true;
+    if (r.id === 'triple') { discardTriple(); continue; }
+    gainFromKey(p, r.key);
+    count++;
   }
+  return true;
 }
 
 async function actLay(p) {
@@ -317,7 +322,7 @@ async function activateFlock(p) {
     if (!pw || pw.green) continue;
     G.token = { p: p.id, i };
     const can = canActivate(p, pw);
-    const r = await UI.ask({ player: p.id, title: `Activate ${s.card.bird.name}?`, prompt: powerText(pw) + (can ? '' : ' (You cannot pay this power\'s cost right now.)'),
+    const r = await UI.ask({ player: p.id, title: `Activate ${s.card.bird.name}?`, prompt: powerText(pw) + (can ? '' : ' (No legal payment or copy target.)'),
       focusKey: `bird:${p.id}:${i}`,
       buttons: [{ id: 'yes', label: 'Activate', disabled: !can, primary: true }, { id: 'no', label: 'Skip' }] });
     if (r.id === 'yes') await runPower(p, s, pw);
@@ -326,20 +331,31 @@ async function activateFlock(p) {
 
 function canPayStep(p, st) {
   if (st.t === 'degg') return eggTotal(p) > 0;
-  if (st.t === 'dcard') return reserveKeys(p, st).length > 0;
+  if (st.t === 'dcard' || st.t === 'tuck') return reserveKeys(p, st).length > 0;
   return true;
 }
-function canActivate(p, pw) {
-  if (pw.gain.some(s => s.t === 'copy')) return copyTargets(p).length > 0;
-  return pw.cost.every(st => canPayStep(p, st));
+function payableCosts(p, pw) {
+  return (pw.costChoices || [pw.cost]).filter(cost => cost.every(st => canPayStep(p, st)));
 }
-function copyTargets(p) {
-  const keys = [];
-  G.players.forEach(q => { if (q.id !== p.id) q.flock.forEach((t, i) => {
-    const pw = t.card.bird.power;
-    if (pw && !pw.green && !pw.gain.some(s => s.t === 'copy') && canActivate(p, pw)) keys.push(`bird:${q.id}:${i}`);
-  }); });
-  return keys;
+function canActivate(p, pw, seen = new Set()) {
+  if (seen.has(pw) || !payableCosts(p, pw).length) return false;
+  const copy = pw.gain.find(s => s.t === 'copy');
+  return !copy || copyTargets(p, copy, new Set([...seen, pw])).length > 0;
+}
+function copyTargets(p, st, seen) {
+  const n = G.players.length;
+  const players = st.from === 'own' ? [p]
+    : st.from === 'right' ? [G.players[(p.id + n - 1) % n]]
+    : st.from === 'leftmostRecent' ? [G.players[(p.id + 1) % n]]
+    : G.players.filter(q => q !== p);
+  return players.flatMap(q => {
+    let candidates = q.flock.flatMap((slot, i) => {
+      const power = slot.card.bird.power;
+      return power && !power.green ? [{ power, key: `bird:${q.id}:${i}` }] : [];
+    });
+    if (st.from === 'leftmostRecent') candidates = candidates.slice(-1);
+    return candidates.filter(({ power }) => canActivate(p, power, seen)).map(({ key }) => key);
+  });
 }
 function reserveKeys(p, st) {
   return p.reserve.map((r, i) => {
@@ -351,14 +367,56 @@ function reserveKeys(p, st) {
   }).filter(Boolean);
 }
 
-async function runPower(p, host, pw) {
-  for (const st of pw.cost) await doStep(p, host, st, true);
-  for (const st of pw.gain) await doStep(p, host, st, false);
+async function choosePowerOption(p, host, prompt, labels) {
+  const r = await UI.ask({ player: p.id, title: host.card.bird.name, prompt,
+    buttons: [...labels.map((label, i) => ({ id: String(i), label })), { id: 'skip', label: 'Skip' }] });
+  return r.id === 'skip' ? -1 : Number(r.id);
+}
+
+async function runPower(p, host, pw, seen = new Set()) {
+  if (!canActivate(p, pw, seen)) return;
+  const visited = new Set([...seen, pw]);
+  const costs = payableCosts(p, pw);
+  const choice = costs.length === 1 ? 0 : await choosePowerOption(p, host, 'Choose one payment.',
+    costs.map(cost => cost.map(stepText).join(' and ')));
+  if (choice < 0) return;
+  for (const st of costs[choice]) await doStep(p, host, st, true, visited);
+  const remaining = pw.gain.slice();
+  if (pw.chooseOne || pw.independent) {
+    while (remaining.length) {
+      const i = await choosePowerOption(p, host, pw.chooseOne ? 'Choose one benefit.' : 'Choose the next action, or stop.', remaining.map(stepText));
+      if (i < 0) return;
+      await doStep(p, host, remaining.splice(i, 1)[0], true, visited);
+      if (pw.chooseOne) return;
+    }
+  } else {
+    for (const st of remaining) await doStep(p, host, st, true, visited);
+  }
 }
 
 function availableDeckKeys() { return G.decks.flatMap((_, i) => deckTop(i) ? ['deck:' + i] : []); }
 
-async function doStep(p, host, st, mandatory) {
+function otherPlayerBenefit(q) {
+  if (!G.discard.length) return;
+  q.tucked.push(G.discard.pop());
+  glog('Automa tucked a card from the discard pile under her Nest.');
+}
+
+async function allDraw(p, host, st, keys) {
+  const r = await UI.ask({ player: p.id, title: host.card.bird.name,
+    prompt: 'Choose one food deck for all players to draw from.', targets: keys });
+  const deck = +r.key.split(':')[1];
+  const first = await UI.ask({ player: p.id, title: host.card.bird.name,
+    prompt: 'Who draws first? Continue clockwise from that player.',
+    buttons: G.players.map(q => ({ id: String(q.id), label: q.name })) });
+  for (let k = 0; k < G.players.length; k++) {
+    const q = G.players[(Number(first.id) + k) % G.players.length];
+    if (q.automa) otherPlayerBenefit(q);
+    else if (deckTop(deck)) gainFromKey(q, `deck:${deck}`, st.what);
+  }
+}
+
+async function doStep(p, host, st, mandatory, seen = new Set()) {
   const hostName = host.card.bird.name;
   const skip = mandatory ? [] : [{ id: 'skip', label: 'Skip' }];
   const title = `${hostName}: ${stepText(st)}`;
@@ -366,7 +424,18 @@ async function doStep(p, host, st, mandatory) {
     case 'draw': {
       let keys;
       if (st.what === 'any') keys = supplyKeys();
-      else if (st.what === 'bird') keys = G.slots.map((c, i) => c && (!st.food || powAny(p, st.food) || c.bird.food.includes(st.food)) ? 'slot:' + i : null).filter(Boolean);
+      else if (st.what === 'bird') {
+        const spans = G.slots.filter(Boolean).map(c => c.bird.wingspan);
+        keys = G.slots.flatMap((c, i) => {
+          if (!c || (st.food && !powAny(p, st.food) && !c.bird.food.includes(st.food))) return [];
+          const b = c.bird;
+          if (st.filter === 'largest' && b.wingspan !== Math.max(...spans)) return [];
+          if (st.filter === 'smallest' && b.wingspan !== Math.min(...spans)) return [];
+          if (st.filter === 'eggs1' && b.eggLimit !== 1) return [];
+          if (st.filter === 'eggs2plus' && b.eggLimit < 2) return [];
+          return ['slot:' + i];
+        });
+      }
       else keys = G.decks.map((d, i) => deckTop(i) && (st.food === 'W' || powAny(p, st.food) || deckTop(i).food.includes(st.food)) ? 'deck:' + i : null).filter(Boolean);
       if (!keys.length) { flash(`${hostName}: nothing in the supply matches.`); return; }
       const r = await UI.ask({ player: p.id, title, prompt: 'Choose a matching card from the supply.', targets: keys, buttons: skip });
@@ -374,7 +443,7 @@ async function doStep(p, host, st, mandatory) {
       return;
     }
     case 'tuck': {
-      const keys = reserveKeys(p, { what: st.what === 'bird' ? 'bird' : 'food', food: st.food });
+      const keys = reserveKeys(p, st);
       if (!keys.length) { flash(`${hostName}: you have no matching card to tuck.`); return; }
       const r = await UI.ask({ player: p.id, title, prompt: `Choose a card in your Reserve to tuck behind ${hostName} (1 point).`, targets: keys, buttons: skip });
       if (r.key) { const i = +r.key.split(':')[2]; const c = p.reserve.splice(i, 1)[0]; host.tucked.push(c.card); glog(`${p.name} tucked a card behind ${hostName}.`); }
@@ -391,7 +460,9 @@ async function doStep(p, host, st, mandatory) {
       return;
     }
     case 'lay': {
-      const keys = eggSpaceKeys(p);
+      const hostKey = `bird:${p.id}:${p.flock.indexOf(host)}`;
+      const keys = eggSpaceKeys(p).filter(k => !st.where ||
+        (st.where === 'host' ? k === hostKey : k.startsWith('bird:') && k !== hostKey));
       if (!keys.length) { flash(`${hostName}: no card has room for an egg.`); return; }
       const r = await UI.ask({ player: p.id, title, prompt: 'Choose a card with room for an egg.', targets: keys, buttons: skip });
       if (r.key) { addEgg(p, r.key); glog(`${p.name} laid an egg on ${cardLabel(p, r.key)}.`); }
@@ -410,26 +481,25 @@ async function doStep(p, host, st, mandatory) {
     }
     case 'alldraw': {
       const keys = availableDeckKeys();
-      if (!keys.length) return;
-      const r = await UI.ask({ player: p.id, title, prompt: 'Choose 1 food deck. Every player draws its top card, starting with you.', targets: keys, buttons: skip });
-      if (!r.key) return;
-      const d = +r.key.split(':')[1];
-      const n = G.players.length;
-      for (let k = 0; k < n; k++) {
-        const q = G.players[(p.id + k) % n];
-        if (q.automa) {
-          if (G.discard.length) { q.tucked.push(G.discard.pop()); glog('Automa tucked a card from the discard pile under her Nest.'); }
-        } else if (G.decks[d].length) gainFromKey(q, 'deck:' + d);
+      if (keys.length) await allDraw(p, host, st, keys);
+      return;
+    }
+    case 'alllay': {
+      for (let k = 0; k < G.players.length; k++) {
+        const q = G.players[(p.id + k) % G.players.length];
+        if (q.automa) otherPlayerBenefit(q);
+        else await doStep(q, host, { t: 'lay' }, true);
       }
       return;
     }
     case 'copy': {
-      const keys = copyTargets(p);
-      const r = await UI.ask({ player: p.id, title, prompt: 'Choose a bird with a brown power in another Flock. You use its power as if it were this bird.', targets: keys, buttons: skip });
+      const keys = copyTargets(p, st, seen);
+      if (!keys.length) return;
+      const r = await UI.ask({ player: p.id, title, prompt: 'Choose a brown power to use as if it belonged to this bird.', targets: keys, buttons: skip });
       if (!r.key) return;
       const [, q, i] = r.key.split(':'); const src = G.players[+q].flock[+i].card.bird;
       glog(`${p.name}'s ${hostName} copies ${src.name}.`);
-      await runPower(p, host, src.power);
+      await runPower(p, host, src.power, seen);
       return;
     }
   }
@@ -440,15 +510,22 @@ function stepText(st) {
   switch (st.t) {
     case 'draw':
       if (st.what === 'any') return 'draw any 1 card';
-      if (st.what === 'bird') return st.food ? `draw 1 bird with ${foodName(st.food)} in its cost` : 'draw 1 bird from the supply';
+      if (st.what === 'bird') {
+        if (st.filter === 'largest' || st.filter === 'smallest') return `draw 1 bird with the ${st.filter} wingspan`;
+        if (st.filter === 'eggs1') return 'draw 1 bird with an egg limit of 1';
+        if (st.filter === 'eggs2plus') return 'draw 1 bird with an egg limit of 2 or more';
+        return st.food ? `draw 1 bird with ${foodName(st.food)} in its cost` : 'draw 1 bird from the supply';
+      }
       return st.food === 'W' ? 'draw 1 food card of any type' : `draw 1 ${foodName(st.food)} food card`;
-    case 'tuck': return st.what === 'bird' ? 'tuck a bird card from your Reserve' : `tuck a ${foodName(st.food)} card from your Reserve`;
+    case 'tuck': return st.what === 'any' ? 'tuck any card from your Reserve' : st.what === 'bird' ? 'tuck a bird card from your Reserve' : `tuck a ${foodName(st.food)} card from your Reserve`;
     case 'hunt': return `hunt for a bird with wingspan under ${st.max} cm`;
-    case 'lay': return 'lay 1 egg';
+    case 'lay': return 'lay 1 egg' + (st.where === 'host' ? ' on this bird' : st.where === 'other' ? ' on another bird' : '');
     case 'degg': return 'discard 1 egg';
     case 'dcard': return st.what === 'any' ? 'discard 1 card from your Reserve' : st.what === 'bird' ? 'discard 1 bird card from your Reserve' : `discard 1 ${foodName(st.food)} card`;
-    case 'alldraw': return 'all players draw 1 card from the same food deck';
-    case 'copy': return 'copy a brown power in another Flock';
+    case 'alldraw': return st.what === 'bird' ? 'all players draw 1 bird blind from the same food deck' : 'all players draw 1 food card from the same food deck';
+    case 'alllay': return 'all players lay 1 egg';
+    case 'copy': return ({ own: 'copy a brown power in your Flock', right: 'copy a brown power in the Flock to your right',
+      leftmostRecent: 'copy the rightmost brown power in the Flock to your left' })[st.from] || 'copy a brown power in another Flock';
   }
   return '';
 }
@@ -463,13 +540,16 @@ function powerText(pw) {
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
   if (pw.cost.length) {
     const g = groupGain(pw.gain);
-    return `${cap(pw.cost.map(stepText).join(' and '))} to ${g}.`;
+    const cost = (pw.costChoices || [pw.cost]).map(steps => steps.map(stepText).join(' and ')).join(' or ');
+    return `${cap(cost)} to ${g}.`;
   }
+  if (pw.chooseOne) return `${cap(pw.gain.map(stepText).join(' or '))}.`;
+  if (pw.independent) return `${cap(pw.gain.map(stepText).join('; '))}. Use either or both, in any order.`;
   if (pw.either) return `${cap(pw.gain.map(stepText).join(', and/or '))}.`;
   return cap(groupGain(pw.gain)) + '.';
 }
 function groupGain(steps) {
-  if (steps.length === 2 && steps[0].t === steps[1].t && steps[0].what === steps[1].what) {
+  if (steps.length === 2 && stepText(steps[0]) === stepText(steps[1])) {
     const t = stepText(steps[0]);
     return t.replace('draw any 1 card', 'draw any 2 cards').replace('lay 1 egg', 'lay 2 eggs').replace(/\b1 /, '2 ');
   }

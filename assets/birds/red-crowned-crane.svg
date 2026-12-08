@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Red-crowned Crane facing right, wading in a cool reed marsh</title>
+<defs><linearGradient id="water" x2="0" y2="1"><stop stop-color="#e7e8d9"/><stop offset="1" stop-color="#99b6b2"/></linearGradient><linearGradient id="white" x2=".5" y2="1"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#dee4db"/></linearGradient></defs>
+<path fill="url(#water)" d="M0 0h360v240H0z"/>
+<path fill="#a3b6a6" opacity=".55" d="M0 149q38-19 87-10 34 8 80 7 110-24 193 3v15H0z"/>
+<path fill="none" stroke="#e1e9db" stroke-width="2" stroke-linecap="round" opacity=".75" d="M17 175h66m180-1h69m-215 45h63m28 0h42m21-22h40m-260 3h47m22 27h144"/>
+<path fill="none" stroke="#768d79" stroke-width="2" d="M24 175q2-36-14-67m19 66q0-30 20-49m-9 49q3-23 23-38m254 31q2-31-13-61m18 62q0-42 14-67m-5 67q4-21 22-38"/>
+<path fill="none" stroke="#474c4a" stroke-width="4" stroke-linecap="round" d="m155 150 8 32-12 37-15 2m15-2 17 2m21-75 9 31 12 39-12 3m12-3 17 2"/>
+<path fill="url(#white)" d="M107 126q29-20 66-15 25 3 35-13 9-16 5-38-4-29 12-40 15-10 33 0l11 12-29 11q-9 2-6 28 9 49-18 72-26 24-79 12-18-4-32-14z"/>
+<path fill="#303839" d="M235 28q13 5 27-4l8 9-24 11q-9 3-7 19 9 40-12 66 8-24-2-49-7-19-3-31 3-11 13-21z"/>
+<path fill="#bc453f" d="M226 20q16-10 32 0l3 5q-15-5-26 1z"/>
+<path fill="#c7b98d" d="m263 25 45 9-44 4-5-6z"/>
+<path stroke="#8d836c" fill="none" d="m265 32 39 2"/>
+<path fill="#303b3c" d="M150 123q-22-5-38 2-20 8-30 30l16-4-6 12 17-8-4 9q24-2 48-16 12-10-3-25z"/>
+<path fill="#eef0e5" d="M119 124q30-18 74-8 12 5 4 15-14 16-52 15l-19 3 8-9-18 1 11-9-16 1z"/>
+<path fill="none" stroke="#c2cfc8" stroke-width="1.7" stroke-linecap="round" d="M137 129q24-9 47-6m-44 15q25-2 43-9"/>
+<circle cx="251" cy="28" r="3" fill="#211d1c"/><circle cx="251.7" cy="27.3" r=".95" fill="#f5d6ac"/>
+</svg>

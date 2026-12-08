@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Lean wild Red Junglefowl rooster facing left beneath bamboo</title>
+<defs><linearGradient id="green" x2=".6" y2="1"><stop stop-color="#345c52"/><stop offset=".6" stop-color="#203932"/><stop offset="1" stop-color="#172b2a"/></linearGradient></defs>
+<path fill="#e9e3c9" d="M0 0h360v240H0z"/>
+<path fill="#c9cca8" d="M0 190q65-30 139-9 90 18 221-15v74H0z"/>
+<g fill="#a8b28a" opacity=".55"><path d="M305 0h9l-36 213h-7zM345 0h8l-24 218h-7zM38 0h7l-21 198h-6z"/><path d="M301 58q-20-33-58-32 19 24 58 32zm-7 32q23-37 62-34-19 25-62 34zm34 36q-22-31-52-30 12 23 52 30zM35 64Q61 30 98 33 76 57 35 64zM38 35Q16 10 0 15q8 20 38 20z"/></g>
+<path fill="none" stroke="#796b54" stroke-width="4" stroke-linecap="round" d="m155 150 7 28-17 30-20 1m19-1 18 3m-17-4-10-6m47-49 14 29-8 23-19 3m19-3 15 3"/>
+<path fill="url(#green)" d="M202 112q16-49 49-64 32-16 58 3 19 14 17 51-11-34-30-42-25-10-45 14-10 14-17 37 37-54 70-18 17 19 10 53-6-33-25-47-21-15-47 20 26-10 46 11l-57 5z"/>
+<path fill="none" stroke="#698273" stroke-width="1.7" d="M226 97q33-66 77-46m-65 67q39-49 62-20"/>
+<path fill="url(#green)" d="M111 100q18-17 49-1 27 16 70 9l21 11q-33 42-79 47-49 2-59-28-7-17-2-38z"/>
+<path fill="#833f2d" d="M146 109q23-10 47 0 21 9 44 3-13 25-43 30-34 5-48-33z"/>
+<path fill="#a84e2a" d="M184 105q31-3 54 7-14-1-30 20l5-13-19 11 8-12-19 6z"/>
+<path fill="#d67b35" d="M91 57q11-12 26-3 16 8 25 29 10 19 31 33l-19-2 2 11-16-9 1 11-13-7-3 11q-20-13-22-45L90 74z"/>
+<path fill="none" stroke="#f1b85d" stroke-width="2.2" stroke-linecap="round" d="M113 62q6 38 18 52m-7-46q10 31 24 45m-16-39q9 22 21 29"/>
+<path fill="#bf3933" d="M89 59l-5-15 9 4 2-16 8 11 7-15 5 15 11-6-3 12-10 12q-2 10-13 14 4 15-6 15-11-3-7-19z"/>
+<path fill="#b79b70" d="m89 61-19 9 18 3 8-6z"/>
+<path fill="#f2dabc" d="M105 69q9-3 9 3-4 7-11 5z"/>
+<circle cx="98" cy="61" r="3.6" fill="#241d1c"/><circle cx="97" cy="60" r="1.1" fill="#fff2ce"/>
+</svg>

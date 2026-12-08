@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">White Wagtail facing left at a stream edge, its long white-edged tail raised</title>
+<rect width="360" height="240" fill="#ede4d0"/>
+<path fill="#d5d8c1" d="M0 104q61 13 113-12 45-18 105-1 75 20 142-5v154H0Z"/>
+<path fill="#b9cbc2" d="M0 131q86 9 166-17 63-18 194 1v125H0Z"/>
+<path fill="none" stroke="#e0e5d7" stroke-width="2" stroke-linecap="round" d="M15 147h48m-29 12h76m-99 28h55m187-56h81m-58 17h61m-90 17h40"/>
+<path fill="#cfc1a6" d="M0 226q54-9 96-28 45-22 98-18 93 9 166-19v79H0Z"/>
+<path fill="#9c988b" d="M81 204q10-13 30-16l67-2q18 5 25 19-43 13-84 10Z"/>
+<path fill="#b4ab96" d="M81 204q15-16 39-17l55-1q17 3 26 15-54 7-120 3Zm139 20q11-12 30-11l34 4 7 9q-35 6-71-2Z"/>
+<path fill="none" stroke="#716451" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m127 144 7 19-12 27-9 3m9-3 12 1m11-44 13 17-3 22-10 5m10-5 12 1"/>
+<path fill="#303234" d="M177 130q59-7 151-38l-8 12q-48 24-127 46Z"/>
+<path fill="#fff8e9" d="M198 144q62-15 123-42l-6 7q-57 29-112 41Z"/>
+<path fill="#fff8e9" d="M74 90q3-24 24-28 25-7 41 16 13 14 34 21 21 9 47 28-21 7-41 19-23 13-52 10-35-5-45-24-9-17-8-42Z"/>
+<path fill="#878987" d="M118 87q13-9 21-9 13 14 34 21 25 10 54 28l-36 17q-33-4-55-20-19-11-18-37Z"/>
+<path fill="#383a3c" d="M126 107q15-14 40-6 27 9 53 24l-29 14q-35-3-63-22Z"/>
+<path fill="none" stroke="#eee7d9" stroke-width="3" stroke-linecap="round" d="M132 106q23-6 55 12m-48-2q22 1 43 12m-19 2q20 8 34 3"/>
+<path fill="#2c2d30" d="M74 90q3-24 24-28 25-7 41 16l-8 20q-11-2-15-16-16-11-42 8Zm-1 4q6 17 18 19 18 4 25-13 1 27-22 42-16-11-20-37l-30-9Z"/>
+<circle cx="87" cy="91" r="3.8" fill="#302b29"/><circle cx="86" cy="89.8" r="1" fill="#fff7de"/>
+</svg>

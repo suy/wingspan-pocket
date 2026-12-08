@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Great Hornbill looking left from a tropical canopy branch</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f3e8cb"/><stop offset="1" stop-color="#9dae8d"/></linearGradient><linearGradient id="casque" x2="0" y2="1"><stop stop-color="#ffde66"/><stop offset="1" stop-color="#d99526"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#809776" opacity=".37" d="M0 18q40-20 87 0-23 23-68 23 43 2 58 26-46 9-77-9zm360 23q-54-16-83 19 39 15 83-7v30q-43-13-71 15 29 16 71-1zM0 174q32-17 72 8-47 12-72 1zm360-38q-42 1-64 32 41 2 64-20z"/>
+<path fill="#67513a" d="M0 216q136-40 277-51l83-14v12q-86 12-134 24Q98 205 0 236Z"/>
+<path fill="none" stroke="#9b7c55" stroke-width="2" d="M11 223q133-35 239-46"/>
+<path fill="#eee3bc" d="M220 141q36 8 103 62l-11 20q-52-28-109-62z"/>
+<path fill="#292929" d="M279 172q13 8 28 20l-13 21-27-16z"/>
+<path fill="#292a29" d="M142 82q25-7 58-2c39 8 71 30 88 58-9 22-38 39-77 37-41-1-77-28-74-58z"/>
+<path fill="#e9d39a" d="M149 66q17-13 36 2c5 12 13 19 34 27-23 7-35 22-41 47-22-9-38-25-37-46z"/>
+<path fill="#242625" d="M125 49q14-17 38-11 24 6 22 30-10 18-31 16l-25-14z"/>
+<path fill="#f2cd66" d="M143 55C99 40 56 56 35 93c24-14 46-17 72-16 20 1 36-4 44-14Z"/>
+<path fill="#fff0ad" d="M37 91q36-29 99-33-2 12-26 13-39 1-73 20Z"/>
+<path fill="url(#casque)" d="M71 56q-5-7 1-24c15 12 30 8 46 3 19-6 34-1 35 10-13 13-48 18-82 11Z"/>
+<circle cx="158" cy="56" r="4.3" fill="#b8583e"/><circle cx="158" cy="56" r="2" fill="#171b19"/>
+<path fill="#393935" d="M187 124q14-29 49-18 25 8 58 42-38 19-76 9-29-7-31-33Z"/>
+<path fill="#f3ead1" d="M215 106q10-2 19 0 13 30 43 48l-15 5q-32-14-47-53Z"/>
+<path fill="none" stroke="#40392e" stroke-width="4" stroke-linecap="round" d="m191 166-6 19m6-4-10 4m28-13-4 9-9 3"/>
+</svg>

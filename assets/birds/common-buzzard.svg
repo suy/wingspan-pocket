@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Common Buzzard (Buteo buteo) looking right from a valley pasture fence</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#eee2ca"/><stop offset="1" stop-color="#d9d4ad"/></linearGradient>
+<linearGradient id="mantle" x2=".8" y2="1"><stop stop-color="#88664a"/><stop offset="1" stop-color="#44332c"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0h360v240H0z"/>
+<path fill="#d5c7a6" d="M0 121Q61 75 119 110t100 17q69-44 141-24v137H0Z"/>
+<path fill="#b9bc95" d="M0 145q60-31 117-8t117 13q69-34 126-22v112H0Z"/>
+<path fill="#a9ab80" d="M0 182q93-48 175-13t185-14v85H0Z"/>
+<path fill="none" stroke="#e4d8ac" stroke-width="2" d="M0 198q66-29 129-27m102 24q82-11 129-32"/>
+<path fill="#78634d" d="m155 193 38 1-3 46h-39zM0 211l154-10 2 7L0 219zm191-6 169 4v8l-170-6z"/>
+<path fill="#ac8e68" d="m151 194 17-8 29 4-5 9-40 1z"/>
+<path fill="#695346" d="M120 144q23 3 55 24l-29 54q-21 7-56-15z"/>
+<path fill="none" stroke="#3e3330" stroke-width="5" d="M102 184q22 15 53 18m-59-8q21 15 53 18"/>
+<path fill="none" stroke="#a48669" stroke-width="1.7" d="m128 173-18 43m32-37-15 42"/>
+<path fill="url(#mantle)" d="M115 153q3-43 30-73 14-16 35-22 8-24 32-29 31-6 49 15l10 14-19 18q-5 11 0 29 13 40-19 67-22 19-58 14-32-3-60-33Z"/>
+<path fill="#cbb393" d="M224 78q10-3 24-13-5 18 2 36 7 19 1 36-10-10-29-8-16 1-27-4 9-22 29-47Z"/>
+<path fill="#e4ceb0" d="M194 124q15 5 31 2 17-4 27 9-5 17-19 28-23-8-51-4z"/>
+<path fill="#89664c" d="m222 100 6-7-2 12-6 4zm13-6 5-6-1 13-5 3zm-25 23 7-6-4 12-6 2zm22 19 7-4-3 9-6 3zm-18 3 7-4-3 10-7 3zm-17 1 7-5-3 11-7 2zm41 7 6-3-3 9-7 1zm-16 6 6-4-2 9-7 1z"/>
+<path fill="#614635" d="M123 141q10-48 50-67 17-8 32-1 12 13-1 38-17 34-48 61-16 15-41 13z"/>
+<path fill="none" stroke="#9f7d5e" stroke-width="2" stroke-linecap="round" d="M136 136q19-39 49-46m-55 63q34-18 55-52m-61 66q24-9 48-38m-50 47q17-5 34-20m8-47q11-11 23-13"/>
+<path fill="#ac8b65" d="M204 49q19-15 44-5l11 9-17 1-10-4z"/>
+<path fill="#c39953" d="m251 52 13 1 8 7-10 7-13-5z"/>
+<path fill="#3b3430" d="M265 55q18 5 13 16l-6 5 1-8-13-3z"/>
+<circle cx="239" cy="55" r="5.1" fill="#392d27"/><circle cx="240" cy="55" r="3" fill="#a77343"/><circle cx="241" cy="55" r="1.8" fill="#231d1b"/><circle cx="242" cy="54" r=".8" fill="#fff1cd"/>
+<path fill="none" stroke="#bd924e" stroke-linecap="round" stroke-width="4" d="m177 175-3 13-10 5m10-5 7 5m15-19-4 14-9 5m9-5 7 5"/>
+</svg>

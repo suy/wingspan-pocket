@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Grey heron stalking right through shallow water beside reeds</title>
+<rect width="360" height="240" fill="#f2ead5"/>
+<path fill="#dce1ce" d="M0 128q62-18 126-6t132-1q60-8 102 1v118H0Z"/>
+<path fill="#cbd7cb" d="M0 170q74-13 159 0t201-7v77H0Z"/>
+<path fill="none" stroke="#e8ebda" stroke-width="2.5" stroke-linecap="round" d="M14 195h53m-23 27h50m16-13h34m87 10h49m-18-28h41m-190 42h56m101-27h60"/>
+<g fill="none" stroke="#a19d73" stroke-width="2.5" stroke-linecap="round">
+<path d="M34 205q2-36-14-74m14 74q0-43 13-84m-4 84q7-36 24-50m242 57q3-42-10-73m10 73q0-46 17-92m-7 92q10-33 23-42"/>
+<path stroke="#948165" stroke-width="5" d="m20 131-3-12m30 2 3-13m249 31-4-13m31-6 4-13"/>
+</g>
+<path fill="none" stroke="#8c8068" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round" d="m146 135 7 39-12 37m0 0 17 2 7 3m-24-5-10 4"/>
+<path fill="none" stroke="#a69579" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round" d="m157 136 29 38 29 19m0 0 18-3 8 2m-26 1 10 5"/>
+<path fill="#d4d1c7" d="M164 125q5-22 26-35 21-14 14-26-6-10-6-20 1-13 16-21l24 8-8 15q-13 7-5 18 18 23-7 39-14 10-19 28l-18 18Z"/>
+<path fill="#f4eddf" d="M228 48q-7 7-3 16 17 22-7 39-14 11-19 28l-8 10q-1-26 20-45 19-17 5-30-8-12-3-22Z"/>
+<path fill="#fbf4e4" d="M195 38q3-15 20-20 18-5 31 12l-5 10q-19 13-46-2Z"/>
+<path fill="#42464a" d="M234 24q-18-4-32 4l-19 15 16-5-7 9 23-12 22-6Z"/>
+<path fill="#bf904b" d="m243 29 57 13-60-3-6-4Z"/>
+<path fill="#91683d" d="m240 36 60 6-60-3Z"/>
+<circle cx="235" cy="30" r="3" fill="#c5a056"/><circle cx="235.5" cy="30" r="1.5" fill="#252622"/>
+<path fill="#777e80" d="M196 118q7 22-27 35-27 12-61-4l-25-3 21-14-8-1q39-29 75-23Z"/>
+<path fill="#9da4a4" d="M107 134q25-29 62-26 17 2 27 11-27 26-66 24l-19 5 10-9Z"/>
+<path fill="#5f6568" d="m200 56 5 2 3 6-5-2m4 8 5 3-1 6-3-4m-3 9 5-1-4 7-5 2m-5 5 5-1-5 7-5 2Z"/>
+</svg>

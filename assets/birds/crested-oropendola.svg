@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Crested Oropendola (Psarocolius decumanus) facing left beside a hanging woven nest</title>
+<defs>
+<linearGradient id="grove" x2="0" y2="1"><stop stop-color="#eae1b8"/><stop offset="1" stop-color="#abb58b"/></linearGradient>
+<linearGradient id="black" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#454747"/><stop offset="1" stop-color="#252729"/></linearGradient>
+<linearGradient id="weave" x2="1" y2=".4"><stop stop-color="#c6a575"/><stop offset="1" stop-color="#947a55"/></linearGradient>
+</defs>
+<path fill="url(#grove)" d="M0 0h360v240H0z"/>
+<path fill="#a7ad80" opacity=".55" d="M0 15q42 3 62 37-41-1-62-23Zm0 32q20 23 48 30Q17 84 0 66Zm360 101q-47-10-66 37 40-2 66-21Zm0 34q-24 0-48 38 25 0 48-20Z"/>
+<path fill="none" stroke="#827857" stroke-width="5" stroke-linecap="round" d="M356 16q-39 16-88 12l-29-8"/>
+<path fill="url(#weave)" d="M297 27q-4 24-1 48 3 16 15 38 13 27 3 55-7 19-25 16-22-4-23-32-1-16 10-40 12-29 12-46l4-40Z"/>
+<path fill="#685941" d="M288 115q4-11 13-7 7 4 5 17-3 8-11 5-10-3-7-15Z"/>
+<g stroke="#e1bf87" opacity=".77" stroke-width="1.5" fill="none"><path d="M291 54q2 21-8 54t-8 48q1 14 12 23m5-78q-17 36-11 60 4 12 14 17m3-46q-9 24 0 42m10-57q11 31-4 54m-22-55 10-14m-19 42 13-8m-14 20 24-9m-19 22 30-13"/></g>
+<path fill="#79694f" d="M0 182q64-1 126-17 63-17 115-10l20 5-26 4q-50-1-101 18-61 17-134 18Z"/>
+<path fill="#d5b646" d="M169 119q24 5 37 24l57 64-9 16-17-2-58-53Z"/>
+<path fill="#f1d267" d="m193 148 63 60-7 13-52-54Z"/>
+<path fill="#353030" d="m192 145 20 13 45 52-13 6-16-8-35-43Z"/>
+<path fill="#874932" d="M161 104q33 0 49 24l15 42q-21 7-44-13-19-12-29-32Z"/>
+<path fill="url(#black)" d="M60 64q7-24 36-23l-5-7 18 7-4-12q12 4 18 18 10 5 16 19l17 22q25 9 44 31 11 14 15 31l-25-3q-21 14-50 9-44-7-55-39L75 91 56 77Z"/>
+<path fill="#363639" d="M119 97q23-13 46 1 32 19 43 46-33 9-57-4-26-12-32-43Z"/>
+<path fill="none" stroke="#68625d" stroke-width="1.6" stroke-linecap="round" d="M133 103q24 5 42 24m-37-15q20 4 37 19m-21-26q23 10 37 29"/>
+<path fill="#f3e5b8" d="M74 61q8 11 1 23L27 98l8-10q20-22 39-27Z"/>
+<path fill="#baa98a" d="m31 95 44-18-1 7Z"/>
+<circle cx="90" cy="65" r="6" fill="#22252a"/><circle cx="90" cy="65" r="4.6" fill="#72cef4"/><circle cx="89" cy="65" r="2" fill="#252934"/>
+<path fill="none" stroke="#4b4440" stroke-width="4" stroke-linecap="round" d="m136 150-3 13-11 6m35-17-1 9-10 6"/>
+</svg>

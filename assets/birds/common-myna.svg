@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Common Myna (Acridotheres tristis) standing upright and facing left in a courtyard</title>
+<defs><linearGradient id="stucco" x2="0" y2="1"><stop stop-color="#f1dfbf"/><stop offset="1" stop-color="#d8b48e"/></linearGradient><linearGradient id="brown" x2=".8" y2="1"><stop stop-color="#a27250"/><stop offset="1" stop-color="#664638"/></linearGradient></defs>
+<path fill="url(#stucco)" d="M0 0h360v240H0z"/>
+<path fill="#d3ae89" d="M255 150V80a40 40 0 0 1 80 0v70z"/>
+<path fill="#bda282" d="M264 151V81a31 31 0 0 1 62 0v70z"/>
+<path fill="#dbc19e" d="M0 165h360v75H0z"/><path fill="#bda584" d="M0 165h360v4H0z"/>
+<path fill="none" stroke="#c6a889" stroke-width="2" d="M0 193h360M0 224h360M58 169l-12 24m234-24 13 24M118 194l-20 29m141-29 12 30"/>
+<path fill="#a49b76" d="M37 145q-18-46-31-54 21 3 35 33-4-36 13-57-3 36-2 64 13-24 29-20-17 10-28 37z"/>
+<path fill="#b88b70" d="M24 144h46l-8 26H32z"/><path fill="#ca9c7d" d="M21 142h51v6H21z"/>
+<ellipse cx="173" cy="210" rx="71" ry="8" fill="#bda282" opacity=".55"/>
+<path fill="#3e3734" d="M195 131q38 15 68 54 1 4-6 7-14 3-32-7l-43-25z"/>
+<path fill="#e9ddc9" d="M246 171q10 7 17 14 1 4-6 7-6 1-13-1l6-6z"/>
+<path fill="url(#brown)" d="M113 101q11-19 41-15 28 3 49 29 22 22 17 39-12 23-45 26-38 2-57-22-17-20-5-57Z"/>
+<path fill="#d4ba9e" d="M142 160q26 12 60 6-16 17-44 12z"/>
+<path fill="#5b443b" d="M158 107q15-9 37 6 22 19 39 48-36 2-63-18-19-14-13-36z"/>
+<path fill="#efe4ce" d="M183 137q15 3 31 6l8 9q-23-4-39-15z"/>
+<path fill="none" stroke="#937056" stroke-width="2" stroke-linecap="round" d="M166 111q12-2 25 8m-23 1q14 1 32 12m-27-5q7 1 14 5"/>
+<path fill="#433b35" d="M112 114q-4-13-7-27-9-24 7-39 17-16 39-8 23 7 21 34-1 26 10 34-21 25-46 17-15-5-24-11z"/>
+<path fill="#605144" d="M109 56q16-17 40-12 9 2 15 9-27-11-55 3z"/>
+<path fill="#e6b342" d="M125 59q14-7 32-1-3 7-15 17-11 0-17-8z"/>
+<circle cx="131" cy="63" r="4.6" fill="#382c25"/><circle cx="130" cy="62" r="1.1" fill="#fff0c8"/>
+<path fill="#e7b94c" d="M107 62q-17 4-29 16l29-2 10-7z"/><path fill="#c79131" d="m79 78 35-8-7 9z"/>
+<path fill="none" stroke="#c49036" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="m155 173 2 13-11 18-16 4m16-4 9 5m24-33 1 12-6 16-14 4m14-4 10 3"/>
+</svg>

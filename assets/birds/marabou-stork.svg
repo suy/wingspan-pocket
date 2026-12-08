@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Marabou Stork hunched at the edge of a dry-season wetland</title>
+<path fill="#eadbbd" d="M0 0h360v240H0z"/>
+<path fill="#dcc8a4" d="M0 114q59-25 122-7 58 16 132-3 72-15 106 5v131H0z"/>
+<path fill="#b9bcaa" d="M0 160q104-13 207-1 67 5 153-9v44q-89-5-127 8T0 198z"/>
+<path fill="#d3c7a6" d="M0 205q70-11 138 4t222-15v46H0z"/>
+<g fill="none" stroke-linecap="round"><path stroke="#f2e5c9" stroke-width="2" d="M19 173h53m-36 13h78m157-13h62m-81 17h42"/><path stroke="#a88b65" stroke-width="2" d="m47 219-6-21m6 18 7-14m253 13 3-24m0 22 8-17m-11 20-8-12"/></g>
+<ellipse cx="174" cy="221" rx="68" ry="6" fill="#b8a78d" opacity=".55"/>
+<path d="m153 146 5 36-9 34m2-1-11 4m9-3 14 2m25-76-3 39 5 35m-1 0-12 5m12-5 15 3" fill="none" stroke="#77746f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path fill="#f2e7d4" d="M93 112q37-42 97-41l28 30q-5 37-29 54-22 16-61-1-18-8-35-42z"/>
+<path fill="#393a3b" d="M76 143q15-13 25-43 16-30 47-42 32-13 52 6l-12 31q2 28-28 40-37 14-84 8z"/>
+<path fill="#515052" d="M107 121q18-40 59-46 17-2 17 10-10 34-76 36z"/>
+<path fill="#6e6666" d="M100 133q39 0 62-22-12 17-45 24z"/>
+<path fill="#c79189" d="M191 73q8-11 11-27 4-21 26-21 20-1 25 15 4 14-12 21-18 5-19 24 6 22-4 38-8 13-16 0-6-10-4-31z"/>
+<path fill="#b87578" d="M215 66q-9 20-6 39 3 12 0 23 14 3 16-21 0-20-4-29z"/>
+<path fill="#fff0db" d="m186 63 8 8 6-1-1 12 8 6-7 5 4 8-10 5-1 8-9-5-9 5 2-12-9 1q14-15 18-40z"/>
+<path fill="#ded0ab" d="m243 41q15 0 26 6l59 38-76-23-13-10z"/>
+<path fill="#af9b80" d="m240 49 88 36-76-23z"/>
+<path stroke="#956f6c" stroke-width="2.3" stroke-linecap="round" d="M212 39h.2m8-6h.2m-13 18h.2m10-4h.2m4 8h.2m-14 3h.2"/>
+<circle cx="234" cy="42" r="3.4" fill="#352d2e"/><circle cx="235" cy="41" r=".9" fill="#ffead2"/>
+</svg>

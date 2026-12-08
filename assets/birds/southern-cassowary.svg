@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Southern Cassowary facing right in tropical understory, with a tall casque and twin red wattles</title>
+<path fill="#d5d7af" d="M0 0h360v240H0z"/>
+<path fill="#b9c296" d="M0 0h42l17 174h-9L29 69 17 166H0zm289 0h28l-15 128 22-38-24 109h-17zM89 0h8l6 147H89z"/>
+<path fill="#a8b487" d="M0 172q35-16 67 0-22-20-26-44 21 9 40 36 13-27 37-33l-20 46q77 3 143-2 34-3 70 3-2-29 17-64 4 25-2 53l34-29v102H0z"/>
+<path fill="#8d9e75" d="M0 219q49-28 122-18t139-1q55-13 99 5v35H0z"/>
+<path fill="#747975" stroke="#4b514c" stroke-width="2" stroke-linejoin="round" d="m135 166 15 3-4 36 21 6 8 6-20-1-20-3-7 2 6-11zm43 4 17-6-4 42 21 4 12 9-22-3 9 7-25-5-17 1 11-11z"/>
+<path fill="#25282a" d="M67 158q7-36 45-52 37-16 72-3 16 6 29-8l24 20q4 27-14 49l-17 10-13 14-1-10-14 11 2-10-17 11-2-10-11 7-6-10-17 8-3-10-18 2-4-7-17 1 3-9-17 3 7-12z"/>
+<path fill="#3b3e40" d="M83 146q16-49 72-39 22 2 34 18-21-9-45-4l14 3q-39 4-60 25l4-12zm29 17q30-30 70-32-17 7-31 16l17-4q-18 16-43 25l5-8z"/>
+<path fill="#297fae" d="M202 105q15-24 19-58 1-15 20-18 19-3 27 12l-2 11q-15 6-17 16l-12 49q-18 7-35-12z"/>
+<path fill="#36b5d5" d="M227 47q8-11 24-11l10 8q-5 9-17 12-10 15-14 37-3 11-15 16 8-29 12-62z"/>
+<path fill="#775541" stroke="#534135" stroke-linejoin="round" d="M224 41q-2-17 9-34 7-6 14 2 12 10 18 31-23-8-41 1z"/>
+<path fill="#a5825d" d="M229 32q1-16 10-24 11 7 17 20-15-3-27 4z"/>
+<path fill="#505455" d="m262 41 22 9-9 4-16-2z"/>
+<path fill="#bb3b40" d="M248 62q0 11 5 24 5 15-1 19-7 2-9-16-4 7-4 19-1 14-8 12-7-4-1-19l7-21z"/>
+<circle cx="255" cy="43" r="3" fill="#dd9b62"/><circle cx="256" cy="43" r="1.7" fill="#242427"/>
+</svg>

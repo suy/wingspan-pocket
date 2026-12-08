@@ -3,7 +3,7 @@ const { readFileSync } = require('node:fs');
 const { join } = require('node:path');
 const { runInNewContext } = require('node:vm');
 const assert = require('node:assert/strict');
-const source = ['data', 'engine'].map(name => readFileSync(join(__dirname, '../js', name + '.js'), 'utf8')).join('\n');
+const source = ['workbook-deck', 'data', 'engine'].map(name => readFileSync(join(__dirname, '../js', name + '.js'), 'utf8')).join('\n');
 runInNewContext(source + `
 (async () => {
   const answers = [];
@@ -22,22 +22,29 @@ runInNewContext(source + `
   answers.push(spec => { assert.equal(spec.multi.max, 2); return { id: 'ok', selected: ['nest:0', 'bird:0:0'] }; });
   assert.equal(await actLay(p), true);
   assert.equal(p.nestEggs, 2); assert.equal(p.flock[0].eggs, 1);
-  answers.push(spec => { assert.equal(spec.multi.min, 2); assert.equal(spec.multi.max, 2); return { id: 'ok', selected: ['deck:0', 'slot:0'] }; });
+  const firstFood = deckTop(0);
+  answers.push(spec => { assert(spec.targets.includes('deck:0')); return { key: 'deck:0' }; },
+    spec => { assert(spec.targets.includes('deck:0')); assert.notEqual(deckTop(0), firstFood); return { key: 'slot:0' }; });
   assert.equal(await actDraw(p), true);
   assert.equal(p.reserve.length, 2);
-  assert.equal(deckTop(0), null);
-  assert(!availableDeckKeys().includes('deck:0'));
+  assert(deckTop(0));
+  assert(availableDeckKeys().includes('deck:0'));
   assert(!supplyKeys().includes('slot:0'));
   endOfTurn(p);
   assert(deckTop(0)); assert(G.slots[0]);
   G.decks.slice(0, 3).forEach(d => { d[d.length - 1] = { ...d[d.length - 1], food: ['S'] }; });
-  const beforeDiscard = JSON.stringify(G);
-  answers.push(() => ({ id: 'triple' }), spec => { assert(!spec.multi.keys.includes('deck:0')); return cancel(spec); });
-  assert.equal(await actDraw(p), false); assert.equal(JSON.stringify(G), beforeDiscard);
-  // Even taking the last card doesn't rebuild an empty deck early.
+  const discarded = G.decks.slice(0, 3).map((_, i) => deckTop(i));
+  answers.push(() => ({ id: 'triple' }), spec => {
+    assert(!spec.buttons.some(b => b.id === 'back'));
+    assert(discarded.every(c => G.discard.includes(c)));
+    return { key: 'deck:0' };
+  }, () => ({ key: 'deck:0' }));
+  assert.equal(await actDraw(p), true);
+  // Taking the last card rebuilds an empty deck immediately.
   G.decks[1] = [G.decks[1][0]];
-  G.discard.push(G.decks[2].pop());
+  const replacement = G.decks[2].pop();
+  G.discard = [replacement];
   drawFromDeck(1);
-  assert.equal(G.decks[1].length, 0); assert.equal(G.discard.length, 1);
-  endOfTurn(p); assert(deckTop(1)); assert.equal(G.discard.length, 0);
+  assert.equal(deckTop(1), replacement);
+  assert.equal(G.discard.length, 0);
 })()`, { assert }).then(() => console.log('Cancellation checks passed')).catch(error => { console.error(error); process.exitCode = 1; });

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Strawberry-red male Red Avadavat facing left on a slender rice stem</title>
+<defs><linearGradient id="red" x2=".5" y2="1"><stop stop-color="#df5440"/><stop offset=".62" stop-color="#b72d35"/><stop offset="1" stop-color="#812a39"/></linearGradient></defs>
+<path fill="#eee5c8" d="M0 0h360v240H0z"/>
+<path fill="#d5d5ad" d="M0 159q75-44 152-10 87 27 208-22v113H0z"/>
+<path fill="none" stroke="#b6bb8d" stroke-width="4" opacity=".55" d="M43 240q5-42-34-87m45 87q-1-45 21-70m239 70q-7-65 33-101m-48 101q-2-29-24-54"/>
+<path fill="none" stroke="#788153" stroke-width="2.5" d="M177 240q-4-55-41-86-27-25-64-30m77 44q26 3 55 31"/>
+<path fill="#a2a260" d="M177 184q38 5 64 29-34-8-64-29zM115 145q-34 2-65-15 33 0 65 15z"/>
+<path fill="none" stroke="#a28e55" stroke-width="4" stroke-linecap="round" d="m94 130-8-10m-3 7-10-12m0 9-12-10m3 9-11-3"/>
+<path fill="none" stroke="#855650" stroke-width="3" stroke-linecap="round" d="m150 136-9 16-8-2m9 2 6 6m20-20-10 25-8 1m8-1 6 6"/>
+<path fill="#30282e" d="M202 112q34 11 76 41-15 7-40 1l-47-21z"/>
+<path fill="url(#red)" d="M101 87q4-26 26-35 24-9 46 12 9 10 32 20 24 11 26 31-4 23-45 31-39 9-64-9-24-16-21-50z"/>
+<path fill="#8f2430" d="m106 83-47 15q14 10 46 4l10-10z"/>
+<path fill="#d6463c" d="m106 82-47 16 48-5 8-2z"/>
+<path fill="#49303b" d="M163 88q26-9 49 14 12 13 12 25-28 9-60-6-21-8-15-23z"/>
+<path fill="none" stroke="#78505a" stroke-width="2" d="M156 105q24-2 53 18m-49-24q23-4 41 13"/>
+<path fill="none" stroke="#fbecd5" stroke-width="3.5" stroke-linecap="round" d="m161 96 2 1m11-3 2 1m10 3 2 1m-21 7 2 1m12 1 2 1m12 1 2 2m-19 6 2 1m12 1 2 1m11 1 2 1m-75-18 1 1m-5 11 1 1m10 4 2 1m5 9 2 1m12-5 2 1m7 7 2 1m12-4 2 1"/>
+<circle cx="119" cy="79" r="5.1" fill="#302027"/><circle cx="118" cy="77.5" r="1.7" fill="#fff0d6"/>
+</svg>

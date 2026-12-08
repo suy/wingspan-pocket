@@ -1,6 +1,6 @@
 # Pocket workbook review — 20260729 snapshot
 
-**Decision for the current playtest:** use the workbook to choose art subjects; do not silently replace the playable fan deck. A species match is an art match, not a match of its cost, power, or food reverse. The workbook has card reference data, not a turn sequence or the solo opponent's deck.
+**Current playtest:** both interfaces use the [shared workbook deck](../README.md#workbook-deck-work-in-progress) to port and test human mechanics. A species match is an art match, not a match of its cost, power, or food reverse. The workbook has card reference data, not a turn sequence or the solo opponent's deck. The observations below describe the original fan baseline unless noted otherwise.
 
 ## Reproduce the extraction
 
@@ -49,6 +49,4 @@ Beak direction is recorded separately (53 left, 53 right). It should be explicit
 | Goals | Current `GOALS` includes ≥6 points and ≥100 cm. Workbook includes ≥4 points, parity, ≥66 and ≤50 cm, and beak direction. Four food goals count `any`; invertebrate doesn't. Evaluate runtime goals from current state, not spreadsheet flags. | Boundary birds at 50/66 cm, zero is even, wild-cost exception, current egg capacity and tuck count. Test human and Automa handling separately. |
 | Solo and turn timing | Only the goal compatibility markers are in the workbook. No Automa cards, difficulty instructions, refill sequence, or player aid. Keep the current end-of-turn refill behavior during testing; don't claim it was verified from the spreadsheet. | Confirm all-player draws/eggs (including blind draws) and refills before changing them. |
 
-**Order of work:** (1) confirm intended deck and permission to ship its text; (2) obtain rulebook/player aid and goal pairing, record page references against the open cases above; (3) add an opt-in import with a coverage report for every raw power and *fail* on unmapped tokens; (4) test the three pilot cards plus the edge cases above before testing a complete alternate deck. Don't blend unimplemented cards into a random game.
-
-**What would help next:** the Pocket player aid/icon glossary (especially `gain`, `draw`, `or`, blind draws), the rulebook's supply/refill page, and the Automa sheet or goal fronts/backs. The publisher site was inaccessible from this environment; this is a workbook-to-code audit, not a rulebook verification. No need to transcribe the Excel file.
+**Implementation update:** All 106 bird powers are mapped. Food tops are now revealed immediately, while empty bird slots refill at turn end. The workbook deck tests cover payment alternatives, copy targeting, blind draws, and the Automa substitute for all-player powers. Next: audit full human games, check remaining edge cases against the rulebook, and confirm goal-side pairing before importing workbook goals.

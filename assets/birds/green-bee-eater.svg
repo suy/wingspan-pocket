@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Green bee-eater facing right on a thorn twig, with two fine tail streamers</title>
+<rect width="360" height="240" fill="#f5ebd4"/>
+<path fill="#e9e4c8" d="M0 128q46-17 98-6t103-4 159 3v119H0Z"/>
+<path fill="#e1dcb9" d="M0 183q86-22 174-8t186-10v75H0Z"/>
+<g fill="none" stroke="#c5bf9a" stroke-width="2" stroke-linecap="round">
+<path d="M43 213q0-30-13-46m13 46q3-27 21-40m253 47q-1-30-14-43m14 43q7-31 18-40"/>
+</g>
+<path fill="#867052" d="M0 233q69-41 145-66 48-15 125-24l30-13-23 16-68 13q-89 16-190 81H0Z"/>
+<path fill="#867052" d="m94 192 14-29 1 24m111-33 10-25 3 22m-44 12 23 12-36-8Z"/>
+<path fill="none" stroke="#434b37" stroke-width="2.4" stroke-linecap="round" d="M153 153Q113 191 80 220m78-64q-31 41-65 71"/>
+<path fill="#4c813f" d="M177 106q-4 41-24 64-12 15-37 28l7-14-18 7q24-34 40-68Z"/>
+<path fill="#315d42" d="M156 144q-7 24-37 51l14-20-20 12 28-36Z"/>
+<path fill="#8eb54e" d="M136 138q6-32 31-63 7-25 24-40 20-17 40-3 13 9 10 24-6 13-21 17-11 13-15 37-6 30-35 42-19 8-34-14Z"/>
+<path fill="#a8bd59" d="M177 66q8-30 30-38 17-5 29 10-19-7-35 9Z"/>
+<path fill="#489289" d="M189 57q17-6 49-11l3 11q-5 13-22 17l-9 12q-19-2-29-15Z"/>
+<path fill="#283b33" d="M184 64q14-17 52-24l9 6q-25 1-41 12Z"/>
+<path fill="#263531" d="M237 40q38 3 55 25-26-14-54-16Z"/>
+<path fill="#2b3830" d="M180 72q13 10 31 12l-3 7q-20-4-31-15Z"/>
+<circle cx="222" cy="46" r="3.7" fill="#913c32"/><circle cx="222.5" cy="45.5" r="1.7" fill="#251f1b"/><circle cx="223" cy="45" r=".65" fill="#f9ebce"/>
+<path fill="#5b9945" d="M137 142q5-29 26-47 15-12 28-2 14 12-6 35-20 22-48 24Z"/>
+<path fill="#3e7743" d="M139 148q22-7 42-28-14 25-43 34Z"/>
+<path fill="none" stroke="#847358" stroke-width="3" stroke-linecap="round" d="m168 149 6 13m0 0 7 3m-1-18 7 11 7 2"/>
+</svg>

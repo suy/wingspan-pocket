@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" role="img" aria-labelledby="title">
+<title id="title">Greater roadrunner sprinting left through desert scrub</title>
+<rect width="360" height="240" fill="#f6e8d1"/>
+<path fill="#ead7bd" d="M0 128l38-26 47 4 25 22 55 15 71-33 42 3 35 25 47-4v106H0Z"/>
+<path fill="#dfc6a5" d="M0 182q91-19 168 1t192-5v62H0Z"/>
+<path fill="none" stroke="#9b9b80" stroke-width="2.5" stroke-linecap="round" d="M32 211q4-18-10-28m10 28q0-24 13-38m-13 38 20-17m253 11q-5-21-19-28m19 28q2-24 15-37m-15 37 25-18m-14 17 20-5"/>
+<ellipse cx="173" cy="210" rx="103" ry="6" fill="#d3b792"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#a88b73" stroke-width="5" d="m166 146 29 18 42 4 13-7m-13 7 11 3"/>
+<path stroke="#786e62" stroke-width="5.5" d="m159 146 9 23-45 26m0 0-19 3-9 7m28-10-5 10m5-10-12-2"/>
+</g>
+<path fill="#55463d" d="M175 117q45-13 143-16l17 4-25 12q-76 16-132 20Z"/>
+<path fill="#7d6754" d="M199 116q45-9 124-12l-18 6-100 18Z"/>
+<path fill="#d2b998" d="m281 107 17-2-10 5-18 2m25 2 17-4-9 5-18 3Z"/>
+<path fill="#e6d1aa" d="M71 99q13-20 37-2l34 20q46-14 73 4-15 26-51 34-32 6-53-16L84 111Z"/>
+<path fill="#665143" d="M69 94q4-13 17-16l-3-18 14 12 1-15 11 17 4-8 7 24q9 12 26 19 41-11 65 11-27 21-55 23-27-6-43-22l-17-14-14 1Z"/>
+<path fill="#453f39" d="m74 91-46 12 44-1 13-7Z"/>
+<path fill="#c3906e" d="m29 103 43-5 10 1-12 5Z"/>
+<path fill="#c17b57" d="m96 88 16-1-5 8-11 1Z"/>
+<path fill="#537899" d="m95 89 13-2-5 7-9 1Z"/>
+<circle cx="87" cy="92" r="4" fill="#302824"/><circle cx="86" cy="91" r="1" fill="#f6e0a9"/>
+<path fill="#ead3ad" d="m82 82 9-4 9 5-10-1m16 18 7 1 11 10-10-5m5 7 9 3 8 9-10-4m9-7 12 4 10 8-12-3m4-10 15 3 12 8-15-3m7-10 15 3 14 7-18-2m-39 6 13 3 10 7-13-3m12-5 17 2 10 5-16-1Z"/>
+<path fill="none" stroke="#a58a69" stroke-width="2" stroke-linecap="round" d="m97 110 6 8m5 1 6 8m4 0 7 8m3 0 7 7"/>
+</svg>
